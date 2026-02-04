@@ -1,0 +1,13 @@
+{
+    "identity_match": {
+        "true_positive": 54,
+        "true_negative": 217,
+        "false_positive": 0,
+        "false_negative": 560,
+        "total": 831,
+        "precision": 1.0,
+        "recall": 0.08794788273615635,
+        "accuracy": 0.32611311672683513,
+        "kappa": 0.04794638253995528
+    }
+}

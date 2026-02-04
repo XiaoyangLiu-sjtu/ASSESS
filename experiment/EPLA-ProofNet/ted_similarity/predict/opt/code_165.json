@@ -1,0 +1,284 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib",
+        "formal_statement": "theorem my_favorite_theorem (K : Type _) [MetricSpace K] [CompactSpace K] : ∃ (B : Set (Set K)), (∀ U ∈ B, IsOpen U) ∧ (∀ x : K, ∀ U : Set K, IsOpen U → x ∈ U → ∃ V ∈ B, x ∈ V ∧ V ⊆ U) ∧ Set.Countable B := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> <SLOT> <SLOT> : <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "K",
+                        "hover_information": "```lean\nK : Type u_1\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Type _",
+                        "hover_information": "A type universe. `Type ≡ Type 0`, `Type u ≡ Sort (u + 1)`. ",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "MetricSpace <SLOT>",
+                        "hover_information": "```lean\nMetricSpace.{u} (α : Type u) : Type u\n```\n***\nWe now define `MetricSpace`, extending `PseudoMetricSpace`. \n***\n*import Mathlib.Topology.MetricSpace.Basic*```lean\nType u_1\n```",
+                        "children": [
+                            {
+                                "formal_content": "K",
+                                "hover_information": "```lean\nK : Type u_1\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "CompactSpace <SLOT>",
+                        "hover_information": "```lean\nCompactSpace.{u_1} (X : Type u_1) [TopologicalSpace X] : Prop\n```\n***\nType class for compact spaces. Separation is sometimes included in the definition, especially\nin the French literature, but we do not include it here. \n***\n*import Mathlib.Topology.Defs.Filter*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "K",
+                                "hover_information": "```lean\nK : Type u_1\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "∃ <SLOT> : <SLOT>, <SLOT>",
+                "hover_information": "```lean\nProp\n```",
+                "children": [
+                    {
+                        "formal_content": "B",
+                        "hover_information": "```lean\nB : Set (Set K)\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Set <SLOT>",
+                        "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType u_1\n```",
+                        "children": [
+                            {
+                                "formal_content": "Set <SLOT>",
+                                "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType u_1\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "K",
+                                        "hover_information": "```lean\nK : Type u_1\n```",
+                                        "children": []
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "formal_content": "<SLOT> ∧ <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n",
+                        "children": [
+                            {
+                                "formal_content": "∀ <SLOT> <SLOT>, <SLOT>",
+                                "hover_information": "```lean\nProp\n```\n***\nThe notation `∀ x < 2, p x` is shorthand for `∀ x, x < 2 → p x`,\nand similarly for other binary operators.\n",
+                                "children": [
+                                    {
+                                        "formal_content": "U",
+                                        "hover_information": "```lean\nU : Set K\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "∈ <SLOT>",
+                                        "hover_information": "Declare `∀ x ∈ y, ...` as syntax for `∀ x, x ∈ y → ...` and `∃ x ∈ y, ...` as syntax for\n`∃ x, x ∈ y ∧ ...` ",
+                                        "children": [
+                                            {
+                                                "formal_content": "B",
+                                                "hover_information": "```lean\nB : Set (Set K)\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "IsOpen <SLOT>",
+                                        "hover_information": "```lean\nIsOpen.{u} {X : Type u} [TopologicalSpace X] : Set X → Prop\n```\n***\n`IsOpen s` means that `s` is open in the ambient topological space on `X` \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "U",
+                                                "hover_information": "```lean\nU : Set K\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "<SLOT> ∧ <SLOT>",
+                                "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n",
+                                "children": [
+                                    {
+                                        "formal_content": "∀ <SLOT> : <SLOT>, <SLOT>",
+                                        "hover_information": "```lean\nProp\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "x",
+                                                "hover_information": "```lean\nx : K\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "K",
+                                                "hover_information": "```lean\nK : Type u_1\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "∀ <SLOT> : <SLOT>, <SLOT>",
+                                                "hover_information": "```lean\nProp\n```",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "U",
+                                                        "hover_information": "```lean\nU : Set K\n```",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "Set <SLOT>",
+                                                        "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType u_1\n```",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "K",
+                                                                "hover_information": "```lean\nK : Type u_1\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "formal_content": "<SLOT> → <SLOT>",
+                                                        "hover_information": "```lean\nProp\n```",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "IsOpen <SLOT>",
+                                                                "hover_information": "```lean\nIsOpen.{u} {X : Type u} [TopologicalSpace X] : Set X → Prop\n```\n***\n`IsOpen s` means that `s` is open in the ambient topological space on `X` \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```",
+                                                                "children": [
+                                                                    {
+                                                                        "formal_content": "U",
+                                                                        "hover_information": "```lean\nU : Set K\n```",
+                                                                        "children": []
+                                                                    }
+                                                                ]
+                                                            },
+                                                            {
+                                                                "formal_content": "<SLOT> → <SLOT>",
+                                                                "hover_information": "```lean\nProp\n```",
+                                                                "children": [
+                                                                    {
+                                                                        "formal_content": "<SLOT> ∈ <SLOT>",
+                                                                        "hover_information": "```lean\nProp\n```\n***\nThe membership relation `a ∈ s : Prop` where `a : α`, `s : γ`. ",
+                                                                        "children": [
+                                                                            {
+                                                                                "formal_content": "x",
+                                                                                "hover_information": "```lean\nx : K\n```",
+                                                                                "children": []
+                                                                            },
+                                                                            {
+                                                                                "formal_content": "U",
+                                                                                "hover_information": "```lean\nU : Set K\n```",
+                                                                                "children": []
+                                                                            }
+                                                                        ]
+                                                                    },
+                                                                    {
+                                                                        "formal_content": "∃ <SLOT> <SLOT>, <SLOT>",
+                                                                        "hover_information": "```lean\nProp\n```\n***\nThe notation `∃ x < 2, p x` is shorthand for `∃ x, x < 2 ∧ p x`,\nand similarly for other binary operators.\n",
+                                                                        "children": [
+                                                                            {
+                                                                                "formal_content": "V",
+                                                                                "hover_information": "```lean\nV : Set K\n```",
+                                                                                "children": []
+                                                                            },
+                                                                            {
+                                                                                "formal_content": "∈ <SLOT>",
+                                                                                "hover_information": "Declare `∀ x ∈ y, ...` as syntax for `∀ x, x ∈ y → ...` and `∃ x ∈ y, ...` as syntax for\n`∃ x, x ∈ y ∧ ...` ",
+                                                                                "children": [
+                                                                                    {
+                                                                                        "formal_content": "B",
+                                                                                        "hover_information": "```lean\nB : Set (Set K)\n```",
+                                                                                        "children": []
+                                                                                    }
+                                                                                ]
+                                                                            },
+                                                                            {
+                                                                                "formal_content": "<SLOT> ∧ <SLOT>",
+                                                                                "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n",
+                                                                                "children": [
+                                                                                    {
+                                                                                        "formal_content": "<SLOT> ∈ <SLOT>",
+                                                                                        "hover_information": "```lean\nProp\n```\n***\nThe membership relation `a ∈ s : Prop` where `a : α`, `s : γ`. ",
+                                                                                        "children": [
+                                                                                            {
+                                                                                                "formal_content": "x",
+                                                                                                "hover_information": "```lean\nx : K\n```",
+                                                                                                "children": []
+                                                                                            },
+                                                                                            {
+                                                                                                "formal_content": "V",
+                                                                                                "hover_information": "```lean\nV : Set K\n```",
+                                                                                                "children": []
+                                                                                            }
+                                                                                        ]
+                                                                                    },
+                                                                                    {
+                                                                                        "formal_content": "<SLOT> ⊆ <SLOT>",
+                                                                                        "hover_information": "```lean\nProp\n```\n***\nSubset relation: `a ⊆ b`  ",
+                                                                                        "children": [
+                                                                                            {
+                                                                                                "formal_content": "V",
+                                                                                                "hover_information": "```lean\nV : Set K\n```",
+                                                                                                "children": []
+                                                                                            },
+                                                                                            {
+                                                                                                "formal_content": "U",
+                                                                                                "hover_information": "```lean\nU : Set K\n```",
+                                                                                                "children": []
+                                                                                            }
+                                                                                        ]
+                                                                                    }
+                                                                                ]
+                                                                            }
+                                                                        ]
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "Set.Countable <SLOT>",
+                                        "hover_information": "```lean\nSet.Countable.{u} {α : Type u} (s : Set α) : Prop\n```\n***\nA set `s` is countable if the corresponding subtype is countable,\ni.e., there exists an injective map `f : s → ℕ`.\n\nNote that this is an abbreviation, so `hs : Set.Countable s` in the proof context\nis the same as an instance `Countable s`.\nFor a constructive version, see `Encodable`.\n\n***\n*import Mathlib.Data.Set.Countable*```lean\nProp\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "B",
+                                                "hover_information": "```lean\nB : Set (Set K)\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

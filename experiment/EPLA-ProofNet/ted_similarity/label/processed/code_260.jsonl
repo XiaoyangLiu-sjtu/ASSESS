@@ -1,0 +1,36 @@
+{"{:}": [[6, 23], [6, 36]], "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n"}
+{":": [[6, 23], [6, 194]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"X": [[6, 24], [6, 25]], "hover_information": "```lean\nX : Type u_1\n```"}
+{"Y": [[6, 26], [6, 27]], "hover_information": "```lean\nY : Type u_2\n```"}
+{"Type*": [[6, 30], [6, 35]], "hover_information": "The syntax `variable (X Y ... Z : Type*)` creates a new distinct implicit universe variable\n`> 0` for each variable in the sequence. "}
+{"[]": [[6, 37], [6, 57]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"TopologicalSpace ": [[6, 38], [6, 56]], "hover_information": "```lean\nTopologicalSpace.{u} (X : Type u) : Type u\n```\n***\nA topology on `X`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nType u_1\n```"}
+{"X": [[6, 55], [6, 56]], "hover_information": "```lean\nX : Type u_1\n```"}
+{"[]": [[6, 58], [6, 78]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"TopologicalSpace ": [[6, 59], [6, 77]], "hover_information": "```lean\nTopologicalSpace.{u} (X : Type u) : Type u\n```\n***\nA topology on `X`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nType u_2\n```"}
+{"Y": [[6, 76], [6, 77]], "hover_information": "```lean\nY : Type u_2\n```"}
+{":": [[6, 79], [6, 90]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"p": [[6, 80], [6, 81]], "hover_information": "```lean\np : X → Y\n```"}
+{"X": [[6, 84], [6, 85]], "hover_information": "```lean\nX : Type u_1\n```"}
+{" → ": [[6, 84], [6, 89]], "hover_information": "```lean\nType (max u_1 u_2)\n```"}
+{"Y": [[6, 88], [6, 89]], "hover_information": "```lean\nY : Type u_2\n```"}
+{":": [[6, 91], [6, 111]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hq": [[6, 92], [6, 94]], "hover_information": "```lean\nhq : QuotientMap p\n```"}
+{"QuotientMap ": [[6, 97], [6, 110]], "hover_information": "```lean\nQuotientMap.{u_4, u_3} {X : Type u_3} {Y : Type u_4} [tX : TopologicalSpace X] [tY : TopologicalSpace Y] (f : X → Y) :\n  Prop\n```\n***\nA function between topological spaces is a quotient map if it is surjective,\nand for all `s : Set Y`, `s` is open iff its preimage is an open set. \n***\n*import Mathlib.Topology.Defs.Induced*```lean\nProp\n```"}
+{"p": [[6, 109], [6, 110]], "hover_information": "```lean\np : X → Y\n```"}
+{":": [[6, 112], [6, 135]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hY": [[6, 113], [6, 115]], "hover_information": "```lean\nhY : ConnectedSpace Y\n```"}
+{"ConnectedSpace ": [[6, 118], [6, 134]], "hover_information": "```lean\nConnectedSpace.{u} (α : Type u) [TopologicalSpace α] : Prop\n```\n***\nA connected space is a nonempty one where there is no non-trivial open partition. \n***\n*import Mathlib.Topology.Connected.Basic*```lean\nProp\n```"}
+{"Y": [[6, 133], [6, 134]], "hover_information": "```lean\nY : Type u_2\n```"}
+{":": [[6, 136], [6, 175]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hX": [[6, 137], [6, 139]], "hover_information": "```lean\nhX : ∀ (y : Y), IsConnected (p ⁻¹' {y})\n```"}
+{"∀  : , ": [[6, 142], [6, 174]], "hover_information": "```lean\nProp\n```"}
+{"y": [[6, 144], [6, 145]], "hover_information": "```lean\ny : Y\n```"}
+{"Y": [[6, 148], [6, 149]], "hover_information": "```lean\nY : Type u_2\n```"}
+{"IsConnected ": [[6, 151], [6, 174]], "hover_information": "```lean\nIsConnected.{u} {α : Type u} [TopologicalSpace α] (s : Set α) : Prop\n```\n***\nA connected set is one that is nonempty and where there is no non-trivial open partition. \n***\n*import Mathlib.Topology.Connected.Basic*```lean\nProp\n```"}
+{"p": [[6, 164], [6, 165]], "hover_information": "```lean\np : X → Y\n```"}
+{" ⁻¹' ": [[6, 164], [6, 173]], "hover_information": "```lean\nSet X\n```\n***\n`f ⁻¹' t` denotes the preimage of `t : Set β` under the function `f : α → β`. "}
+{"{}": [[6, 170], [6, 173]], "hover_information": "```lean\nSet Y\n```"}
+{"y": [[6, 171], [6, 172]], "hover_information": "```lean\ny : Y\n```"}
+{"ConnectedSpace ": [[6, 178], [6, 194]], "hover_information": "```lean\nConnectedSpace.{u} (α : Type u) [TopologicalSpace α] : Prop\n```\n***\nA connected space is a nonempty one where there is no non-trivial open partition. \n***\n*import Mathlib.Topology.Connected.Basic*```lean\nProp\n```"}
+{"X": [[6, 193], [6, 194]], "hover_information": "```lean\nX : Type u_1\n```"}

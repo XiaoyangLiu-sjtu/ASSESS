@@ -1,0 +1,37 @@
+{"{:}": [[4, 63], [4, 74]], "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n"}
+{":": [[4, 63], [4, 179]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"A": [[4, 64], [4, 65]], "hover_information": "```lean\nA : Set X\n```"}
+{"Set ": [[4, 68], [4, 73]], "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType u_1\n```"}
+{"X": [[4, 72], [4, 73]], "hover_information": "```lean\nX : Type u_1\n```"}
+{"{:}": [[4, 75], [4, 86]], "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n"}
+{"C": [[4, 76], [4, 77]], "hover_information": "```lean\nC : Set X\n```"}
+{"Set ": [[4, 80], [4, 85]], "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType u_1\n```"}
+{"X": [[4, 84], [4, 85]], "hover_information": "```lean\nX : Type u_1\n```"}
+{"[]": [[4, 87], [4, 107]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"TopologicalSpace ": [[4, 88], [4, 106]], "hover_information": "```lean\nTopologicalSpace.{u} (X : Type u) : Type u\n```\n***\nA topology on `X`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nType u_1\n```"}
+{"X": [[4, 105], [4, 106]], "hover_information": "```lean\nX : Type u_1\n```"}
+{":": [[4, 108], [4, 128]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hC": [[4, 109], [4, 111]], "hover_information": "```lean\nhC : IsConnected C\n```"}
+{"IsConnected ": [[4, 114], [4, 127]], "hover_information": "```lean\nIsConnected.{u} {α : Type u} [TopologicalSpace α] (s : Set α) : Prop\n```\n***\nA connected set is one that is nonempty and where there is no non-trivial open partition. \n***\n*import Mathlib.Topology.Connected.Basic*```lean\nProp\n```"}
+{"C": [[4, 126], [4, 127]], "hover_information": "```lean\nC : Set X\n```"}
+{"C": [[4, 131], [4, 132]], "hover_information": "```lean\nC : Set X\n```"}
+{" ∩ ": [[4, 131], [4, 136]], "hover_information": "```lean\nSet X\n```\n***\n`a ∩ b` is the intersection of`a` and `b`. "}
+{" ≠ ": [[4, 131], [4, 140]], "hover_information": "```lean\nProp\n```\n***\n`a ≠ b`, or `Ne a b` is defined as `¬ (a = b)` or `a = b → False`,\nand asserts that `a` and `b` are not equal.\n"}
+{" → ": [[4, 131], [4, 179]], "hover_information": "```lean\nProp\n```"}
+{"A": [[4, 135], [4, 136]], "hover_information": "```lean\nA : Set X\n```"}
+{"∅": [[4, 139], [4, 140]], "hover_information": "```lean\n∅ : Set X\n```\n***\n`∅` or `{}` is the empty set or empty collection.\nIt is supported by the `EmptyCollection` typeclass. "}
+{"C": [[4, 143], [4, 144]], "hover_information": "```lean\nC : Set X\n```"}
+{" ∩ ": [[4, 143], [4, 149]], "hover_information": "```lean\nSet X\n```\n***\n`a ∩ b` is the intersection of`a` and `b`. "}
+{" ≠ ": [[4, 143], [4, 153]], "hover_information": "```lean\nProp\n```\n***\n`a ≠ b`, or `Ne a b` is defined as `¬ (a = b)` or `a = b → False`,\nand asserts that `a` and `b` are not equal.\n"}
+{" → ": [[4, 143], [4, 179]], "hover_information": "```lean\nProp\n```"}
+{"A": [[4, 147], [4, 148]], "hover_information": "```lean\nA : Set X\n```"}
+{"ᶜ": [[4, 147], [4, 149]], "hover_information": "```lean\nSet X\n```\n***\nSet / lattice complement "}
+{"∅": [[4, 152], [4, 153]], "hover_information": "```lean\n∅ : Set X\n```\n***\n`∅` or `{}` is the empty set or empty collection.\nIt is supported by the `EmptyCollection` typeclass. "}
+{"∃ , ": [[4, 156], [4, 179]], "hover_information": "```lean\nProp\n```"}
+{"x": [[4, 158], [4, 159]], "hover_information": "```lean\nx : X\n```"}
+{"x": [[4, 161], [4, 162]], "hover_information": "```lean\nx : X\n```"}
+{" ∈ ": [[4, 161], [4, 179]], "hover_information": "```lean\nProp\n```\n***\nThe membership relation `a ∈ s : Prop` where `a : α`, `s : γ`. "}
+{"C": [[4, 165], [4, 166]], "hover_information": "```lean\nC : Set X\n```"}
+{" ∩ ": [[4, 165], [4, 179]], "hover_information": "```lean\nSet X\n```\n***\n`a ∩ b` is the intersection of`a` and `b`. "}
+{"frontier ": [[4, 169], [4, 179]], "hover_information": "```lean\nfrontier.{u} {X : Type u} [TopologicalSpace X] (s : Set X) : Set X\n```\n***\nThe frontier of a set is the set of points between the closure and interior. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nSet X\n```"}
+{"A": [[4, 178], [4, 179]], "hover_information": "```lean\nA : Set X\n```"}

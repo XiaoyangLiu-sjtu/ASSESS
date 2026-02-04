@@ -1,0 +1,14 @@
+{":": [[4, 28], [4, 68]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"Irreducible ": [[4, 30], [4, 68]], "hover_information": "```lean\nIrreducible.{u_1} {α : Type u_1} [Monoid α] (p : α) : Prop\n```\n***\n`Irreducible p` states that `p` is non-unit and only factors into units.\n\nWe explicitly avoid stating that `p` is non-zero, this would require a semiring. Assuming only a\nmonoid allows us to reuse irreducible for associated elements.\n\n***\n*import Mathlib.Algebra.Associated*```lean\nProp\n```"}
+{" : ": [[4, 42], [4, 68]], "hover_information": "```lean\nℚ[X]\n```\n***\nType ascription notation: `(0 : Int)` instructs Lean to process `0` as a value of type `Int`.\nAn empty type ascription `(e :)` elaborates `e` without the expected type.\nThis is occasionally useful when Lean's heuristics for filling arguments from the expected type\ndo not yield the right result.\n"}
+{"X": [[4, 43], [4, 44]], "hover_information": "```lean\nPolynomial.X.{u} {R : Type u} [Semiring R] : R[X]\n```\n***\n`X` is the polynomial variable (aka indeterminate). \n***\n*import Mathlib.Algebra.Polynomial.Basic*"}
+{" ^ ": [[4, 43], [4, 48]], "hover_information": "```lean\nℚ[X]\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[4, 43], [4, 56]], "hover_information": "```lean\nℚ[X]\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[4, 43], [4, 60]], "hover_information": "```lean\nℚ[X]\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"3": [[4, 47], [4, 48]], "hover_information": "```lean\n3 : ℕ\n```"}
+{"3": [[4, 51], [4, 52]], "hover_information": "```lean\n3 : ℚ[X]\n```"}
+{" * ": [[4, 51], [4, 56]], "hover_information": "```lean\nℚ[X]\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"X": [[4, 55], [4, 56]], "hover_information": "```lean\nPolynomial.X.{u} {R : Type u} [Semiring R] : R[X]\n```\n***\n`X` is the polynomial variable (aka indeterminate). \n***\n*import Mathlib.Algebra.Polynomial.Basic*"}
+{"2": [[4, 59], [4, 60]], "hover_information": "```lean\n2 : ℚ[X]\n```"}
+{"ℚ": [[4, 63], [4, 64]], "hover_information": "```lean\nRat : Type\n```\n***\nRational numbers, implemented as a pair of integers `num / den` such that the\ndenominator is positive and the numerator and denominator are coprime.\n\n***\n*import Batteries.Data.Rat.Basic*"}
+{"[X]": [[4, 63], [4, 67]], "hover_information": "```lean\nType\n```\n***\n`Polynomial R` is the type of univariate polynomials over `R`.\n\nPolynomials should be seen as (semi-)rings with the additional constructor `X`.\nThe embedding from `R` is called `C`. "}

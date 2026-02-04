@@ -1,0 +1,10 @@
+{":": [[6, 20], [6, 86]], "hover_information": "`optDeclSig` matches the signature of a declaration with optional type: a list of binders and then possibly `: type` "}
+{"Equiv.Perm ": [[6, 22], [6, 40]], "hover_information": "```lean\nEquiv.Perm.{u_1} (α : Sort u_1) : Sort (max 1 u_1)\n```\n***\n`Perm α` is the type of bijections from `α` to itself. \n***\n*import Mathlib.Logic.Equiv.Defs*```lean\nType\n```"}
+{" ≃* ": [[6, 22], [6, 86]], "hover_information": "```lean\nType\n```\n***\nNotation for a `MulEquiv`. "}
+{"Fin ": [[6, 34], [6, 39]], "hover_information": "```lean\nFin (n : ℕ) : Type\n```\n***\n`Fin n` is a natural number `i` with the constraint that `0 ≤ i < n`.\nIt is the \"canonical type with `n` elements\".\n\n***\n*import Init.Prelude*```lean\nType\n```"}
+{"3": [[6, 38], [6, 39]], "hover_information": "```lean\n3 : ℕ\n```"}
+{"Matrix.GeneralLinearGroup  ": [[6, 44], [6, 86]], "hover_information": "```lean\nMatrix.GeneralLinearGroup.{u, v} (n : Type u) (R : Type v) [DecidableEq n] [Fintype n] [CommRing R] : Type (max v u)\n```\n***\n`GL n R` is the group of `n` by `n` `R`-matrices with unit determinant.\nDefined as a subtype of matrices\n***\n*import Mathlib.LinearAlgebra.Matrix.GeneralLinearGroup*```lean\nType\n```"}
+{"Fin ": [[6, 71], [6, 76]], "hover_information": "```lean\nFin (n : ℕ) : Type\n```\n***\n`Fin n` is a natural number `i` with the constraint that `0 ≤ i < n`.\nIt is the \"canonical type with `n` elements\".\n\n***\n*import Init.Prelude*```lean\nType\n```"}
+{"2": [[6, 75], [6, 76]], "hover_information": "```lean\n2 : ℕ\n```"}
+{"ZMod ": [[6, 79], [6, 85]], "hover_information": "```lean\nZMod : ℕ → Type\n```\n***\nThe integers modulo `n : ℕ`. \n***\n*import Mathlib.Data.ZMod.Defs*```lean\nType\n```"}
+{"2": [[6, 84], [6, 85]], "hover_information": "```lean\n2 : ℕ\n```"}

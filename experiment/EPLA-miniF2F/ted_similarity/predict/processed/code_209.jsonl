@@ -1,0 +1,11 @@
+{":": [[5, 29], [5, 36]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{":": [[5, 29], [5, 54]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"a": [[5, 30], [5, 31]], "hover_information": "```lean\na : ℝ\n```"}
+{"ℝ": [[5, 34], [5, 35]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{"a": [[5, 39], [5, 40]], "hover_information": "```lean\na : ℝ\n```"}
+{" * ": [[5, 39], [5, 50]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" ≤ ": [[5, 39], [5, 54]], "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` "}
+{"2": [[5, 44], [5, 45]], "hover_information": "```lean\n2 : ℝ\n```"}
+{" - ": [[5, 44], [5, 49]], "hover_information": "```lean\nℝ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. "}
+{"a": [[5, 48], [5, 49]], "hover_information": "```lean\na : ℝ\n```"}
+{"1": [[5, 53], [5, 54]], "hover_information": "```lean\n1 : ℝ\n```"}

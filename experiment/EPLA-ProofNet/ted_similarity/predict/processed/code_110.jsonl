@@ -1,0 +1,13 @@
+{":": [[5, 43], [5, 94]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"Irreducible ": [[5, 45], [5, 94]], "hover_information": "```lean\nIrreducible.{u_1} {α : Type u_1} [Monoid α] (p : α) : Prop\n```\n***\n`Irreducible p` states that `p` is non-unit and only factors into units.\n\nWe explicitly avoid stating that `p` is non-zero, this would require a semiring. Assuming only a\nmonoid allows us to reuse irreducible for associated elements.\n\n***\n*import Mathlib.Algebra.Associated*```lean\nProp\n```"}
+{" : ": [[5, 57], [5, 94]], "hover_information": "```lean\n(ZMod 2)[X]\n```\n***\nType ascription notation: `(0 : Int)` instructs Lean to process `0` as a value of type `Int`.\nAn empty type ascription `(e :)` elaborates `e` without the expected type.\nThis is occasionally useful when Lean's heuristics for filling arguments from the expected type\ndo not yield the right result.\n"}
+{"X": [[5, 58], [5, 59]], "hover_information": "```lean\nPolynomial.X.{u} {R : Type u} [Semiring R] : R[X]\n```\n***\n`X` is the polynomial variable (aka indeterminate). \n***\n*import Mathlib.Algebra.Polynomial.Basic*"}
+{" ^ ": [[5, 58], [5, 63]], "hover_information": "```lean\n(ZMod 2)[X]\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[5, 58], [5, 67]], "hover_information": "```lean\n(ZMod 2)[X]\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[5, 58], [5, 71]], "hover_information": "```lean\n(ZMod 2)[X]\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"2": [[5, 62], [5, 63]], "hover_information": "```lean\n2 : ℕ\n```"}
+{"X": [[5, 66], [5, 67]], "hover_information": "```lean\nPolynomial.X.{u} {R : Type u} [Semiring R] : R[X]\n```\n***\n`X` is the polynomial variable (aka indeterminate). \n***\n*import Mathlib.Algebra.Polynomial.Basic*"}
+{"1": [[5, 70], [5, 71]], "hover_information": "```lean\n1 : (ZMod 2)[X]\n```"}
+{"Polynomial ": [[5, 74], [5, 93]], "hover_information": "```lean\nPolynomial.{u_1} (R : Type u_1) [Semiring R] : Type u_1\n```\n***\n`Polynomial R` is the type of univariate polynomials over `R`.\n\nPolynomials should be seen as (semi-)rings with the additional constructor `X`.\nThe embedding from `R` is called `C`. \n***\n*import Mathlib.Algebra.Polynomial.Basic*```lean\nType\n```"}
+{"ZMod ": [[5, 86], [5, 92]], "hover_information": "```lean\nZMod : ℕ → Type\n```\n***\nThe integers modulo `n : ℕ`. \n***\n*import Mathlib.Data.ZMod.Defs*```lean\nType\n```"}
+{"2": [[5, 91], [5, 92]], "hover_information": "```lean\n2 : ℕ\n```"}

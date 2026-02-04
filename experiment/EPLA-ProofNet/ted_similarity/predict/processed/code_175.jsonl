@@ -1,0 +1,31 @@
+{":": [[2, 28], [2, 39]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{":": [[2, 28], [2, 141]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"f": [[2, 29], [2, 30]], "hover_information": "```lean\nf : ℝ → ℝ\n```"}
+{"ℝ": [[2, 33], [2, 34]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{" → ": [[2, 33], [2, 38]], "hover_information": "```lean\nType\n```"}
+{"ℝ": [[2, 37], [2, 38]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{":": [[2, 40], [2, 51]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"E": [[2, 41], [2, 42]], "hover_information": "```lean\nE : Set ℝ\n```"}
+{"Set ": [[2, 45], [2, 50]], "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType\n```"}
+{"ℝ": [[2, 49], [2, 50]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{":": [[2, 52], [2, 80]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hE": [[2, 53], [2, 55]], "hover_information": "```lean\nhE : Bornology.IsBounded E\n```"}
+{"Bornology.IsBounded ": [[2, 58], [2, 79]], "hover_information": "```lean\nBornology.IsBounded.{u_2} {α : Type u_2} [Bornology α] (s : Set α) : Prop\n```\n***\n`IsBounded` is the predicate that `s` is bounded relative to the ambient bornology on `α`. \n***\n*import Mathlib.Topology.Bornology.Basic*```lean\nProp\n```"}
+{"E": [[2, 78], [2, 79]], "hover_information": "```lean\nE : Set ℝ\n```"}
+{":": [[2, 81], [2, 111]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hf": [[2, 82], [2, 84]], "hover_information": "```lean\nhf : UniformContinuousOn f E\n```"}
+{"UniformContinuousOn  ": [[2, 87], [2, 110]], "hover_information": "```lean\nUniformContinuousOn.{ua, ub} {α : Type ua} {β : Type ub} [UniformSpace α] [UniformSpace β] (f : α → β) (s : Set α) :\n  Prop\n```\n***\nA function `f : α → β` is *uniformly continuous* on `s : Set α` if `(f x, f y)` tends to\nthe diagonal as `(x, y)` tends to the diagonal while remaining in `s ×ˢ s`.\nIn other words, if `x` is sufficiently close to `y`, then `f x` is close to\n`f y` no matter where `x` and `y` are located in `s`. \n***\n*import Mathlib.Topology.UniformSpace.Basic*```lean\nProp\n```"}
+{"f": [[2, 107], [2, 108]], "hover_information": "```lean\nf : ℝ → ℝ\n```"}
+{"E": [[2, 109], [2, 110]], "hover_information": "```lean\nE : Set ℝ\n```"}
+{"∃  : , ": [[2, 114], [2, 141]], "hover_information": "```lean\nProp\n```"}
+{"M": [[2, 116], [2, 117]], "hover_information": "```lean\nM : ℝ\n```"}
+{"ℝ": [[2, 120], [2, 121]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{"∀   , ": [[2, 123], [2, 141]], "hover_information": "```lean\nProp\n```\n***\nThe notation `∀ x < 2, p x` is shorthand for `∀ x, x < 2 → p x`,\nand similarly for other binary operators.\n"}
+{"x": [[2, 125], [2, 126]], "hover_information": "```lean\nx : ℝ\n```"}
+{"∈": [[2, 127], [2, 130]], "hover_information": "Declare `∀ x ∈ y, ...` as syntax for `∀ x, x ∈ y → ...` and `∃ x ∈ y, ...` as syntax for\n`∃ x, x ∈ y ∧ ...` "}
+{"E": [[2, 129], [2, 130]], "hover_information": "```lean\nE : Set ℝ\n```"}
+{"||": [[2, 132], [2, 137]], "hover_information": "```lean\nℝ\n```\n***\n`abs a` is the absolute value of `a`"}
+{" ≤ ": [[2, 132], [2, 141]], "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` "}
+{"f ": [[2, 133], [2, 136]], "hover_information": "```lean\nf : ℝ → ℝ\n``````lean\nℝ\n```"}
+{"x": [[2, 135], [2, 136]], "hover_information": "```lean\nx : ℝ\n```"}
+{"M": [[2, 140], [2, 141]], "hover_information": "```lean\nM : ℝ\n```"}

@@ -1,0 +1,205 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\n\nopen Filter Set TopologicalSpace\nopen scoped Topology\n\n",
+        "formal_statement": "theorem exercise_22_5 {X Y : Type*} [TopologicalSpace X] [TopologicalSpace Y] (p : X → Y) (hp : IsOpenMap p) (A : Set X) (hA : IsOpen A) : IsOpenMap (p ∘ Subtype.val : A → Y) := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> <SLOT> <SLOT> <SLOT> <SLOT> <SLOT> <SLOT> : <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "{<SLOT> <SLOT> : <SLOT>}",
+                "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n",
+                "children": [
+                    {
+                        "formal_content": "X",
+                        "hover_information": "```lean\nX : Type u_1\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Y",
+                        "hover_information": "```lean\nY : Type u_2\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Type*",
+                        "hover_information": "The syntax `variable (X Y ... Z : Type*)` creates a new distinct implicit universe variable\n`> 0` for each variable in the sequence. ",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "TopologicalSpace <SLOT>",
+                        "hover_information": "```lean\nTopologicalSpace.{u} (X : Type u) : Type u\n```\n***\nA topology on `X`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nType u_1\n```",
+                        "children": [
+                            {
+                                "formal_content": "X",
+                                "hover_information": "```lean\nX : Type u_1\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "TopologicalSpace <SLOT>",
+                        "hover_information": "```lean\nTopologicalSpace.{u} (X : Type u) : Type u\n```\n***\nA topology on `X`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nType u_2\n```",
+                        "children": [
+                            {
+                                "formal_content": "Y",
+                                "hover_information": "```lean\nY : Type u_2\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "p",
+                        "hover_information": "```lean\np : X → Y\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> → <SLOT>",
+                        "hover_information": "```lean\nType (max u_1 u_2)\n```",
+                        "children": [
+                            {
+                                "formal_content": "X",
+                                "hover_information": "```lean\nX : Type u_1\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "Y",
+                                "hover_information": "```lean\nY : Type u_2\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hp",
+                        "hover_information": "```lean\nhp : IsOpenMap p\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "IsOpenMap <SLOT>",
+                        "hover_information": "```lean\nIsOpenMap.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] (f : X → Y) : Prop\n```\n***\nA map `f : X → Y` is said to be an *open map*,\nif the image of any open `U : Set X` is open in `Y`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "p",
+                                "hover_information": "```lean\np : X → Y\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "A",
+                        "hover_information": "```lean\nA : Set X\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Set <SLOT>",
+                        "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType u_1\n```",
+                        "children": [
+                            {
+                                "formal_content": "X",
+                                "hover_information": "```lean\nX : Type u_1\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hA",
+                        "hover_information": "```lean\nhA : IsOpen A\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "IsOpen <SLOT>",
+                        "hover_information": "```lean\nIsOpen.{u} {X : Type u} [TopologicalSpace X] : Set X → Prop\n```\n***\n`IsOpen s` means that `s` is open in the ambient topological space on `X` \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "A",
+                                "hover_information": "```lean\nA : Set X\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "IsOpenMap <SLOT>",
+                "hover_information": "```lean\nIsOpenMap.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] (f : X → Y) : Prop\n```\n***\nA map `f : X → Y` is said to be an *open map*,\nif the image of any open `U : Set X` is open in `Y`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```",
+                "children": [
+                    {
+                        "formal_content": "<SLOT> : <SLOT>",
+                        "hover_information": "```lean\n↑A → Y\n```\n***\nType ascription notation: `(0 : Int)` instructs Lean to process `0` as a value of type `Int`.\nAn empty type ascription `(e :)` elaborates `e` without the expected type.\nThis is occasionally useful when Lean's heuristics for filling arguments from the expected type\ndo not yield the right result.\n",
+                        "children": [
+                            {
+                                "formal_content": "<SLOT> ∘ <SLOT>",
+                                "hover_information": "```lean\n↑A → Y\n```\n***\nFunction composition is the act of pipelining the result of one function, to the input of another, creating an entirely new function.\nExample:\n```\n#eval Function.comp List.reverse (List.drop 2) [3, 2, 4, 1]\n-- [1, 4]\n```\nYou can use the notation `f ∘ g` as shorthand for `Function.comp f g`.\n```\n#eval (List.reverse ∘ List.drop 2) [3, 2, 4, 1]\n-- [1, 4]\n```\nA simpler way of thinking about it, is that `List.reverse ∘ List.drop 2`\nis equivalent to `fun xs => List.reverse (List.drop 2 xs)`,\nthe benefit is that the meaning of composition is obvious,\nand the representation is compact.\n",
+                                "children": [
+                                    {
+                                        "formal_content": "p",
+                                        "hover_information": "```lean\np : X → Y\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "Subtype.val",
+                                        "hover_information": "```lean\nSubtype.val.{u} {α : Sort u} {p : α → Prop} (self : Subtype p) : α\n```\n***\nIf `s : {x // p x}` then `s.val : α` is the underlying element in the base\ntype. You can also write this as `s.1`, or simply as `s` when the type is\nknown from context. \n***\n*import Init.Prelude*",
+                                        "children": []
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "<SLOT> → <SLOT>",
+                                "hover_information": "```lean\nType (max u_1 u_2)\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "A",
+                                        "hover_information": "```lean\nA : Set X\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "Y",
+                                        "hover_information": "```lean\nY : Type u_2\n```",
+                                        "children": []
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

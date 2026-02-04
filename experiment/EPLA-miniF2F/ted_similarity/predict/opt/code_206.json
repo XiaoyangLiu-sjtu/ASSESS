@@ -1,0 +1,56 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\nopen BigOperators\nopen Real Nat Topology\n\n",
+        "formal_statement": "theorem five_to_the_ninth_power_minus_one_is_seven_divisible : 5 ^ 9 - 1 ≡ 0 [ZMOD 7] := by sorry"
+    },
+    {
+        "formal_content": ": <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "<SLOT> ≡ <SLOT> [ZMOD <SLOT>]",
+                "hover_information": "```lean\nProp\n```\n***\n`a ≡ b [ZMOD n]` when `a % n = b % n`. ",
+                "children": [
+                    {
+                        "formal_content": "<SLOT> - <SLOT>",
+                        "hover_information": "```lean\nℤ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. ",
+                        "children": [
+                            {
+                                "formal_content": "<SLOT> ^ <SLOT>",
+                                "hover_information": "```lean\nℤ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. ",
+                                "children": [
+                                    {
+                                        "formal_content": "5",
+                                        "hover_information": "```lean\n5 : ℤ\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "9",
+                                        "hover_information": "```lean\n9 : ℕ\n```",
+                                        "children": []
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "1",
+                                "hover_information": "```lean\n1 : ℤ\n```",
+                                "children": []
+                            }
+                        ]
+                    },
+                    {
+                        "formal_content": "0",
+                        "hover_information": "```lean\n0 : ℤ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "7",
+                        "hover_information": "```lean\n7 : ℤ\n```",
+                        "children": []
+                    }
+                ]
+            }
+        ]
+    }
+]

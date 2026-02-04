@@ -1,0 +1,50 @@
+{"{:}": [[6, 23], [6, 34]], "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n"}
+{":": [[6, 23], [6, 185]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"X": [[6, 24], [6, 25]], "hover_information": "```lean\nX : Type u_1\n```"}
+{"Type*": [[6, 28], [6, 33]], "hover_information": "The syntax `variable (X Y ... Z : Type*)` creates a new distinct implicit universe variable\n`> 0` for each variable in the sequence. "}
+{"[]": [[6, 35], [6, 50]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"MetricSpace ": [[6, 36], [6, 49]], "hover_information": "```lean\nMetricSpace.{u} (α : Type u) : Type u\n```\n***\nWe now define `MetricSpace`, extending `PseudoMetricSpace`. \n***\n*import Mathlib.Topology.MetricSpace.Basic*```lean\nType u_1\n```"}
+{"X": [[6, 48], [6, 49]], "hover_information": "```lean\nX : Type u_1\n```"}
+{":": [[6, 51], [6, 64]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"K": [[6, 52], [6, 53]], "hover_information": "```lean\nK : Set X\n```"}
+{"F": [[6, 54], [6, 55]], "hover_information": "```lean\nF : Set X\n```"}
+{"Set ": [[6, 58], [6, 63]], "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType u_1\n```"}
+{"X": [[6, 62], [6, 63]], "hover_information": "```lean\nX : Type u_1\n```"}
+{":": [[6, 65], [6, 83]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hK": [[6, 66], [6, 68]], "hover_information": "```lean\nhK : IsCompact K\n```"}
+{"IsCompact ": [[6, 71], [6, 82]], "hover_information": "```lean\nIsCompact.{u_1} {X : Type u_1} [TopologicalSpace X] (s : Set X) : Prop\n```\n***\nA set `s` is compact if for every nontrivial filter `f` that contains `s`,\nthere exists `a ∈ s` such that every set of `f` meets every neighborhood of `a`. \n***\n*import Mathlib.Topology.Defs.Filter*```lean\nProp\n```"}
+{"K": [[6, 81], [6, 82]], "hover_information": "```lean\nK : Set X\n```"}
+{":": [[6, 84], [6, 101]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hF": [[6, 85], [6, 87]], "hover_information": "```lean\nhF : IsClosed F\n```"}
+{"IsClosed ": [[6, 90], [6, 100]], "hover_information": "```lean\nIsClosed.{u} {X : Type u} [TopologicalSpace X] (s : Set X) : Prop\n```\n***\nA set is closed if its complement is open \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```"}
+{"F": [[6, 99], [6, 100]], "hover_information": "```lean\nF : Set X\n```"}
+{":": [[6, 102], [6, 122]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hKF": [[6, 103], [6, 106]], "hover_information": "```lean\nhKF : Disjoint K F\n```"}
+{"Disjoint  ": [[6, 109], [6, 121]], "hover_information": "```lean\nDisjoint.{u_1} {α : Type u_1} [PartialOrder α] [OrderBot α] (a b : α) : Prop\n```\n***\nTwo elements of a lattice are disjoint if their inf is the bottom element.\n  (This generalizes disjoint sets, viewed as members of the subset lattice.)\n\nNote that we define this without reference to `⊓`, as this allows us to talk about orders where\nthe infimum is not unique, or where implementing `Inf` would require additional `Decidable`\narguments. \n***\n*import Mathlib.Order.Disjoint*```lean\nProp\n```"}
+{"K": [[6, 118], [6, 119]], "hover_information": "```lean\nK : Set X\n```"}
+{"F": [[6, 120], [6, 121]], "hover_information": "```lean\nF : Set X\n```"}
+{"∃  : , ": [[6, 125], [6, 185]], "hover_information": "```lean\nProp\n```"}
+{"δ": [[6, 128], [6, 129]], "hover_information": "```lean\nδ : ℝ\n```"}
+{"ℝ": [[6, 132], [6, 133]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{"δ": [[6, 136], [6, 137]], "hover_information": "```lean\nδ : ℝ\n```"}
+{" > ": [[6, 136], [6, 141]], "hover_information": "```lean\nProp\n```\n***\n`a > b` is an abbreviation for `b < a`. "}
+{" ∧ ": [[6, 136], [6, 185]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"0": [[6, 140], [6, 141]], "hover_information": "```lean\n0 : ℝ\n```"}
+{"∀    , ": [[6, 144], [6, 185]], "hover_information": "```lean\nProp\n```"}
+{":": [[6, 146], [6, 155]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"p": [[6, 147], [6, 148]], "hover_information": "```lean\np : X\n```"}
+{"q": [[6, 149], [6, 150]], "hover_information": "```lean\nq : X\n```"}
+{"X": [[6, 153], [6, 154]], "hover_information": "```lean\nX : Type u_1\n```"}
+{"p": [[6, 157], [6, 158]], "hover_information": "```lean\np : X\n```"}
+{" ∈ ": [[6, 157], [6, 162]], "hover_information": "```lean\nProp\n```\n***\nThe membership relation `a ∈ s : Prop` where `a : α`, `s : γ`. "}
+{" → ": [[6, 157], [6, 185]], "hover_information": "```lean\nProp\n```"}
+{"K": [[6, 161], [6, 162]], "hover_information": "```lean\nK : Set X\n```"}
+{"q": [[6, 165], [6, 166]], "hover_information": "```lean\nq : X\n```"}
+{" ∈ ": [[6, 165], [6, 170]], "hover_information": "```lean\nProp\n```\n***\nThe membership relation `a ∈ s : Prop` where `a : α`, `s : γ`. "}
+{" → ": [[6, 165], [6, 185]], "hover_information": "```lean\nProp\n```"}
+{"F": [[6, 169], [6, 170]], "hover_information": "```lean\nF : Set X\n```"}
+{"dist  ": [[6, 173], [6, 181]], "hover_information": "```lean\nDist.dist.{u_3} {α : Type u_3} [self : Dist α] : α → α → ℝ\n```\n***\n*import Mathlib.Topology.MetricSpace.PseudoMetric*```lean\nℝ\n```"}
+{" ≥ ": [[6, 173], [6, 185]], "hover_information": "```lean\nProp\n```\n***\n`a ≥ b` is an abbreviation for `b ≤ a`. "}
+{"p": [[6, 178], [6, 179]], "hover_information": "```lean\np : X\n```"}
+{"q": [[6, 180], [6, 181]], "hover_information": "```lean\nq : X\n```"}
+{"δ": [[6, 184], [6, 185]], "hover_information": "```lean\nδ : ℝ\n```"}

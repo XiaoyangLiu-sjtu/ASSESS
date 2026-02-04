@@ -1,0 +1,40 @@
+{"{:}": [[2, 28], [2, 40]], "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n"}
+{":": [[2, 28], [2, 173]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"X": [[2, 29], [2, 30]], "hover_information": "```lean\nX : Type u_1\n```"}
+{"Type _": [[2, 33], [2, 39]], "hover_information": "A type universe. `Type ≡ Type 0`, `Type u ≡ Sort (u + 1)`. "}
+{"[]": [[2, 41], [2, 61]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"TopologicalSpace ": [[2, 42], [2, 60]], "hover_information": "```lean\nTopologicalSpace.{u} (X : Type u) : Type u\n```\n***\nA topology on `X`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nType u_1\n```"}
+{"X": [[2, 59], [2, 60]], "hover_information": "```lean\nX : Type u_1\n```"}
+{"{:}": [[2, 62], [2, 73]], "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n"}
+{"A": [[2, 63], [2, 64]], "hover_information": "```lean\nA : Set X\n```"}
+{"Set ": [[2, 67], [2, 72]], "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType u_1\n```"}
+{"X": [[2, 71], [2, 72]], "hover_information": "```lean\nX : Type u_1\n```"}
+{"{:}": [[2, 74], [2, 85]], "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n"}
+{"C": [[2, 75], [2, 76]], "hover_information": "```lean\nC : Set X\n```"}
+{"Set ": [[2, 79], [2, 84]], "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType u_1\n```"}
+{"X": [[2, 83], [2, 84]], "hover_information": "```lean\nX : Type u_1\n```"}
+{":": [[2, 86], [2, 106]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hC": [[2, 87], [2, 89]], "hover_information": "```lean\nhC : IsConnected C\n```"}
+{"IsConnected ": [[2, 92], [2, 105]], "hover_information": "```lean\nIsConnected.{u} {α : Type u} [TopologicalSpace α] (s : Set α) : Prop\n```\n***\nA connected set is one that is nonempty and where there is no non-trivial open partition. \n***\n*import Mathlib.Topology.Connected.Basic*```lean\nProp\n```"}
+{"C": [[2, 104], [2, 105]], "hover_information": "```lean\nC : Set X\n```"}
+{":": [[2, 107], [2, 123]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"h1": [[2, 108], [2, 110]], "hover_information": "```lean\nh1 : C ∩ A ≠ ∅\n```"}
+{"C": [[2, 113], [2, 114]], "hover_information": "```lean\nC : Set X\n```"}
+{" ∩ ": [[2, 113], [2, 118]], "hover_information": "```lean\nSet X\n```\n***\n`a ∩ b` is the intersection of`a` and `b`. "}
+{" ≠ ": [[2, 113], [2, 122]], "hover_information": "```lean\nProp\n```\n***\n`a ≠ b`, or `Ne a b` is defined as `¬ (a = b)` or `a = b → False`,\nand asserts that `a` and `b` are not equal.\n"}
+{"A": [[2, 117], [2, 118]], "hover_information": "```lean\nA : Set X\n```"}
+{"∅": [[2, 121], [2, 122]], "hover_information": "```lean\n∅ : Set X\n```\n***\n`∅` or `{}` is the empty set or empty collection.\nIt is supported by the `EmptyCollection` typeclass. "}
+{":": [[2, 124], [2, 152]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"h2": [[2, 125], [2, 127]], "hover_information": "```lean\nh2 : C ∩ A.compl ≠ ∅\n```"}
+{"C": [[2, 130], [2, 131]], "hover_information": "```lean\nC : Set X\n```"}
+{" ∩ ": [[2, 130], [2, 147]], "hover_information": "```lean\nSet X\n```\n***\n`a ∩ b` is the intersection of`a` and `b`. "}
+{" ≠ ": [[2, 130], [2, 151]], "hover_information": "```lean\nProp\n```\n***\n`a ≠ b`, or `Ne a b` is defined as `¬ (a = b)` or `a = b → False`,\nand asserts that `a` and `b` are not equal.\n"}
+{"Set.compl ": [[2, 135], [2, 146]], "hover_information": "```lean\nSet.compl.{u_1} {α : Type u_1} (s : Set α) : Set α\n```\n***\nThe complement of a set `s` is the set of elements not contained in `s`.\n\nNote that you should **not** use this definition directly, but instead write `sᶜ`. \n***\n*import Mathlib.Init.Set*```lean\nSet X\n```"}
+{"A": [[2, 145], [2, 146]], "hover_information": "```lean\nA : Set X\n```"}
+{"∅": [[2, 150], [2, 151]], "hover_information": "```lean\n∅ : Set X\n```\n***\n`∅` or `{}` is the empty set or empty collection.\nIt is supported by the `EmptyCollection` typeclass. "}
+{"C": [[2, 155], [2, 156]], "hover_information": "```lean\nC : Set X\n```"}
+{" ∩ ": [[2, 155], [2, 169]], "hover_information": "```lean\nSet X\n```\n***\n`a ∩ b` is the intersection of`a` and `b`. "}
+{" ≠ ": [[2, 155], [2, 173]], "hover_information": "```lean\nProp\n```\n***\n`a ≠ b`, or `Ne a b` is defined as `¬ (a = b)` or `a = b → False`,\nand asserts that `a` and `b` are not equal.\n"}
+{"frontier ": [[2, 159], [2, 169]], "hover_information": "```lean\nfrontier.{u} {X : Type u} [TopologicalSpace X] (s : Set X) : Set X\n```\n***\nThe frontier of a set is the set of points between the closure and interior. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nSet X\n```"}
+{"A": [[2, 168], [2, 169]], "hover_information": "```lean\nA : Set X\n```"}
+{"∅": [[2, 172], [2, 173]], "hover_information": "```lean\n∅ : Set X\n```\n***\n`∅` or `{}` is the empty set or empty collection.\nIt is supported by the `EmptyCollection` typeclass. "}

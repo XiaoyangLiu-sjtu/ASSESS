@@ -1,0 +1,151 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib.NumberTheory.Zsqrtd.Basic\nimport Mathlib.RingTheory.Ideal.Basic\n\n\n\nopen Zsqrtd\n",
+        "formal_statement": "theorem my_favorite_theorem (I : Ideal (Zsqrtd (-1))) (hI : I ≠ ⊥) : ∃ n : ℤ, n ≠ 0 ∧ (n : Zsqrtd (-1)) ∈ I := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> <SLOT> : <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "I",
+                        "hover_information": "```lean\nI : Ideal (ℤ√(-1))\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Ideal <SLOT>",
+                        "hover_information": "```lean\nIdeal.{u} (R : Type u) [Semiring R] : Type u\n```\n***\nA (left) ideal in a semiring `R` is an additive submonoid `s` such that\n`a * b ∈ s` whenever `b ∈ s`. If `R` is a ring, then `s` is an additive subgroup.  \n***\n*import Mathlib.RingTheory.Ideal.Basic*```lean\nType\n```",
+                        "children": [
+                            {
+                                "formal_content": "Zsqrtd <SLOT>",
+                                "hover_information": "```lean\nZsqrtd (d : ℤ) : Type\n```\n***\nThe ring of integers adjoined with a square root of `d`.\nThese have the form `a + b √d` where `a b : ℤ`. The components\nare called `re` and `im` by analogy to the negative `d` case. \n***\n*import Mathlib.NumberTheory.Zsqrtd.Basic*```lean\nType\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "-<SLOT>",
+                                        "hover_information": "```lean\nℤ\n```\n***\n`-a` computes the negative or opposite of `a`.\nThe meaning of this notation is type-dependent. ",
+                                        "children": [
+                                            {
+                                                "formal_content": "1",
+                                                "hover_information": "```lean\n1 : ℤ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hI",
+                        "hover_information": "```lean\nhI : I ≠ ⊥\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> ≠ <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\n`a ≠ b`, or `Ne a b` is defined as `¬ (a = b)` or `a = b → False`,\nand asserts that `a` and `b` are not equal.\n",
+                        "children": [
+                            {
+                                "formal_content": "I",
+                                "hover_information": "```lean\nI : Ideal (ℤ√(-1))\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "⊥",
+                                "hover_information": "```lean\n⊥ : Ideal (ℤ√(-1))\n```\n***\nThe bot (`⊥`, `\\bot`) element ",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "∃ <SLOT> : <SLOT>, <SLOT>",
+                "hover_information": "```lean\nProp\n```",
+                "children": [
+                    {
+                        "formal_content": "n",
+                        "hover_information": "```lean\nn : ℤ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "ℤ",
+                        "hover_information": "```lean\nInt : Type\n```\n***\nThe type of integers. It is defined as an inductive type based on the\nnatural number type `Nat` featuring two constructors: \"a natural\nnumber is an integer\", and \"the negation of a successor of a natural\nnumber is an integer\". The former represents integers between `0`\n(inclusive) and `∞`, and the latter integers between `-∞` and `-1`\n(inclusive).\n\nThis type is special-cased by the compiler. The runtime has a special\nrepresentation for `Int` which stores \"small\" signed numbers directly,\nand larger numbers use an arbitrary precision \"bignum\" library\n(usually [GMP](https://gmplib.org/)). A \"small number\" is an integer\nthat can be encoded with 63 bits (31 bits on 32-bits architectures).\n\n***\n*import Init.Data.Int.Basic*",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> ∧ <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n",
+                        "children": [
+                            {
+                                "formal_content": "<SLOT> ≠ <SLOT>",
+                                "hover_information": "```lean\nProp\n```\n***\n`a ≠ b`, or `Ne a b` is defined as `¬ (a = b)` or `a = b → False`,\nand asserts that `a` and `b` are not equal.\n",
+                                "children": [
+                                    {
+                                        "formal_content": "n",
+                                        "hover_information": "```lean\nn : ℤ\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "0",
+                                        "hover_information": "```lean\n0 : ℤ\n```",
+                                        "children": []
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "<SLOT> ∈ <SLOT>",
+                                "hover_information": "```lean\nProp\n```\n***\nThe membership relation `a ∈ s : Prop` where `a : α`, `s : γ`. ",
+                                "children": [
+                                    {
+                                        "formal_content": "<SLOT> : <SLOT>",
+                                        "hover_information": "```lean\nℤ√(-1)\n```\n***\nType ascription notation: `(0 : Int)` instructs Lean to process `0` as a value of type `Int`.\nAn empty type ascription `(e :)` elaborates `e` without the expected type.\nThis is occasionally useful when Lean's heuristics for filling arguments from the expected type\ndo not yield the right result.\n",
+                                        "children": [
+                                            {
+                                                "formal_content": "n",
+                                                "hover_information": "```lean\nn : ℤ\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "Zsqrtd <SLOT>",
+                                                "hover_information": "```lean\nZsqrtd (d : ℤ) : Type\n```\n***\nThe ring of integers adjoined with a square root of `d`.\nThese have the form `a + b √d` where `a b : ℤ`. The components\nare called `re` and `im` by analogy to the negative `d` case. \n***\n*import Mathlib.NumberTheory.Zsqrtd.Basic*```lean\nType\n```",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "-<SLOT>",
+                                                        "hover_information": "```lean\nℤ\n```\n***\n`-a` computes the negative or opposite of `a`.\nThe meaning of this notation is type-dependent. ",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "1",
+                                                                "hover_information": "```lean\n1 : ℤ\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "I",
+                                        "hover_information": "```lean\nI : Ideal (ℤ√(-1))\n```",
+                                        "children": []
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

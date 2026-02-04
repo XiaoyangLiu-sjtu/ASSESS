@@ -1,0 +1,117 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\n\n",
+        "formal_statement": "theorem zsqrtd_irreducible {n : ℤ} (hn : Squarefree n) (h : 3 < n) : Irreducible (2 : ℤ√(n : ℤ)) := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> <SLOT> <SLOT> : <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "{<SLOT> : <SLOT>}",
+                "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n",
+                "children": [
+                    {
+                        "formal_content": "n",
+                        "hover_information": "```lean\nn : ℤ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "ℤ",
+                        "hover_information": "```lean\nInt : Type\n```\n***\nThe type of integers. It is defined as an inductive type based on the\nnatural number type `Nat` featuring two constructors: \"a natural\nnumber is an integer\", and \"the negation of a successor of a natural\nnumber is an integer\". The former represents integers between `0`\n(inclusive) and `∞`, and the latter integers between `-∞` and `-1`\n(inclusive).\n\nThis type is special-cased by the compiler. The runtime has a special\nrepresentation for `Int` which stores \"small\" signed numbers directly,\nand larger numbers use an arbitrary precision \"bignum\" library\n(usually [GMP](https://gmplib.org/)). A \"small number\" is an integer\nthat can be encoded with 63 bits (31 bits on 32-bits architectures).\n\n***\n*import Init.Data.Int.Basic*",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hn",
+                        "hover_information": "```lean\nhn : Squarefree n\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Squarefree <SLOT>",
+                        "hover_information": "```lean\nSquarefree.{u_1} {R : Type u_1} [Monoid R] (r : R) : Prop\n```\n***\nAn element of a monoid is squarefree if the only squares that\ndivide it are the squares of units. \n***\n*import Mathlib.Algebra.Squarefree.Basic*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "n",
+                                "hover_information": "```lean\nn : ℤ\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "h",
+                        "hover_information": "```lean\nh : 3 < n\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> < <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` ",
+                        "children": [
+                            {
+                                "formal_content": "3",
+                                "hover_information": "```lean\n3 : ℤ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "n",
+                                "hover_information": "```lean\nn : ℤ\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "Irreducible <SLOT>",
+                "hover_information": "```lean\nIrreducible.{u_1} {α : Type u_1} [Monoid α] (p : α) : Prop\n```\n***\n`Irreducible p` states that `p` is non-unit and only factors into units.\n\nWe explicitly avoid stating that `p` is non-zero, this would require a semiring. Assuming only a\nmonoid allows us to reuse irreducible for associated elements.\n\n***\n*import Mathlib.Algebra.Associated*```lean\nProp\n```",
+                "children": [
+                    {
+                        "formal_content": "<SLOT> : <SLOT>",
+                        "hover_information": "```lean\n2 : ℤ√n\n```\n***\nType ascription notation: `(0 : Int)` instructs Lean to process `0` as a value of type `Int`.\nAn empty type ascription `(e :)` elaborates `e` without the expected type.\nThis is occasionally useful when Lean's heuristics for filling arguments from the expected type\ndo not yield the right result.\n",
+                        "children": [
+                            {
+                                "formal_content": "2",
+                                "hover_information": "```lean\n2 : ℤ√n\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "ℤ√<SLOT>",
+                                "hover_information": "```lean\nType\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "<SLOT> : <SLOT>",
+                                        "hover_information": "```lean\nn : ℤ\n```\n***\nType ascription notation: `(0 : Int)` instructs Lean to process `0` as a value of type `Int`.\nAn empty type ascription `(e :)` elaborates `e` without the expected type.\nThis is occasionally useful when Lean's heuristics for filling arguments from the expected type\ndo not yield the right result.\n",
+                                        "children": [
+                                            {
+                                                "formal_content": "n",
+                                                "hover_information": "```lean\nn : ℤ\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "ℤ",
+                                                "hover_information": "```lean\nInt : Type\n```\n***\nThe type of integers. It is defined as an inductive type based on the\nnatural number type `Nat` featuring two constructors: \"a natural\nnumber is an integer\", and \"the negation of a successor of a natural\nnumber is an integer\". The former represents integers between `0`\n(inclusive) and `∞`, and the latter integers between `-∞` and `-1`\n(inclusive).\n\nThis type is special-cased by the compiler. The runtime has a special\nrepresentation for `Int` which stores \"small\" signed numbers directly,\nand larger numbers use an arbitrary precision \"bignum\" library\n(usually [GMP](https://gmplib.org/)). A \"small number\" is an integer\nthat can be encoded with 63 bits (31 bits on 32-bits architectures).\n\n***\n*import Init.Data.Int.Basic*",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

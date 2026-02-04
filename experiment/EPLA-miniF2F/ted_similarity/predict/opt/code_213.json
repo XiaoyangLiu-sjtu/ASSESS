@@ -1,0 +1,51 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\nopen Nat\nopen Multiplicative\n\n",
+        "formal_statement": "theorem tm_name : 24 * (-449) ≡ 15 [ZMOD 1199] := by sorry"
+    },
+    {
+        "formal_content": ": <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "<SLOT> ≡ <SLOT> [ZMOD <SLOT>]",
+                "hover_information": "```lean\nProp\n```\n***\n`a ≡ b [ZMOD n]` when `a % n = b % n`. ",
+                "children": [
+                    {
+                        "formal_content": "<SLOT> * <SLOT>",
+                        "hover_information": "```lean\nℤ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                        "children": [
+                            {
+                                "formal_content": "24",
+                                "hover_information": "```lean\n24 : ℤ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "-<SLOT>",
+                                "hover_information": "```lean\nℤ\n```\n***\n`-a` computes the negative or opposite of `a`.\nThe meaning of this notation is type-dependent. ",
+                                "children": [
+                                    {
+                                        "formal_content": "449",
+                                        "hover_information": "```lean\n449 : ℤ\n```",
+                                        "children": []
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "formal_content": "15",
+                        "hover_information": "```lean\n15 : ℤ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "1199",
+                        "hover_information": "```lean\n1199 : ℤ\n```",
+                        "children": []
+                    }
+                ]
+            }
+        ]
+    }
+]

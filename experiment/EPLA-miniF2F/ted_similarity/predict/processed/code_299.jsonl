@@ -1,0 +1,58 @@
+{"{:}": [[5, 28], [5, 41]], "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n"}
+{":": [[5, 28], [5, 149]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"a": [[5, 29], [5, 30]], "hover_information": "```lean\na : ℝ\n```"}
+{"b": [[5, 31], [5, 32]], "hover_information": "```lean\nb : ℝ\n```"}
+{"c": [[5, 33], [5, 34]], "hover_information": "```lean\nc : ℝ\n```"}
+{"d": [[5, 35], [5, 36]], "hover_information": "```lean\nd : ℝ\n```"}
+{"ℝ": [[5, 39], [5, 40]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{":": [[5, 42], [5, 54]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"ha": [[5, 43], [5, 45]], "hover_information": "```lean\nha : 0 < a\n```"}
+{"0": [[5, 48], [5, 49]], "hover_information": "```lean\n0 : ℝ\n```"}
+{" < ": [[5, 48], [5, 53]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{"a": [[5, 52], [5, 53]], "hover_information": "```lean\na : ℝ\n```"}
+{":": [[5, 55], [5, 67]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hb": [[5, 56], [5, 58]], "hover_information": "```lean\nhb : 0 < b\n```"}
+{"0": [[5, 61], [5, 62]], "hover_information": "```lean\n0 : ℝ\n```"}
+{" < ": [[5, 61], [5, 66]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{"b": [[5, 65], [5, 66]], "hover_information": "```lean\nb : ℝ\n```"}
+{":": [[5, 68], [5, 80]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hc": [[5, 69], [5, 71]], "hover_information": "```lean\nhc : 0 < c\n```"}
+{"0": [[5, 74], [5, 75]], "hover_information": "```lean\n0 : ℝ\n```"}
+{" < ": [[5, 74], [5, 79]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{"c": [[5, 78], [5, 79]], "hover_information": "```lean\nc : ℝ\n```"}
+{":": [[5, 81], [5, 93]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hd": [[5, 82], [5, 84]], "hover_information": "```lean\nhd : 0 < d\n```"}
+{"0": [[5, 87], [5, 88]], "hover_information": "```lean\n0 : ℝ\n```"}
+{" < ": [[5, 87], [5, 92]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{"d": [[5, 91], [5, 92]], "hover_information": "```lean\nd : ℝ\n```"}
+{"a": [[5, 96], [5, 97]], "hover_information": "```lean\na : ℝ\n```"}
+{"^": [[5, 96], [5, 99]], "hover_information": "```lean\nℝ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{" / ": [[5, 96], [5, 103]], "hover_information": "```lean\nℝ\n```\n***\n`a / b` computes the result of dividing `a` by `b`.\nThe meaning of this notation is type-dependent.\n* For most types like `Nat`, `Int`, `Rat`, `Real`, `a / 0` is defined to be `0`.\n* For `Nat`, `a / b` rounds downwards.\n* For `Int`, `a / b` rounds downwards if `b` is positive or upwards if `b` is negative.\n  It is implemented as `Int.ediv`, the unique function satisfiying\n  `a % b + b * (a / b) = a` and `0 ≤ a % b < natAbs b` for `b ≠ 0`.\n  Other rounding conventions are available using the functions\n  `Int.fdiv` (floor rounding) and `Int.div` (truncation rounding).\n* For `Float`, `a / 0` follows the IEEE 754 semantics for division,\n  usually resulting in `inf` or `nan`. "}
+{" + ": [[5, 96], [5, 113]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[5, 96], [5, 123]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[5, 96], [5, 133]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" ≥ ": [[5, 96], [5, 149]], "hover_information": "```lean\nProp\n```\n***\n`a ≥ b` is an abbreviation for `b ≤ a`. "}
+{"2": [[5, 98], [5, 99]], "hover_information": "```lean\n2 : ℕ\n```"}
+{"b": [[5, 102], [5, 103]], "hover_information": "```lean\nb : ℝ\n```"}
+{"b": [[5, 106], [5, 107]], "hover_information": "```lean\nb : ℝ\n```"}
+{"^": [[5, 106], [5, 109]], "hover_information": "```lean\nℝ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{" / ": [[5, 106], [5, 113]], "hover_information": "```lean\nℝ\n```\n***\n`a / b` computes the result of dividing `a` by `b`.\nThe meaning of this notation is type-dependent.\n* For most types like `Nat`, `Int`, `Rat`, `Real`, `a / 0` is defined to be `0`.\n* For `Nat`, `a / b` rounds downwards.\n* For `Int`, `a / b` rounds downwards if `b` is positive or upwards if `b` is negative.\n  It is implemented as `Int.ediv`, the unique function satisfiying\n  `a % b + b * (a / b) = a` and `0 ≤ a % b < natAbs b` for `b ≠ 0`.\n  Other rounding conventions are available using the functions\n  `Int.fdiv` (floor rounding) and `Int.div` (truncation rounding).\n* For `Float`, `a / 0` follows the IEEE 754 semantics for division,\n  usually resulting in `inf` or `nan`. "}
+{"2": [[5, 108], [5, 109]], "hover_information": "```lean\n2 : ℕ\n```"}
+{"c": [[5, 112], [5, 113]], "hover_information": "```lean\nc : ℝ\n```"}
+{"c": [[5, 116], [5, 117]], "hover_information": "```lean\nc : ℝ\n```"}
+{"^": [[5, 116], [5, 119]], "hover_information": "```lean\nℝ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{" / ": [[5, 116], [5, 123]], "hover_information": "```lean\nℝ\n```\n***\n`a / b` computes the result of dividing `a` by `b`.\nThe meaning of this notation is type-dependent.\n* For most types like `Nat`, `Int`, `Rat`, `Real`, `a / 0` is defined to be `0`.\n* For `Nat`, `a / b` rounds downwards.\n* For `Int`, `a / b` rounds downwards if `b` is positive or upwards if `b` is negative.\n  It is implemented as `Int.ediv`, the unique function satisfiying\n  `a % b + b * (a / b) = a` and `0 ≤ a % b < natAbs b` for `b ≠ 0`.\n  Other rounding conventions are available using the functions\n  `Int.fdiv` (floor rounding) and `Int.div` (truncation rounding).\n* For `Float`, `a / 0` follows the IEEE 754 semantics for division,\n  usually resulting in `inf` or `nan`. "}
+{"2": [[5, 118], [5, 119]], "hover_information": "```lean\n2 : ℕ\n```"}
+{"d": [[5, 122], [5, 123]], "hover_information": "```lean\nd : ℝ\n```"}
+{"d": [[5, 126], [5, 127]], "hover_information": "```lean\nd : ℝ\n```"}
+{"^": [[5, 126], [5, 129]], "hover_information": "```lean\nℝ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{" / ": [[5, 126], [5, 133]], "hover_information": "```lean\nℝ\n```\n***\n`a / b` computes the result of dividing `a` by `b`.\nThe meaning of this notation is type-dependent.\n* For most types like `Nat`, `Int`, `Rat`, `Real`, `a / 0` is defined to be `0`.\n* For `Nat`, `a / b` rounds downwards.\n* For `Int`, `a / b` rounds downwards if `b` is positive or upwards if `b` is negative.\n  It is implemented as `Int.ediv`, the unique function satisfiying\n  `a % b + b * (a / b) = a` and `0 ≤ a % b < natAbs b` for `b ≠ 0`.\n  Other rounding conventions are available using the functions\n  `Int.fdiv` (floor rounding) and `Int.div` (truncation rounding).\n* For `Float`, `a / 0` follows the IEEE 754 semantics for division,\n  usually resulting in `inf` or `nan`. "}
+{"2": [[5, 128], [5, 129]], "hover_information": "```lean\n2 : ℕ\n```"}
+{"a": [[5, 132], [5, 133]], "hover_information": "```lean\na : ℝ\n```"}
+{"a": [[5, 136], [5, 137]], "hover_information": "```lean\na : ℝ\n```"}
+{" + ": [[5, 136], [5, 141]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[5, 136], [5, 145]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[5, 136], [5, 149]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"b": [[5, 140], [5, 141]], "hover_information": "```lean\nb : ℝ\n```"}
+{"c": [[5, 144], [5, 145]], "hover_information": "```lean\nc : ℝ\n```"}
+{"d": [[5, 148], [5, 149]], "hover_information": "```lean\nd : ℝ\n```"}

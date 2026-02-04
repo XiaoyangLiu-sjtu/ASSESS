@@ -1,0 +1,26 @@
+{":": [[6, 24], [6, 84]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"Irreducible ": [[6, 26], [6, 84]], "hover_information": "```lean\nIrreducible.{u_1} {α : Type u_1} [Monoid α] (p : α) : Prop\n```\n***\n`Irreducible p` states that `p` is non-unit and only factors into units.\n\nWe explicitly avoid stating that `p` is non-zero, this would require a semiring. Assuming only a\nmonoid allows us to reuse irreducible for associated elements.\n\n***\n*import Mathlib.Algebra.Associated*```lean\nProp\n```"}
+{" : ": [[6, 38], [6, 84]], "hover_information": "```lean\nℤ[X]\n```\n***\nType ascription notation: `(0 : Int)` instructs Lean to process `0` as a value of type `Int`.\nAn empty type ascription `(e :)` elaborates `e` without the expected type.\nThis is occasionally useful when Lean's heuristics for filling arguments from the expected type\ndo not yield the right result.\n"}
+{"X": [[6, 39], [6, 40]], "hover_information": "```lean\nPolynomial.X.{u} {R : Type u} [Semiring R] : R[X]\n```\n***\n`X` is the polynomial variable (aka indeterminate). \n***\n*import Mathlib.Algebra.Polynomial.Basic*"}
+{"^": [[6, 39], [6, 42]], "hover_information": "```lean\nℤ[X]\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[6, 39], [6, 50]], "hover_information": "```lean\nℤ[X]\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[6, 39], [6, 58]], "hover_information": "```lean\nℤ[X]\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[6, 39], [6, 64]], "hover_information": "```lean\nℤ[X]\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[6, 39], [6, 68]], "hover_information": "```lean\nℤ[X]\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"4": [[6, 41], [6, 42]], "hover_information": "```lean\n4 : ℕ\n```"}
+{"4": [[6, 45], [6, 46]], "hover_information": "```lean\n4 : ℤ[X]\n```"}
+{"*": [[6, 45], [6, 50]], "hover_information": "```lean\nℤ[X]\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"X": [[6, 47], [6, 48]], "hover_information": "```lean\nPolynomial.X.{u} {R : Type u} [Semiring R] : R[X]\n```\n***\n`X` is the polynomial variable (aka indeterminate). \n***\n*import Mathlib.Algebra.Polynomial.Basic*"}
+{"^": [[6, 47], [6, 50]], "hover_information": "```lean\nℤ[X]\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{"3": [[6, 49], [6, 50]], "hover_information": "```lean\n3 : ℕ\n```"}
+{"6": [[6, 53], [6, 54]], "hover_information": "```lean\n6 : ℤ[X]\n```"}
+{"*": [[6, 53], [6, 58]], "hover_information": "```lean\nℤ[X]\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"X": [[6, 55], [6, 56]], "hover_information": "```lean\nPolynomial.X.{u} {R : Type u} [Semiring R] : R[X]\n```\n***\n`X` is the polynomial variable (aka indeterminate). \n***\n*import Mathlib.Algebra.Polynomial.Basic*"}
+{"^": [[6, 55], [6, 58]], "hover_information": "```lean\nℤ[X]\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{"2": [[6, 57], [6, 58]], "hover_information": "```lean\n2 : ℕ\n```"}
+{"2": [[6, 61], [6, 62]], "hover_information": "```lean\n2 : ℤ[X]\n```"}
+{"*": [[6, 61], [6, 64]], "hover_information": "```lean\nℤ[X]\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"X": [[6, 63], [6, 64]], "hover_information": "```lean\nPolynomial.X.{u} {R : Type u} [Semiring R] : R[X]\n```\n***\n`X` is the polynomial variable (aka indeterminate). \n***\n*import Mathlib.Algebra.Polynomial.Basic*"}
+{"1": [[6, 67], [6, 68]], "hover_information": "```lean\n1 : ℤ[X]\n```"}
+{"Polynomial ": [[6, 71], [6, 83]], "hover_information": "```lean\nPolynomial.{u_1} (R : Type u_1) [Semiring R] : Type u_1\n```\n***\n`Polynomial R` is the type of univariate polynomials over `R`.\n\nPolynomials should be seen as (semi-)rings with the additional constructor `X`.\nThe embedding from `R` is called `C`. \n***\n*import Mathlib.Algebra.Polynomial.Basic*```lean\nType\n```"}
+{"ℤ": [[6, 82], [6, 83]], "hover_information": "```lean\nInt : Type\n```\n***\nThe type of integers. It is defined as an inductive type based on the\nnatural number type `Nat` featuring two constructors: \"a natural\nnumber is an integer\", and \"the negation of a successor of a natural\nnumber is an integer\". The former represents integers between `0`\n(inclusive) and `∞`, and the latter integers between `-∞` and `-1`\n(inclusive).\n\nThis type is special-cased by the compiler. The runtime has a special\nrepresentation for `Int` which stores \"small\" signed numbers directly,\nand larger numbers use an arbitrary precision \"bignum\" library\n(usually [GMP](https://gmplib.org/)). A \"small number\" is an integer\nthat can be encoded with 63 bits (31 bits on 32-bits architectures).\n\n***\n*import Init.Data.Int.Basic*"}

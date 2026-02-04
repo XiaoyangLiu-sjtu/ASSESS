@@ -1,0 +1,125 @@
+{":": [[8, 21], [8, 32]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{":": [[8, 21], [8, 356]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"R": [[8, 22], [8, 23]], "hover_information": "```lean\nR : Type u_1\n```"}
+{"Type*": [[8, 26], [8, 31]], "hover_information": "The syntax `variable (X Y ... Z : Type*)` creates a new distinct implicit universe variable\n`> 0` for each variable in the sequence. "}
+{"[]": [[8, 33], [8, 45]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"CommRing ": [[8, 34], [8, 44]], "hover_information": "```lean\nCommRing.{u} (α : Type u) : Type u\n```\n***\nA commutative ring is a ring with commutative multiplication. \n***\n*import Mathlib.Algebra.Ring.Defs*```lean\nType u_1\n```"}
+{"R": [[8, 43], [8, 44]], "hover_information": "```lean\nR : Type u_1\n```"}
+{"[]": [[8, 46], [8, 58]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"IsDomain ": [[8, 47], [8, 57]], "hover_information": "```lean\nIsDomain.{u} (α : Type u) [Semiring α] : Prop\n```\n***\nA domain is a nontrivial semiring such that multiplication by a non zero element\nis cancellative on both sides. In other words, a nontrivial semiring `R` satisfying\n`∀ {a b c : R}, a ≠ 0 → a * b = a * c → b = c` and\n`∀ {a b c : R}, b ≠ 0 → a * b = c * b → a = c`.\n\nThis is implemented as a mixin for `Semiring α`.\nTo obtain an integral domain use `[CommRing α] [IsDomain α]`. \n***\n*import Mathlib.Algebra.Ring.Defs*```lean\nProp\n```"}
+{"R": [[8, 56], [8, 57]], "hover_information": "```lean\nR : Type u_1\n```"}
+{" ∧ ": [[8, 61], [8, 331]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{" → ": [[8, 61], [8, 356]], "hover_information": "```lean\nProp\n```"}
+{"∀   : , ": [[8, 62], [8, 193]], "hover_information": "```lean\nProp\n```"}
+{"a": [[8, 64], [8, 65]], "hover_information": "```lean\na : R\n```"}
+{"b": [[8, 66], [8, 67]], "hover_information": "```lean\nb : R\n```"}
+{"R": [[8, 70], [8, 71]], "hover_information": "```lean\nR : Type u_1\n```"}
+{"a": [[8, 73], [8, 74]], "hover_information": "```lean\na : R\n```"}
+{" ≠ ": [[8, 73], [8, 78]], "hover_information": "```lean\nProp\n```\n***\n`a ≠ b`, or `Ne a b` is defined as `¬ (a = b)` or `a = b → False`,\nand asserts that `a` and `b` are not equal.\n"}
+{" → ": [[8, 73], [8, 193]], "hover_information": "```lean\nProp\n```"}
+{"0": [[8, 77], [8, 78]], "hover_information": "```lean\n0 : R\n```"}
+{"b": [[8, 81], [8, 82]], "hover_information": "```lean\nb : R\n```"}
+{" ≠ ": [[8, 81], [8, 86]], "hover_information": "```lean\nProp\n```\n***\n`a ≠ b`, or `Ne a b` is defined as `¬ (a = b)` or `a = b → False`,\nand asserts that `a` and `b` are not equal.\n"}
+{" → ": [[8, 81], [8, 193]], "hover_information": "```lean\nProp\n```"}
+{"0": [[8, 85], [8, 86]], "hover_information": "```lean\n0 : R\n```"}
+{"∃  : , ": [[8, 89], [8, 193]], "hover_information": "```lean\nProp\n```"}
+{"g": [[8, 91], [8, 92]], "hover_information": "```lean\ng : R\n```"}
+{"R": [[8, 95], [8, 96]], "hover_information": "```lean\nR : Type u_1\n```"}
+{"g": [[8, 98], [8, 99]], "hover_information": "```lean\ng : R\n```"}
+{" ≠ ": [[8, 98], [8, 103]], "hover_information": "```lean\nProp\n```\n***\n`a ≠ b`, or `Ne a b` is defined as `¬ (a = b)` or `a = b → False`,\nand asserts that `a` and `b` are not equal.\n"}
+{" ∧ ": [[8, 98], [8, 193]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"0": [[8, 102], [8, 103]], "hover_information": "```lean\n0 : R\n```"}
+{"g": [[8, 106], [8, 107]], "hover_information": "```lean\ng : R\n```"}
+{" ∣ ": [[8, 106], [8, 111]], "hover_information": "```lean\nProp\n```\n***\nDivisibility. `a ∣ b` (typed as `\\|`) means that there is some `c` such that `b = a * c`. "}
+{" ∧ ": [[8, 106], [8, 193]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"a": [[8, 110], [8, 111]], "hover_information": "```lean\na : R\n```"}
+{"g": [[8, 114], [8, 115]], "hover_information": "```lean\ng : R\n```"}
+{" ∣ ": [[8, 114], [8, 119]], "hover_information": "```lean\nProp\n```\n***\nDivisibility. `a ∣ b` (typed as `\\|`) means that there is some `c` such that `b = a * c`. "}
+{" ∧ ": [[8, 114], [8, 193]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"b": [[8, 118], [8, 119]], "hover_information": "```lean\nb : R\n```"}
+{" ∧ ": [[8, 122], [8, 193]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"∀  : , ": [[8, 123], [8, 161]], "hover_information": "```lean\nProp\n```"}
+{"h": [[8, 125], [8, 126]], "hover_information": "```lean\nh : R\n```"}
+{"R": [[8, 129], [8, 130]], "hover_information": "```lean\nR : Type u_1\n```"}
+{"h": [[8, 132], [8, 133]], "hover_information": "```lean\nh : R\n```"}
+{" ≠ ": [[8, 132], [8, 137]], "hover_information": "```lean\nProp\n```\n***\n`a ≠ b`, or `Ne a b` is defined as `¬ (a = b)` or `a = b → False`,\nand asserts that `a` and `b` are not equal.\n"}
+{" → ": [[8, 132], [8, 161]], "hover_information": "```lean\nProp\n```"}
+{"0": [[8, 136], [8, 137]], "hover_information": "```lean\n0 : R\n```"}
+{"h": [[8, 140], [8, 141]], "hover_information": "```lean\nh : R\n```"}
+{" ∣ ": [[8, 140], [8, 145]], "hover_information": "```lean\nProp\n```\n***\nDivisibility. `a ∣ b` (typed as `\\|`) means that there is some `c` such that `b = a * c`. "}
+{" → ": [[8, 140], [8, 161]], "hover_information": "```lean\nProp\n```"}
+{"a": [[8, 144], [8, 145]], "hover_information": "```lean\na : R\n```"}
+{"h": [[8, 148], [8, 149]], "hover_information": "```lean\nh : R\n```"}
+{" ∣ ": [[8, 148], [8, 153]], "hover_information": "```lean\nProp\n```\n***\nDivisibility. `a ∣ b` (typed as `\\|`) means that there is some `c` such that `b = a * c`. "}
+{" → ": [[8, 148], [8, 161]], "hover_information": "```lean\nProp\n```"}
+{"b": [[8, 152], [8, 153]], "hover_information": "```lean\nb : R\n```"}
+{"h": [[8, 156], [8, 157]], "hover_information": "```lean\nh : R\n```"}
+{" ∣ ": [[8, 156], [8, 161]], "hover_information": "```lean\nProp\n```\n***\nDivisibility. `a ∣ b` (typed as `\\|`) means that there is some `c` such that `b = a * c`. "}
+{"g": [[8, 160], [8, 161]], "hover_information": "```lean\ng : R\n```"}
+{"∃   : , ": [[8, 165], [8, 193]], "hover_information": "```lean\nProp\n```"}
+{"r": [[8, 167], [8, 168]], "hover_information": "```lean\nr : R\n```"}
+{"s": [[8, 169], [8, 170]], "hover_information": "```lean\ns : R\n```"}
+{"R": [[8, 173], [8, 174]], "hover_information": "```lean\nR : Type u_1\n```"}
+{"g": [[8, 176], [8, 177]], "hover_information": "```lean\ng : R\n```"}
+{" = ": [[8, 176], [8, 193]], "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n"}
+{"r": [[8, 180], [8, 181]], "hover_information": "```lean\nr : R\n```"}
+{" * ": [[8, 180], [8, 185]], "hover_information": "```lean\nR\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[8, 180], [8, 193]], "hover_information": "```lean\nR\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"a": [[8, 184], [8, 185]], "hover_information": "```lean\na : R\n```"}
+{"s": [[8, 188], [8, 189]], "hover_information": "```lean\ns : R\n```"}
+{" * ": [[8, 188], [8, 193]], "hover_information": "```lean\nR\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"b": [[8, 192], [8, 193]], "hover_information": "```lean\nb : R\n```"}
+{"∀   , ": [[8, 198], [8, 330]], "hover_information": "```lean\nProp\n```"}
+{":": [[8, 200], [8, 211]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"a": [[8, 201], [8, 202]], "hover_information": "```lean\na : ℕ → R\n```"}
+{"ℕ": [[8, 205], [8, 206]], "hover_information": "```lean\nNat : Type\n```\n***\nThe type of natural numbers, starting at zero. It is defined as an\ninductive type freely generated by \"zero is a natural number\" and\n\"the successor of a natural number is a natural number\".\n\nYou can prove a theorem `P n` about `n : Nat` by `induction n`, which will\nexpect a proof of the theorem for `P 0`, and a proof of `P (succ i)` assuming\na proof of `P i`. The same method also works to define functions by recursion\non natural numbers: induction and recursion are two expressions of the same\noperation from Lean's point of view.\n\n```\nopen Nat\nexample (n : Nat) : n < succ n := by\n  induction n with\n  | zero =>\n    show 0 < 1\n    decide\n  | succ i ih => -- ih : i < succ i\n    show succ i < succ (succ i)\n    exact Nat.succ_lt_succ ih\n```\n\nThis type is special-cased by both the kernel and the compiler:\n* The type of expressions contains \"`Nat` literals\" as a primitive constructor,\n  and the kernel knows how to reduce zero/succ expressions to nat literals.\n* If implemented naively, this type would represent a numeral `n` in unary as a\n  linked list with `n` links, which is horribly inefficient. Instead, the\n  runtime itself has a special representation for `Nat` which stores numbers up\n  to 2^63 directly and larger numbers use an arbitrary precision \"bignum\"\n  library (usually [GMP](https://gmplib.org/)).\n\n***\n*import Init.Prelude*"}
+{" → ": [[8, 205], [8, 210]], "hover_information": "```lean\nType u_1\n```"}
+{"R": [[8, 209], [8, 210]], "hover_information": "```lean\nR : Type u_1\n```"}
+{" → ": [[8, 213], [8, 330]], "hover_information": "```lean\nProp\n```"}
+{"∀  : , ": [[8, 214], [8, 230]], "hover_information": "```lean\nProp\n```"}
+{"i": [[8, 216], [8, 217]], "hover_information": "```lean\ni : ℕ\n```"}
+{"ℕ": [[8, 220], [8, 221]], "hover_information": "```lean\nNat : Type\n```\n***\nThe type of natural numbers, starting at zero. It is defined as an\ninductive type freely generated by \"zero is a natural number\" and\n\"the successor of a natural number is a natural number\".\n\nYou can prove a theorem `P n` about `n : Nat` by `induction n`, which will\nexpect a proof of the theorem for `P 0`, and a proof of `P (succ i)` assuming\na proof of `P i`. The same method also works to define functions by recursion\non natural numbers: induction and recursion are two expressions of the same\noperation from Lean's point of view.\n\n```\nopen Nat\nexample (n : Nat) : n < succ n := by\n  induction n with\n  | zero =>\n    show 0 < 1\n    decide\n  | succ i ih => -- ih : i < succ i\n    show succ i < succ (succ i)\n    exact Nat.succ_lt_succ ih\n```\n\nThis type is special-cased by both the kernel and the compiler:\n* The type of expressions contains \"`Nat` literals\" as a primitive constructor,\n  and the kernel knows how to reduce zero/succ expressions to nat literals.\n* If implemented naively, this type would represent a numeral `n` in unary as a\n  linked list with `n` links, which is horribly inefficient. Instead, the\n  runtime itself has a special representation for `Nat` which stores numbers up\n  to 2^63 directly and larger numbers use an arbitrary precision \"bignum\"\n  library (usually [GMP](https://gmplib.org/)).\n\n***\n*import Init.Prelude*"}
+{"a ": [[8, 223], [8, 226]], "hover_information": "```lean\na : ℕ → R\n``````lean\nR\n```"}
+{" ≠ ": [[8, 223], [8, 230]], "hover_information": "```lean\nProp\n```\n***\n`a ≠ b`, or `Ne a b` is defined as `¬ (a = b)` or `a = b → False`,\nand asserts that `a` and `b` are not equal.\n"}
+{"i": [[8, 225], [8, 226]], "hover_information": "```lean\ni : ℕ\n```"}
+{"0": [[8, 229], [8, 230]], "hover_information": "```lean\n0 : R\n```"}
+{" → ": [[8, 234], [8, 330]], "hover_information": "```lean\nProp\n```"}
+{"∀  : , ": [[8, 235], [8, 259]], "hover_information": "```lean\nProp\n```"}
+{"i": [[8, 237], [8, 238]], "hover_information": "```lean\ni : ℕ\n```"}
+{"ℕ": [[8, 241], [8, 242]], "hover_information": "```lean\nNat : Type\n```\n***\nThe type of natural numbers, starting at zero. It is defined as an\ninductive type freely generated by \"zero is a natural number\" and\n\"the successor of a natural number is a natural number\".\n\nYou can prove a theorem `P n` about `n : Nat` by `induction n`, which will\nexpect a proof of the theorem for `P 0`, and a proof of `P (succ i)` assuming\na proof of `P i`. The same method also works to define functions by recursion\non natural numbers: induction and recursion are two expressions of the same\noperation from Lean's point of view.\n\n```\nopen Nat\nexample (n : Nat) : n < succ n := by\n  induction n with\n  | zero =>\n    show 0 < 1\n    decide\n  | succ i ih => -- ih : i < succ i\n    show succ i < succ (succ i)\n    exact Nat.succ_lt_succ ih\n```\n\nThis type is special-cased by both the kernel and the compiler:\n* The type of expressions contains \"`Nat` literals\" as a primitive constructor,\n  and the kernel knows how to reduce zero/succ expressions to nat literals.\n* If implemented naively, this type would represent a numeral `n` in unary as a\n  linked list with `n` links, which is horribly inefficient. Instead, the\n  runtime itself has a special representation for `Nat` which stores numbers up\n  to 2^63 directly and larger numbers use an arbitrary precision \"bignum\"\n  library (usually [GMP](https://gmplib.org/)).\n\n***\n*import Init.Prelude*"}
+{"a ": [[8, 244], [8, 253]], "hover_information": "```lean\na : ℕ → R\n``````lean\nR\n```"}
+{" ∣ ": [[8, 244], [8, 259]], "hover_information": "```lean\nProp\n```\n***\nDivisibility. `a ∣ b` (typed as `\\|`) means that there is some `c` such that `b = a * c`. "}
+{"i": [[8, 247], [8, 248]], "hover_information": "```lean\ni : ℕ\n```"}
+{" + ": [[8, 247], [8, 252]], "hover_information": "```lean\nℕ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"1": [[8, 251], [8, 252]], "hover_information": "```lean\n1 : ℕ\n```"}
+{"a ": [[8, 256], [8, 259]], "hover_information": "```lean\na : ℕ → R\n``````lean\nR\n```"}
+{"i": [[8, 258], [8, 259]], "hover_information": "```lean\ni : ℕ\n```"}
+{"∃  : , ": [[8, 263], [8, 330]], "hover_information": "```lean\nProp\n```"}
+{"N": [[8, 265], [8, 266]], "hover_information": "```lean\nN : ℕ\n```"}
+{"ℕ": [[8, 269], [8, 270]], "hover_information": "```lean\nNat : Type\n```\n***\nThe type of natural numbers, starting at zero. It is defined as an\ninductive type freely generated by \"zero is a natural number\" and\n\"the successor of a natural number is a natural number\".\n\nYou can prove a theorem `P n` about `n : Nat` by `induction n`, which will\nexpect a proof of the theorem for `P 0`, and a proof of `P (succ i)` assuming\na proof of `P i`. The same method also works to define functions by recursion\non natural numbers: induction and recursion are two expressions of the same\noperation from Lean's point of view.\n\n```\nopen Nat\nexample (n : Nat) : n < succ n := by\n  induction n with\n  | zero =>\n    show 0 < 1\n    decide\n  | succ i ih => -- ih : i < succ i\n    show succ i < succ (succ i)\n    exact Nat.succ_lt_succ ih\n```\n\nThis type is special-cased by both the kernel and the compiler:\n* The type of expressions contains \"`Nat` literals\" as a primitive constructor,\n  and the kernel knows how to reduce zero/succ expressions to nat literals.\n* If implemented naively, this type would represent a numeral `n` in unary as a\n  linked list with `n` links, which is horribly inefficient. Instead, the\n  runtime itself has a special representation for `Nat` which stores numbers up\n  to 2^63 directly and larger numbers use an arbitrary precision \"bignum\"\n  library (usually [GMP](https://gmplib.org/)).\n\n***\n*import Init.Prelude*"}
+{"N": [[8, 272], [8, 273]], "hover_information": "```lean\nN : ℕ\n```"}
+{" > ": [[8, 272], [8, 277]], "hover_information": "```lean\nProp\n```\n***\n`a > b` is an abbreviation for `b < a`. "}
+{" ∧ ": [[8, 272], [8, 330]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"0": [[8, 276], [8, 277]], "hover_information": "```lean\n0 : ℕ\n```"}
+{"∀  : , ": [[8, 280], [8, 330]], "hover_information": "```lean\nProp\n```"}
+{"n": [[8, 282], [8, 283]], "hover_information": "```lean\nn : ℕ\n```"}
+{"ℕ": [[8, 286], [8, 287]], "hover_information": "```lean\nNat : Type\n```\n***\nThe type of natural numbers, starting at zero. It is defined as an\ninductive type freely generated by \"zero is a natural number\" and\n\"the successor of a natural number is a natural number\".\n\nYou can prove a theorem `P n` about `n : Nat` by `induction n`, which will\nexpect a proof of the theorem for `P 0`, and a proof of `P (succ i)` assuming\na proof of `P i`. The same method also works to define functions by recursion\non natural numbers: induction and recursion are two expressions of the same\noperation from Lean's point of view.\n\n```\nopen Nat\nexample (n : Nat) : n < succ n := by\n  induction n with\n  | zero =>\n    show 0 < 1\n    decide\n  | succ i ih => -- ih : i < succ i\n    show succ i < succ (succ i)\n    exact Nat.succ_lt_succ ih\n```\n\nThis type is special-cased by both the kernel and the compiler:\n* The type of expressions contains \"`Nat` literals\" as a primitive constructor,\n  and the kernel knows how to reduce zero/succ expressions to nat literals.\n* If implemented naively, this type would represent a numeral `n` in unary as a\n  linked list with `n` links, which is horribly inefficient. Instead, the\n  runtime itself has a special representation for `Nat` which stores numbers up\n  to 2^63 directly and larger numbers use an arbitrary precision \"bignum\"\n  library (usually [GMP](https://gmplib.org/)).\n\n***\n*import Init.Prelude*"}
+{"n": [[8, 289], [8, 290]], "hover_information": "```lean\nn : ℕ\n```"}
+{" ≥ ": [[8, 289], [8, 294]], "hover_information": "```lean\nProp\n```\n***\n`a ≥ b` is an abbreviation for `b ≤ a`. "}
+{" → ": [[8, 289], [8, 330]], "hover_information": "```lean\nProp\n```"}
+{"N": [[8, 293], [8, 294]], "hover_information": "```lean\nN : ℕ\n```"}
+{"∃  : , ": [[8, 297], [8, 330]], "hover_information": "```lean\nProp\n```"}
+{"u": [[8, 299], [8, 300]], "hover_information": "```lean\nu : R\n```"}
+{"R": [[8, 303], [8, 304]], "hover_information": "```lean\nR : Type u_1\n```"}
+{"IsUnit ": [[8, 306], [8, 314]], "hover_information": "```lean\nIsUnit.{u_1} {M : Type u_1} [Monoid M] (a : M) : Prop\n```\n***\nAn element `a : M` of a `Monoid` is a unit if it has a two-sided inverse.\nThe actual definition says that `a` is equal to some `u : Mˣ`, where\n`Mˣ` is a bundled version of `IsUnit`. \n***\n*import Mathlib.Algebra.Group.Units*```lean\nProp\n```"}
+{" ∧ ": [[8, 306], [8, 330]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"u": [[8, 313], [8, 314]], "hover_information": "```lean\nu : R\n```"}
+{"a ": [[8, 317], [8, 320]], "hover_information": "```lean\na : ℕ → R\n``````lean\nR\n```"}
+{" = ": [[8, 317], [8, 330]], "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n"}
+{"n": [[8, 319], [8, 320]], "hover_information": "```lean\nn : ℕ\n```"}
+{"u": [[8, 323], [8, 324]], "hover_information": "```lean\nu : R\n```"}
+{" * ": [[8, 323], [8, 330]], "hover_information": "```lean\nR\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"a ": [[8, 327], [8, 330]], "hover_information": "```lean\na : ℕ → R\n``````lean\nR\n```"}
+{"N": [[8, 329], [8, 330]], "hover_information": "```lean\nN : ℕ\n```"}
+{"IsPrincipalIdealRing ": [[8, 334], [8, 356]], "hover_information": "```lean\nIsPrincipalIdealRing.{u} (R : Type u) [Semiring R] : Prop\n```\n***\nA ring is a principal ideal ring if all (left) ideals are principal. \n***\n*import Mathlib.RingTheory.Ideal.Basic*```lean\nProp\n```"}
+{"R": [[8, 355], [8, 356]], "hover_information": "```lean\nR : Type u_1\n```"}

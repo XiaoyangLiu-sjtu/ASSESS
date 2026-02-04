@@ -1,0 +1,187 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\nopen Equiv Finset\nopen scoped List in\n",
+        "formal_statement": "theorem eq_nil_of_mul_eq_one {α : Type u_1} {σ τ : Perm α} (hστ : σ * τ = 1) (h : {x | σ x ≠ x} = ∅) : σ = 1 ∧ τ = 1 := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> <SLOT> <SLOT> <SLOT> : <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "{<SLOT> : <SLOT>}",
+                "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n",
+                "children": [
+                    {
+                        "formal_content": "α",
+                        "hover_information": "```lean\nα : Type u_1\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Type u_1",
+                        "hover_information": "A type universe. `Type ≡ Type 0`, `Type u ≡ Sort (u + 1)`. ",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "formal_content": "{<SLOT> <SLOT> : <SLOT>}",
+                "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n",
+                "children": [
+                    {
+                        "formal_content": "σ",
+                        "hover_information": "```lean\nσ : Perm α\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "τ",
+                        "hover_information": "```lean\nτ : Perm α\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Perm <SLOT>",
+                        "hover_information": "```lean\nEquiv.Perm.{u_1} (α : Sort u_1) : Sort (max 1 u_1)\n```\n***\n`Perm α` is the type of bijections from `α` to itself. \n***\n*import Mathlib.Logic.Equiv.Defs*```lean\nType u_1\n```",
+                        "children": [
+                            {
+                                "formal_content": "α",
+                                "hover_information": "```lean\nα : Type u_1\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hστ",
+                        "hover_information": "```lean\nhστ : σ * τ = 1\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> = <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n",
+                        "children": [
+                            {
+                                "formal_content": "<SLOT> * <SLOT>",
+                                "hover_information": "```lean\nPerm α\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                "children": [
+                                    {
+                                        "formal_content": "σ",
+                                        "hover_information": "```lean\nσ : Perm α\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "τ",
+                                        "hover_information": "```lean\nτ : Perm α\n```",
+                                        "children": []
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "1",
+                                "hover_information": "```lean\n1 : Perm α\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "h",
+                        "hover_information": "```lean\nh : {x | σ x ≠ x} = ∅\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> = <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n",
+                        "children": [
+                            {
+                                "formal_content": "{<SLOT> | <SLOT>}",
+                                "hover_information": "```lean\nSet α\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "x",
+                                        "hover_information": "```lean\nx : α\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "<SLOT> ≠ <SLOT>",
+                                        "hover_information": "```lean\nProp\n```\n***\n`a ≠ b`, or `Ne a b` is defined as `¬ (a = b)` or `a = b → False`,\nand asserts that `a` and `b` are not equal.\n",
+                                        "children": [
+                                            {
+                                                "formal_content": "σ <SLOT>",
+                                                "hover_information": "```lean\nσ : Perm α\n``````lean\nα\n```",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "x",
+                                                        "hover_information": "```lean\nx : α\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "formal_content": "x",
+                                                "hover_information": "```lean\nx : α\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "∅",
+                                "hover_information": "```lean\n∅ : Set α\n```\n***\n`∅` or `{}` is the empty set or empty collection.\nIt is supported by the `EmptyCollection` typeclass. ",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> ∧ <SLOT>",
+                "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n",
+                "children": [
+                    {
+                        "formal_content": "<SLOT> = <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n",
+                        "children": [
+                            {
+                                "formal_content": "σ",
+                                "hover_information": "```lean\nσ : Perm α\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "1",
+                                "hover_information": "```lean\n1 : Perm α\n```",
+                                "children": []
+                            }
+                        ]
+                    },
+                    {
+                        "formal_content": "<SLOT> = <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n",
+                        "children": [
+                            {
+                                "formal_content": "τ",
+                                "hover_information": "```lean\nτ : Perm α\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "1",
+                                "hover_information": "```lean\n1 : Perm α\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

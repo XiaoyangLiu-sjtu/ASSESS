@@ -1,0 +1,30 @@
+{"{:}": [[3, 47], [3, 61]], "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n"}
+{":": [[3, 47], [3, 199]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"ι": [[3, 48], [3, 49]], "hover_information": "```lean\nι : Sort u_1\n```"}
+{"Sort u_1": [[3, 52], [3, 60]], "hover_information": "A specific universe in Lean's infinite hierarchy of universes. "}
+{"{:}": [[3, 62], [3, 76]], "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n"}
+{"X": [[3, 63], [3, 64]], "hover_information": "```lean\nX : Type u_2\n```"}
+{"Type u_2": [[3, 67], [3, 75]], "hover_information": "A type universe. `Type ≡ Type 0`, `Type u ≡ Sort (u + 1)`. "}
+{":": [[3, 77], [3, 109]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"collections": [[3, 79], [3, 90]], "hover_information": "```lean\ncollections : ι → Set (Set X)\n```"}
+{"ι": [[3, 93], [3, 94]], "hover_information": "```lean\nι : Sort u_1\n```"}
+{" → ": [[3, 93], [3, 108]], "hover_information": "```lean\nSort (max u_1 (u_2 + 1))\n```"}
+{"Set ": [[3, 97], [3, 108]], "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType u_2\n```"}
+{"Set ": [[3, 102], [3, 107]], "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType u_2\n```"}
+{"X": [[3, 106], [3, 107]], "hover_information": "```lean\nX : Type u_2\n```"}
+{":": [[3, 110], [3, 148]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"topologies": [[3, 112], [3, 122]], "hover_information": "```lean\ntopologies : ι → TopologicalSpace X\n```"}
+{"ι": [[3, 125], [3, 126]], "hover_information": "```lean\nι : Sort u_1\n```"}
+{" → ": [[3, 125], [3, 147]], "hover_information": "```lean\nSort (max u_1 (u_2 + 1))\n```"}
+{"TopologicalSpace ": [[3, 129], [3, 147]], "hover_information": "```lean\nTopologicalSpace.{u} (X : Type u) : Type u\n```\n***\nA topology on `X`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nType u_2\n```"}
+{"X": [[3, 146], [3, 147]], "hover_information": "```lean\nX : Type u_2\n```"}
+{"∃!  : , ": [[3, 151], [3, 199]], "hover_information": "```lean\nProp\n```\n***\n`∃! x : α, p x` means that there exists a unique `x` in `α` such that `p x`.\nThis is notation for `ExistsUnique (fun (x : α) ↦ p x)`.\n\nThis notation does not allow multiple binders like `∃! (x : α) (y : β), p x y`\nas a shorthand for `∃! (x : α), ∃! (y : β), p x y` since it is liable to be misunderstood.\nOften, the intended meaning is instead `∃! q : α × β, p q.1 q.2`.\n"}
+{"t": [[3, 154], [3, 155]], "hover_information": "```lean\nt : TopologicalSpace X\n```"}
+{"TopologicalSpace ": [[3, 158], [3, 176]], "hover_information": "```lean\nTopologicalSpace.{u} (X : Type u) : Type u\n```\n***\nA topology on `X`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nType u_2\n```"}
+{"X": [[3, 175], [3, 176]], "hover_information": "```lean\nX : Type u_2\n```"}
+{"∀ , ": [[3, 178], [3, 199]], "hover_information": "```lean\nProp\n```"}
+{"i": [[3, 180], [3, 181]], "hover_information": "```lean\ni : ι\n```"}
+{"t": [[3, 183], [3, 184]], "hover_information": "```lean\nt : TopologicalSpace X\n```"}
+{" ≤ ": [[3, 183], [3, 199]], "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` "}
+{"topologies ": [[3, 187], [3, 199]], "hover_information": "```lean\ntopologies : ι → TopologicalSpace X\n``````lean\nTopologicalSpace X\n```"}
+{"i": [[3, 198], [3, 199]], "hover_information": "```lean\ni : ι\n```"}

@@ -1,0 +1,199 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\nimport Aesop\n\nset_option maxHeartbeats 0\n\nopen BigOperators Real Nat Topology Rat\n\n",
+        "formal_statement": "theorem test_problem : ∃! p : ℝ × ℝ, p.1 = 9 - 2 * p.2 ∧ p.2 = 3 * p.1 + 1 ∧ p = (1, 4) := by sorry"
+    },
+    {
+        "formal_content": ": <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "∃! <SLOT> : <SLOT>, <SLOT>",
+                "hover_information": "```lean\nProp\n```\n***\n`∃! x : α, p x` means that there exists a unique `x` in `α` such that `p x`.\nThis is notation for `ExistsUnique (fun (x : α) ↦ p x)`.\n\nThis notation does not allow multiple binders like `∃! (x : α) (y : β), p x y`\nas a shorthand for `∃! (x : α), ∃! (y : β), p x y` since it is liable to be misunderstood.\nOften, the intended meaning is instead `∃! q : α × β, p q.1 q.2`.\n",
+                "children": [
+                    {
+                        "formal_content": "p",
+                        "hover_information": "```lean\np : ℝ × ℝ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> × <SLOT>",
+                        "hover_information": "```lean\nType\n```\n***\nProduct type (aka pair). You can use `α × β` as notation for `Prod α β`.\nGiven `a : α` and `b : β`, `Prod.mk a b : Prod α β`. You can use `(a, b)`\nas notation for `Prod.mk a b`. Moreover, `(a, b, c)` is notation for\n`Prod.mk a (Prod.mk b c)`.\nGiven `p : Prod α β`, `p.1 : α` and `p.2 : β`. They are short for `Prod.fst p`\nand `Prod.snd p` respectively. You can also write `p.fst` and `p.snd`.\nFor more information: [Constructors with Arguments](https://lean-lang.org/theorem_proving_in_lean4/inductive_types.html?highlight=Prod#constructors-with-arguments)\n",
+                        "children": [
+                            {
+                                "formal_content": "ℝ",
+                                "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "ℝ",
+                                "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                                "children": []
+                            }
+                        ]
+                    },
+                    {
+                        "formal_content": "<SLOT> ∧ <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n",
+                        "children": [
+                            {
+                                "formal_content": "<SLOT> = <SLOT>",
+                                "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n",
+                                "children": [
+                                    {
+                                        "formal_content": "<SLOT>.<SLOT>",
+                                        "hover_information": "```lean\nℝ\n```\n***\nThe *extended field notation* `e.f` is roughly short for `T.f e` where `T` is the type of `e`.\nMore precisely,\n* if `e` is of a function type, `e.f` is translated to `Function.f (p := e)`\n  where `p` is the first explicit parameter of function type\n* if `e` is of a named type `T ...` and there is a declaration `T.f` (possibly from `export`),\n  `e.f` is translated to `T.f (p := e)` where `p` is the first explicit parameter of type `T ...`\n* otherwise, if `e` is of a structure type,\n  the above is repeated for every base type of the structure.\n\nThe field index notation `e.i`, where `i` is a positive number,\nis short for accessing the `i`-th field (1-indexed) of `e` if it is of a structure type. ",
+                                        "children": [
+                                            {
+                                                "formal_content": "p",
+                                                "hover_information": "```lean\np : ℝ × ℝ\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "1",
+                                                "hover_information": "```lean\nProd.fst.{u, v} {α : Type u} {β : Type v} (self : α × β) : α\n```\n***\nThe first projection out of a pair. if `p : α × β` then `p.1 : α`. \n***\n*import Init.Prelude*",
+                                                "children": []
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "<SLOT> - <SLOT>",
+                                        "hover_information": "```lean\nℝ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. ",
+                                        "children": [
+                                            {
+                                                "formal_content": "9",
+                                                "hover_information": "```lean\n9 : ℝ\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "<SLOT> * <SLOT>",
+                                                "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "2",
+                                                        "hover_information": "```lean\n2 : ℝ\n```",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "<SLOT>.<SLOT>",
+                                                        "hover_information": "```lean\nℝ\n```\n***\nThe *extended field notation* `e.f` is roughly short for `T.f e` where `T` is the type of `e`.\nMore precisely,\n* if `e` is of a function type, `e.f` is translated to `Function.f (p := e)`\n  where `p` is the first explicit parameter of function type\n* if `e` is of a named type `T ...` and there is a declaration `T.f` (possibly from `export`),\n  `e.f` is translated to `T.f (p := e)` where `p` is the first explicit parameter of type `T ...`\n* otherwise, if `e` is of a structure type,\n  the above is repeated for every base type of the structure.\n\nThe field index notation `e.i`, where `i` is a positive number,\nis short for accessing the `i`-th field (1-indexed) of `e` if it is of a structure type. ",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "p",
+                                                                "hover_information": "```lean\np : ℝ × ℝ\n```",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "formal_content": "2",
+                                                                "hover_information": "```lean\nProd.snd.{u, v} {α : Type u} {β : Type v} (self : α × β) : β\n```\n***\nThe second projection out of a pair. if `p : α × β` then `p.2 : β`. \n***\n*import Init.Prelude*",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "<SLOT> ∧ <SLOT>",
+                                "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n",
+                                "children": [
+                                    {
+                                        "formal_content": "<SLOT> = <SLOT>",
+                                        "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n",
+                                        "children": [
+                                            {
+                                                "formal_content": "<SLOT>.<SLOT>",
+                                                "hover_information": "```lean\nℝ\n```\n***\nThe *extended field notation* `e.f` is roughly short for `T.f e` where `T` is the type of `e`.\nMore precisely,\n* if `e` is of a function type, `e.f` is translated to `Function.f (p := e)`\n  where `p` is the first explicit parameter of function type\n* if `e` is of a named type `T ...` and there is a declaration `T.f` (possibly from `export`),\n  `e.f` is translated to `T.f (p := e)` where `p` is the first explicit parameter of type `T ...`\n* otherwise, if `e` is of a structure type,\n  the above is repeated for every base type of the structure.\n\nThe field index notation `e.i`, where `i` is a positive number,\nis short for accessing the `i`-th field (1-indexed) of `e` if it is of a structure type. ",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "p",
+                                                        "hover_information": "```lean\np : ℝ × ℝ\n```",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "2",
+                                                        "hover_information": "```lean\nProd.snd.{u, v} {α : Type u} {β : Type v} (self : α × β) : β\n```\n***\nThe second projection out of a pair. if `p : α × β` then `p.2 : β`. \n***\n*import Init.Prelude*",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "formal_content": "<SLOT> + <SLOT>",
+                                                "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "<SLOT> * <SLOT>",
+                                                        "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "3",
+                                                                "hover_information": "```lean\n3 : ℝ\n```",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "formal_content": "<SLOT>.<SLOT>",
+                                                                "hover_information": "```lean\nℝ\n```\n***\nThe *extended field notation* `e.f` is roughly short for `T.f e` where `T` is the type of `e`.\nMore precisely,\n* if `e` is of a function type, `e.f` is translated to `Function.f (p := e)`\n  where `p` is the first explicit parameter of function type\n* if `e` is of a named type `T ...` and there is a declaration `T.f` (possibly from `export`),\n  `e.f` is translated to `T.f (p := e)` where `p` is the first explicit parameter of type `T ...`\n* otherwise, if `e` is of a structure type,\n  the above is repeated for every base type of the structure.\n\nThe field index notation `e.i`, where `i` is a positive number,\nis short for accessing the `i`-th field (1-indexed) of `e` if it is of a structure type. ",
+                                                                "children": [
+                                                                    {
+                                                                        "formal_content": "p",
+                                                                        "hover_information": "```lean\np : ℝ × ℝ\n```",
+                                                                        "children": []
+                                                                    },
+                                                                    {
+                                                                        "formal_content": "1",
+                                                                        "hover_information": "```lean\nProd.fst.{u, v} {α : Type u} {β : Type v} (self : α × β) : α\n```\n***\nThe first projection out of a pair. if `p : α × β` then `p.1 : α`. \n***\n*import Init.Prelude*",
+                                                                        "children": []
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "formal_content": "1",
+                                                        "hover_information": "```lean\n1 : ℝ\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "<SLOT> = <SLOT>",
+                                        "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n",
+                                        "children": [
+                                            {
+                                                "formal_content": "p",
+                                                "hover_information": "```lean\np : ℝ × ℝ\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "<SLOT>, <SLOT>",
+                                                "hover_information": "```lean\nℝ × ℝ\n```\n***\nTuple notation; `()` is short for `Unit.unit`, `(a, b, c)` for `Prod.mk a (Prod.mk b c)`, etc. ",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "1",
+                                                        "hover_information": "```lean\n1 : ℝ\n```",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "4",
+                                                        "hover_information": "```lean\n4 : ℝ\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

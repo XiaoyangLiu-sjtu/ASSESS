@@ -1,0 +1,69 @@
+{":": [[2, 28], [2, 39]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{":": [[2, 28], [2, 232]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"f": [[2, 29], [2, 30]], "hover_information": "```lean\nf : ℝ → ℝ\n```"}
+{"ℝ": [[2, 33], [2, 34]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{" → ": [[2, 33], [2, 38]], "hover_information": "```lean\nType\n```"}
+{"ℝ": [[2, 37], [2, 38]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{":": [[2, 40], [2, 88]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hf_cont": [[2, 41], [2, 48]], "hover_information": "```lean\nhf_cont : Continuous fun x => deriv^[3] f x\n```"}
+{"Continuous ": [[2, 51], [2, 87]], "hover_information": "```lean\nContinuous.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] (f : X → Y) : Prop\n```\n***\nA function between topological spaces is continuous if the preimage\nof every open set is open. Registered as a structure to make sure it is not unfolded by Lean. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```"}
+{"fun  ↦ ": [[2, 63], [2, 86]], "hover_information": "```lean\nℝ → ℝ\n```"}
+{"x": [[2, 67], [2, 68]], "hover_information": "```lean\nx : ℝ\n```"}
+{" ": [[2, 71], [2, 86]], "hover_information": "```lean\nℝ → ℝ\n```\n***\nParentheses, used for grouping expressions (e.g., `a * (b + c)`).\nCan also be used for creating simple functions when combined with `·`. Here are some examples:\n  - `(· + 1)` is shorthand for `fun x => x + 1`\n  - `(· + ·)` is shorthand for `fun x y => x + y`\n  - `(f · a b)` is shorthand for `fun x => f x a b`\n  - `(h (· + 1) ·)` is shorthand for `fun x => h (fun y => y + 1) x`\n  - also applies to other parentheses-like notations such as `(·, 1)`\n```lean\nℝ\n```"}
+{"deriv": [[2, 72], [2, 77]], "hover_information": "```lean\nderiv.{u, v} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {F : Type v} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : 𝕜 → F)\n  (x : 𝕜) : F\n```\n***\nDerivative of `f` at the point `x`, if it exists.  Zero otherwise.\n\nIf the derivative exists (i.e., `∃ f', HasDerivAt f f' x`), then\n`f x' = f x + (x' - x) • deriv f x + o(x' - x)` where `x'` converges to `x`.\n\n***\n*import Mathlib.Analysis.Calculus.Deriv.Basic*"}
+{"^[] ": [[2, 72], [2, 83]], "hover_information": "```lean\n(ℝ → ℝ) → ℝ → ℝ\n```\n***\nIterate a function. ```lean\nℝ → ℝ\n```"}
+{"3": [[2, 79], [2, 80]], "hover_information": "```lean\n3 : ℕ\n```"}
+{"f": [[2, 82], [2, 83]], "hover_information": "```lean\nf : ℝ → ℝ\n```"}
+{"x": [[2, 85], [2, 86]], "hover_information": "```lean\nx : ℝ\n```"}
+{":": [[2, 89], [2, 168]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hf_pos": [[2, 90], [2, 96]], "hover_information": "```lean\nhf_pos : ∀ (x : ℝ), 0 < f x ∧ 0 < deriv f x ∧ 0 < deriv^[2] f x ∧ 0 < deriv^[3] f x\n```"}
+{"∀ , ": [[2, 99], [2, 167]], "hover_information": "```lean\nProp\n```"}
+{"x": [[2, 101], [2, 102]], "hover_information": "```lean\nx : ℝ\n```"}
+{"0": [[2, 104], [2, 105]], "hover_information": "```lean\n0 : ℝ\n```"}
+{" < ": [[2, 104], [2, 111]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{" ∧ ": [[2, 104], [2, 167]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"f ": [[2, 108], [2, 111]], "hover_information": "```lean\nf : ℝ → ℝ\n``````lean\nℝ\n```"}
+{"x": [[2, 110], [2, 111]], "hover_information": "```lean\nx : ℝ\n```"}
+{"0": [[2, 114], [2, 115]], "hover_information": "```lean\n0 : ℝ\n```"}
+{" < ": [[2, 114], [2, 127]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{" ∧ ": [[2, 114], [2, 167]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"deriv  ": [[2, 118], [2, 127]], "hover_information": "```lean\nderiv.{u, v} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {F : Type v} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : 𝕜 → F)\n  (x : 𝕜) : F\n```\n***\nDerivative of `f` at the point `x`, if it exists.  Zero otherwise.\n\nIf the derivative exists (i.e., `∃ f', HasDerivAt f f' x`), then\n`f x' = f x + (x' - x) • deriv f x + o(x' - x)` where `x'` converges to `x`.\n\n***\n*import Mathlib.Analysis.Calculus.Deriv.Basic*```lean\nℝ\n```"}
+{"f": [[2, 124], [2, 125]], "hover_information": "```lean\nf : ℝ → ℝ\n```"}
+{"x": [[2, 126], [2, 127]], "hover_information": "```lean\nx : ℝ\n```"}
+{"0": [[2, 130], [2, 131]], "hover_information": "```lean\n0 : ℝ\n```"}
+{" < ": [[2, 130], [2, 147]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{" ∧ ": [[2, 130], [2, 167]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"deriv": [[2, 134], [2, 139]], "hover_information": "```lean\nderiv.{u, v} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {F : Type v} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : 𝕜 → F)\n  (x : 𝕜) : F\n```\n***\nDerivative of `f` at the point `x`, if it exists.  Zero otherwise.\n\nIf the derivative exists (i.e., `∃ f', HasDerivAt f f' x`), then\n`f x' = f x + (x' - x) • deriv f x + o(x' - x)` where `x'` converges to `x`.\n\n***\n*import Mathlib.Analysis.Calculus.Deriv.Basic*"}
+{"^[]  ": [[2, 134], [2, 147]], "hover_information": "```lean\n(ℝ → ℝ) → ℝ → ℝ\n```\n***\nIterate a function. ```lean\nℝ\n```"}
+{"2": [[2, 141], [2, 142]], "hover_information": "```lean\n2 : ℕ\n```"}
+{"f": [[2, 144], [2, 145]], "hover_information": "```lean\nf : ℝ → ℝ\n```"}
+{"x": [[2, 146], [2, 147]], "hover_information": "```lean\nx : ℝ\n```"}
+{"0": [[2, 150], [2, 151]], "hover_information": "```lean\n0 : ℝ\n```"}
+{" < ": [[2, 150], [2, 167]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{"deriv": [[2, 154], [2, 159]], "hover_information": "```lean\nderiv.{u, v} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {F : Type v} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : 𝕜 → F)\n  (x : 𝕜) : F\n```\n***\nDerivative of `f` at the point `x`, if it exists.  Zero otherwise.\n\nIf the derivative exists (i.e., `∃ f', HasDerivAt f f' x`), then\n`f x' = f x + (x' - x) • deriv f x + o(x' - x)` where `x'` converges to `x`.\n\n***\n*import Mathlib.Analysis.Calculus.Deriv.Basic*"}
+{"^[]  ": [[2, 154], [2, 167]], "hover_information": "```lean\n(ℝ → ℝ) → ℝ → ℝ\n```\n***\nIterate a function. ```lean\nℝ\n```"}
+{"3": [[2, 161], [2, 162]], "hover_information": "```lean\n3 : ℕ\n```"}
+{"f": [[2, 164], [2, 165]], "hover_information": "```lean\nf : ℝ → ℝ\n```"}
+{"x": [[2, 166], [2, 167]], "hover_information": "```lean\nx : ℝ\n```"}
+{":": [[2, 169], [2, 205]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hf_ineq": [[2, 170], [2, 177]], "hover_information": "```lean\nhf_ineq : ∀ (x : ℝ), deriv^[3] f x ≤ f x\n```"}
+{"∀ , ": [[2, 180], [2, 204]], "hover_information": "```lean\nProp\n```"}
+{"x": [[2, 182], [2, 183]], "hover_information": "```lean\nx : ℝ\n```"}
+{"deriv": [[2, 185], [2, 190]], "hover_information": "```lean\nderiv.{u, v} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {F : Type v} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : 𝕜 → F)\n  (x : 𝕜) : F\n```\n***\nDerivative of `f` at the point `x`, if it exists.  Zero otherwise.\n\nIf the derivative exists (i.e., `∃ f', HasDerivAt f f' x`), then\n`f x' = f x + (x' - x) • deriv f x + o(x' - x)` where `x'` converges to `x`.\n\n***\n*import Mathlib.Analysis.Calculus.Deriv.Basic*"}
+{"^[]  ": [[2, 185], [2, 198]], "hover_information": "```lean\n(ℝ → ℝ) → ℝ → ℝ\n```\n***\nIterate a function. ```lean\nℝ\n```"}
+{" ≤ ": [[2, 185], [2, 204]], "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` "}
+{"3": [[2, 192], [2, 193]], "hover_information": "```lean\n3 : ℕ\n```"}
+{"f": [[2, 195], [2, 196]], "hover_information": "```lean\nf : ℝ → ℝ\n```"}
+{"x": [[2, 197], [2, 198]], "hover_information": "```lean\nx : ℝ\n```"}
+{"f ": [[2, 201], [2, 204]], "hover_information": "```lean\nf : ℝ → ℝ\n``````lean\nℝ\n```"}
+{"x": [[2, 203], [2, 204]], "hover_information": "```lean\nx : ℝ\n```"}
+{"∀ , ": [[2, 208], [2, 232]], "hover_information": "```lean\nProp\n```"}
+{"x": [[2, 210], [2, 211]], "hover_information": "```lean\nx : ℝ\n```"}
+{"deriv  ": [[2, 213], [2, 222]], "hover_information": "```lean\nderiv.{u, v} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {F : Type v} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : 𝕜 → F)\n  (x : 𝕜) : F\n```\n***\nDerivative of `f` at the point `x`, if it exists.  Zero otherwise.\n\nIf the derivative exists (i.e., `∃ f', HasDerivAt f f' x`), then\n`f x' = f x + (x' - x) • deriv f x + o(x' - x)` where `x'` converges to `x`.\n\n***\n*import Mathlib.Analysis.Calculus.Deriv.Basic*```lean\nℝ\n```"}
+{" < ": [[2, 213], [2, 232]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{"f": [[2, 219], [2, 220]], "hover_information": "```lean\nf : ℝ → ℝ\n```"}
+{"x": [[2, 221], [2, 222]], "hover_information": "```lean\nx : ℝ\n```"}
+{"2": [[2, 225], [2, 226]], "hover_information": "```lean\n2 : ℝ\n```"}
+{" * ": [[2, 225], [2, 232]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"f ": [[2, 229], [2, 232]], "hover_information": "```lean\nf : ℝ → ℝ\n``````lean\nℝ\n```"}
+{"x": [[2, 231], [2, 232]], "hover_information": "```lean\nx : ℝ\n```"}

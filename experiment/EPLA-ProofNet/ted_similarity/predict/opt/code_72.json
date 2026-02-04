@@ -1,0 +1,251 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\nopen Matrix\n",
+        "formal_statement": "theorem row_dot_zero_extracted [Fintype k] [PartialOrder R] [NonUnitalRing R] [StarRing R] [StarOrderedRing R] [NoZeroDivisors R] {x : k → R} {y : k → R} : x ≠ 0 → y ≠ 0 → x ⬝ᵥ y = 0 → False := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> <SLOT> <SLOT> <SLOT> <SLOT> <SLOT> <SLOT> <SLOT> : <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "Fintype <SLOT>",
+                        "hover_information": "```lean\nFintype.{u_4} (α : Type u_4) : Type u_4\n```\n***\n`Fintype α` means that `α` is finite, i.e. there are only\nfinitely many distinct elements of type `α`. The evidence of this\nis a finset `elems` (a list up to permutation without duplicates),\ntogether with a proof that everything of type `α` is in the list. \n***\n*import Mathlib.Data.Fintype.Basic*```lean\nType u_1\n```",
+                        "children": [
+                            {
+                                "formal_content": "k",
+                                "hover_information": "```lean\nk : Type u_1\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "PartialOrder <SLOT>",
+                        "hover_information": "```lean\nPartialOrder.{u} (α : Type u) : Type u\n```\n***\nA partial order is a reflexive, transitive, antisymmetric relation `≤`. \n***\n*import Mathlib.Init.Order.Defs*```lean\nType u_2\n```",
+                        "children": [
+                            {
+                                "formal_content": "R",
+                                "hover_information": "```lean\nR : Type u_2\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "NonUnitalRing <SLOT>",
+                        "hover_information": "```lean\nNonUnitalRing.{u_1} (α : Type u_1) : Type u_1\n```\n***\nAn associative but not-necessarily unital ring. \n***\n*import Mathlib.Algebra.Ring.Defs*```lean\nType u_2\n```",
+                        "children": [
+                            {
+                                "formal_content": "R",
+                                "hover_information": "```lean\nR : Type u_2\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "StarRing <SLOT>",
+                        "hover_information": "```lean\nStarRing.{u} (R : Type u) [NonUnitalNonAssocSemiring R] : Type u\n```\n***\nA `*`-ring `R` is a non-unital, non-associative (semi)ring with an involutive `star` operation\nwhich is additive which makes `R` with its multiplicative structure into a `*`-multiplication\n(i.e. `star (r * s) = star s * star r`).  \n***\n*import Mathlib.Algebra.Star.Basic*```lean\nType u_2\n```",
+                        "children": [
+                            {
+                                "formal_content": "R",
+                                "hover_information": "```lean\nR : Type u_2\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "StarOrderedRing <SLOT>",
+                        "hover_information": "```lean\nStarOrderedRing.{u} (R : Type u) [NonUnitalSemiring R] [PartialOrder R] [StarRing R] : Prop\n```\n***\nAn ordered `*`-ring is a `*`ring with a partial order such that the nonnegative elements\nconstitute precisely the `AddSubmonoid` generated by elements of the form `star s * s`.\n\nIf you are working with a `NonUnitalRing` and not a `NonUnitalSemiring`, it may be more\nconvenient to declare instances using `StarOrderedRing.of_nonneg_iff`.\n\nPorting note: dropped an unneeded assumption\n`add_le_add_left : ∀ {x y}, x ≤ y → ∀ z, z + x ≤ z + y` \n***\n*import Mathlib.Algebra.Star.Order*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "R",
+                                "hover_information": "```lean\nR : Type u_2\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "NoZeroDivisors <SLOT>",
+                        "hover_information": "```lean\nNoZeroDivisors.{u_4} (M₀ : Type u_4) [Mul M₀] [Zero M₀] : Prop\n```\n***\nPredicate typeclass for expressing that `a * b = 0` implies `a = 0` or `b = 0`\nfor all `a` and `b` of type `G₀`. \n***\n*import Mathlib.Algebra.GroupWithZero.Defs*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "R",
+                                "hover_information": "```lean\nR : Type u_2\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "{<SLOT> : <SLOT>}",
+                "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n",
+                "children": [
+                    {
+                        "formal_content": "x",
+                        "hover_information": "```lean\nx : k → R\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> → <SLOT>",
+                        "hover_information": "```lean\nType (max u_1 u_2)\n```",
+                        "children": [
+                            {
+                                "formal_content": "k",
+                                "hover_information": "```lean\nk : Type u_1\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "R",
+                                "hover_information": "```lean\nR : Type u_2\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "{<SLOT> : <SLOT>}",
+                "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n",
+                "children": [
+                    {
+                        "formal_content": "y",
+                        "hover_information": "```lean\ny : k → R\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> → <SLOT>",
+                        "hover_information": "```lean\nType (max u_1 u_2)\n```",
+                        "children": [
+                            {
+                                "formal_content": "k",
+                                "hover_information": "```lean\nk : Type u_1\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "R",
+                                "hover_information": "```lean\nR : Type u_2\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> → <SLOT>",
+                "hover_information": "```lean\nProp\n```",
+                "children": [
+                    {
+                        "formal_content": "<SLOT> ≠ <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\n`a ≠ b`, or `Ne a b` is defined as `¬ (a = b)` or `a = b → False`,\nand asserts that `a` and `b` are not equal.\n",
+                        "children": [
+                            {
+                                "formal_content": "x",
+                                "hover_information": "```lean\nx : k → R\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "0",
+                                "hover_information": "```lean\n0 : k → R\n```",
+                                "children": []
+                            }
+                        ]
+                    },
+                    {
+                        "formal_content": "<SLOT> → <SLOT>",
+                        "hover_information": "```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "<SLOT> ≠ <SLOT>",
+                                "hover_information": "```lean\nProp\n```\n***\n`a ≠ b`, or `Ne a b` is defined as `¬ (a = b)` or `a = b → False`,\nand asserts that `a` and `b` are not equal.\n",
+                                "children": [
+                                    {
+                                        "formal_content": "y",
+                                        "hover_information": "```lean\ny : k → R\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "0",
+                                        "hover_information": "```lean\n0 : k → R\n```",
+                                        "children": []
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "<SLOT> → <SLOT>",
+                                "hover_information": "```lean\nProp\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "<SLOT> = <SLOT>",
+                                        "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n",
+                                        "children": [
+                                            {
+                                                "formal_content": "<SLOT> ⬝ᵥ <SLOT>",
+                                                "hover_information": "```lean\nR\n```\n***\n`dotProduct v w` is the sum of the entrywise products `v i * w i` ",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "x",
+                                                        "hover_information": "```lean\nx : k → R\n```",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "y",
+                                                        "hover_information": "```lean\ny : k → R\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "formal_content": "0",
+                                                "hover_information": "```lean\n0 : R\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "False",
+                                        "hover_information": "```lean\nFalse : Prop\n```\n***\n`False` is the empty proposition. Thus, it has no introduction rules.\nIt represents a contradiction. `False` elimination rule, `False.rec`,\nexpresses the fact that anything follows from a contradiction.\nThis rule is sometimes called ex falso (short for ex falso sequitur quodlibet),\nor the principle of explosion.\nFor more information: [Propositional Logic](https://lean-lang.org/theorem_proving_in_lean4/propositions_and_proofs.html#propositional-logic)\n\n***\n*import Init.Prelude*",
+                                        "children": []
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

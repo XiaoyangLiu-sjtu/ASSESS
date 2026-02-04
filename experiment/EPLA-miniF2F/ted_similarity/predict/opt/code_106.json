@@ -1,0 +1,73 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib.Data.Nat.Digits\n",
+        "formal_statement": "theorem my_favorite_theorem : (Nat.digits 10 (5 ^ 100 % 1000)).sum = 13 := by sorry"
+    },
+    {
+        "formal_content": ": <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "<SLOT> = <SLOT>",
+                "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n",
+                "children": [
+                    {
+                        "formal_content": "<SLOT>.<SLOT>",
+                        "hover_information": "```lean\nℕ\n```\n***\nThe *extended field notation* `e.f` is roughly short for `T.f e` where `T` is the type of `e`.\nMore precisely,\n* if `e` is of a function type, `e.f` is translated to `Function.f (p := e)`\n  where `p` is the first explicit parameter of function type\n* if `e` is of a named type `T ...` and there is a declaration `T.f` (possibly from `export`),\n  `e.f` is translated to `T.f (p := e)` where `p` is the first explicit parameter of type `T ...`\n* otherwise, if `e` is of a structure type,\n  the above is repeated for every base type of the structure.\n\nThe field index notation `e.i`, where `i` is a positive number,\nis short for accessing the `i`-th field (1-indexed) of `e` if it is of a structure type. ",
+                        "children": [
+                            {
+                                "formal_content": "Nat.digits <SLOT> <SLOT>",
+                                "hover_information": "```lean\nNat.digits : ℕ → ℕ → List ℕ\n```\n***\n`digits b n` gives the digits, in little-endian order,\nof a natural number `n` in a specified base `b`.\n\nIn any base, we have `ofDigits b L = L.foldr (fun x y ↦ x + b * y) 0`.\n* For any `2 ≤ b`, we have `l < b` for any `l ∈ digits b n`,\n  and the last digit is not zero.\n  This uniquely specifies the behaviour of `digits b`.\n* For `b = 1`, we define `digits 1 n = List.replicate n 1`.\n* For `b = 0`, we define `digits 0 n = [n]`, except `digits 0 0 = []`.\n\nNote this differs from the existing `Nat.toDigits` in core, which is used for printing numerals.\nIn particular, `Nat.toDigits b 0 = ['0']`, while `digits b 0 = []`.\n\n***\n*import Mathlib.Data.Nat.Digits*```lean\nList ℕ\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "10",
+                                        "hover_information": "```lean\n10 : ℕ\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "<SLOT> % <SLOT>",
+                                        "hover_information": "```lean\nℕ\n```\n***\n`a % b` computes the remainder upon dividing `a` by `b`.\nThe meaning of this notation is type-dependent.\n* For `Nat` and `Int` it satisfies `a % b + b * (a / b) = a`,\n  and `a % 0` is defined to be `a`. ",
+                                        "children": [
+                                            {
+                                                "formal_content": "<SLOT> ^ <SLOT>",
+                                                "hover_information": "```lean\nℕ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. ",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "5",
+                                                        "hover_information": "```lean\n5 : ℕ\n```",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "100",
+                                                        "hover_information": "```lean\n100 : ℕ\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "formal_content": "1000",
+                                                "hover_information": "```lean\n1000 : ℕ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "sum",
+                                "hover_information": "```lean\nList.sum.{u_8} {α : Type u_8} [Add α] [Zero α] : List α → α\n```\n***\nSum of a list.\n\n`List.sum [a, b, c] = ((0 + a) + b) + c`\n***\n*import Mathlib.Algebra.BigOperators.Group.List*",
+                                "children": []
+                            }
+                        ]
+                    },
+                    {
+                        "formal_content": "13",
+                        "hover_information": "```lean\n13 : ℕ\n```",
+                        "children": []
+                    }
+                ]
+            }
+        ]
+    }
+]

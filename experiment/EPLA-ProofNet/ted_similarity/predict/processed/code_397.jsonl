@@ -1,0 +1,36 @@
+{":": [[8, 21], [8, 34]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{":": [[8, 21], [8, 173]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"X": [[8, 22], [8, 23]], "hover_information": "```lean\nX : Type u_1\n```"}
+{"Y": [[8, 24], [8, 25]], "hover_information": "```lean\nY : Type u_2\n```"}
+{"Type*": [[8, 28], [8, 33]], "hover_information": "The syntax `variable (X Y ... Z : Type*)` creates a new distinct implicit universe variable\n`> 0` for each variable in the sequence. "}
+{"[]": [[8, 35], [8, 55]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"TopologicalSpace ": [[8, 36], [8, 54]], "hover_information": "```lean\nTopologicalSpace.{u} (X : Type u) : Type u\n```\n***\nA topology on `X`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nType u_1\n```"}
+{"X": [[8, 53], [8, 54]], "hover_information": "```lean\nX : Type u_1\n```"}
+{"[]": [[8, 56], [8, 71]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"LinearOrder ": [[8, 57], [8, 70]], "hover_information": "```lean\nLinearOrder.{u} (α : Type u) : Type u\n```\n***\nA linear order is reflexive, transitive, antisymmetric and total relation `≤`.\nWe assume that every linear ordered type has decidable `(≤)`, `(<)`, and `(=)`. \n***\n*import Mathlib.Init.Order.Defs*```lean\nType u_2\n```"}
+{"Y": [[8, 69], [8, 70]], "hover_information": "```lean\nY : Type u_2\n```"}
+{"[]": [[8, 72], [8, 92]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"TopologicalSpace ": [[8, 73], [8, 91]], "hover_information": "```lean\nTopologicalSpace.{u} (X : Type u) : Type u\n```\n***\nA topology on `X`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nType u_2\n```"}
+{"Y": [[8, 90], [8, 91]], "hover_information": "```lean\nY : Type u_2\n```"}
+{":": [[8, 93], [8, 106]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"f": [[8, 94], [8, 95]], "hover_information": "```lean\nf : X → Y\n```"}
+{"g": [[8, 96], [8, 97]], "hover_information": "```lean\ng : X → Y\n```"}
+{"X": [[8, 100], [8, 101]], "hover_information": "```lean\nX : Type u_1\n```"}
+{" → ": [[8, 100], [8, 105]], "hover_information": "```lean\nType (max u_1 u_2)\n```"}
+{"Y": [[8, 104], [8, 105]], "hover_information": "```lean\nY : Type u_2\n```"}
+{":": [[8, 107], [8, 126]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hf": [[8, 108], [8, 110]], "hover_information": "```lean\nhf : Continuous f\n```"}
+{"Continuous ": [[8, 113], [8, 125]], "hover_information": "```lean\nContinuous.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] (f : X → Y) : Prop\n```\n***\nA function between topological spaces is continuous if the preimage\nof every open set is open. Registered as a structure to make sure it is not unfolded by Lean. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```"}
+{"f": [[8, 124], [8, 125]], "hover_information": "```lean\nf : X → Y\n```"}
+{":": [[8, 127], [8, 146]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hg": [[8, 128], [8, 130]], "hover_information": "```lean\nhg : Continuous g\n```"}
+{"Continuous ": [[8, 133], [8, 145]], "hover_information": "```lean\nContinuous.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] (f : X → Y) : Prop\n```\n***\nA function between topological spaces is continuous if the preimage\nof every open set is open. Registered as a structure to make sure it is not unfolded by Lean. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```"}
+{"g": [[8, 144], [8, 145]], "hover_information": "```lean\ng : X → Y\n```"}
+{"IsClosed ": [[8, 149], [8, 173]], "hover_information": "```lean\nIsClosed.{u} {X : Type u} [TopologicalSpace X] (s : Set X) : Prop\n```\n***\nA set is closed if its complement is open \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```"}
+{"{ | }": [[8, 158], [8, 173]], "hover_information": "```lean\nSet X\n```"}
+{"x": [[8, 159], [8, 160]], "hover_information": "```lean\nx : X\n```"}
+{"f ": [[8, 163], [8, 166]], "hover_information": "```lean\nf : X → Y\n``````lean\nY\n```"}
+{" ≤ ": [[8, 163], [8, 172]], "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` "}
+{"x": [[8, 165], [8, 166]], "hover_information": "```lean\nx : X\n```"}
+{"g ": [[8, 169], [8, 172]], "hover_information": "```lean\ng : X → Y\n``````lean\nY\n```"}
+{"x": [[8, 171], [8, 172]], "hover_information": "```lean\nx : X\n```"}

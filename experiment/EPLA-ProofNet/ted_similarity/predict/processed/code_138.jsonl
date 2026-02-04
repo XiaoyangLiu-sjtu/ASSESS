@@ -1,0 +1,30 @@
+{"{:}": [[3, 14], [3, 29]], "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n"}
+{":": [[3, 14], [3, 127]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"X": [[3, 15], [3, 16]], "hover_information": "```lean\nX : α → Type u_1\n```"}
+{"α": [[3, 19], [3, 20]], "hover_information": "```lean\nα : Type u_2\n```"}
+{" → ": [[3, 19], [3, 28]], "hover_information": "```lean\nType (max (u_1 + 1) u_2)\n```"}
+{"Type*": [[3, 23], [3, 28]], "hover_information": "The syntax `variable (X Y ... Z : Type*)` creates a new distinct implicit universe variable\n`> 0` for each variable in the sequence. "}
+{"[]": [[3, 30], [3, 59]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"∀ , ": [[3, 31], [3, 58]], "hover_information": "```lean\nType (max u_1 u_2)\n```"}
+{"a": [[3, 33], [3, 34]], "hover_information": "```lean\na : α\n```"}
+{"TopologicalSpace ": [[3, 36], [3, 58]], "hover_information": "```lean\nTopologicalSpace.{u} (X : Type u) : Type u\n```\n***\nA topology on `X`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nType u_1\n```"}
+{"X ": [[3, 54], [3, 57]], "hover_information": "```lean\nX : α → Type u_1\n``````lean\nType u_1\n```"}
+{"a": [[3, 56], [3, 57]], "hover_information": "```lean\na : α\n```"}
+{"[]": [[3, 60], [3, 81]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"∀ , ": [[3, 61], [3, 80]], "hover_information": "```lean\nProp\n```"}
+{"a": [[3, 63], [3, 64]], "hover_information": "```lean\na : α\n```"}
+{"Nonempty ": [[3, 66], [3, 80]], "hover_information": "```lean\nNonempty.{u} (α : Sort u) : Prop\n```\n***\n`Nonempty α` is a typeclass that says that `α` is not an empty type,\nthat is, there exists an element in the type. It differs from `Inhabited α`\nin that `Nonempty α` is a `Prop`, which means that it does not actually carry\nan element of `α`, only a proof that *there exists* such an element.\nGiven `Nonempty α`, you can construct an element of `α` *nonconstructively*\nusing `Classical.choice`.\n\n***\n*import Init.Prelude*```lean\nProp\n```"}
+{"X ": [[3, 76], [3, 79]], "hover_information": "```lean\nX : α → Type u_1\n``````lean\nType u_1\n```"}
+{"a": [[3, 78], [3, 79]], "hover_information": "```lean\na : α\n```"}
+{":": [[3, 82], [3, 106]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"H": [[3, 83], [3, 84]], "hover_information": "```lean\nH : ∀ (a : α), T2Space (X a)\n```"}
+{"∀ , ": [[3, 87], [3, 105]], "hover_information": "```lean\nProp\n```"}
+{"a": [[3, 89], [3, 90]], "hover_information": "```lean\na : α\n```"}
+{"T2Space ": [[3, 92], [3, 105]], "hover_information": "```lean\nT2Space.{u} (X : Type u) [TopologicalSpace X] : Prop\n```\n***\nA T₂ space, also known as a Hausdorff space, is one in which for every\n`x ≠ y` there exists disjoint open sets around `x` and `y`. This is\nthe most widely used of the separation axioms. \n***\n*import Mathlib.Topology.Separation*```lean\nProp\n```"}
+{"X ": [[3, 101], [3, 104]], "hover_information": "```lean\nX : α → Type u_1\n``````lean\nType u_1\n```"}
+{"a": [[3, 103], [3, 104]], "hover_information": "```lean\na : α\n```"}
+{"T2Space ": [[3, 109], [3, 127]], "hover_information": "```lean\nT2Space.{u} (X : Type u) [TopologicalSpace X] : Prop\n```\n***\nA T₂ space, also known as a Hausdorff space, is one in which for every\n`x ≠ y` there exists disjoint open sets around `x` and `y`. This is\nthe most widely used of the separation axioms. \n***\n*import Mathlib.Topology.Separation*```lean\nProp\n```"}
+{"∀ , ": [[3, 118], [3, 126]], "hover_information": "```lean\nType (max u_1 u_2)\n```"}
+{"a": [[3, 120], [3, 121]], "hover_information": "```lean\na : α\n```"}
+{"X ": [[3, 123], [3, 126]], "hover_information": "```lean\nX : α → Type u_1\n``````lean\nType u_1\n```"}
+{"a": [[3, 125], [3, 126]], "hover_information": "```lean\na : α\n```"}

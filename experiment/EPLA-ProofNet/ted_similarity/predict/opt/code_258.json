@@ -1,0 +1,256 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib",
+        "formal_statement": "theorem my_favorite_theorem {X : Type _} [TopologicalSpace X] (A : Set X) (hA : IsConnected A) (Aα : ι → Set X) (hAα : ∀ α, IsConnected (Aα α)) (h : ∀ α, (A ∩ Aα α).Nonempty) : IsConnected (A ∪ ⋃ α, Aα α) := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> <SLOT> <SLOT> <SLOT> <SLOT> <SLOT> <SLOT> : <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "{<SLOT> : <SLOT>}",
+                "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n",
+                "children": [
+                    {
+                        "formal_content": "X",
+                        "hover_information": "```lean\nX : Type u_2\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Type _",
+                        "hover_information": "A type universe. `Type ≡ Type 0`, `Type u ≡ Sort (u + 1)`. ",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "TopologicalSpace <SLOT>",
+                        "hover_information": "```lean\nTopologicalSpace.{u} (X : Type u) : Type u\n```\n***\nA topology on `X`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nType u_2\n```",
+                        "children": [
+                            {
+                                "formal_content": "X",
+                                "hover_information": "```lean\nX : Type u_2\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "A",
+                        "hover_information": "```lean\nA : Set X\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Set <SLOT>",
+                        "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType u_2\n```",
+                        "children": [
+                            {
+                                "formal_content": "X",
+                                "hover_information": "```lean\nX : Type u_2\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hA",
+                        "hover_information": "```lean\nhA : IsConnected A\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "IsConnected <SLOT>",
+                        "hover_information": "```lean\nIsConnected.{u} {α : Type u} [TopologicalSpace α] (s : Set α) : Prop\n```\n***\nA connected set is one that is nonempty and where there is no non-trivial open partition. \n***\n*import Mathlib.Topology.Connected.Basic*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "A",
+                                "hover_information": "```lean\nA : Set X\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "Aα",
+                        "hover_information": "```lean\nAα : ι → Set X\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> → <SLOT>",
+                        "hover_information": "```lean\nSort (max (u_2 + 1) u_1)\n```",
+                        "children": [
+                            {
+                                "formal_content": "ι",
+                                "hover_information": "```lean\nι : Sort u_1\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "Set <SLOT>",
+                                "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType u_2\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "X",
+                                        "hover_information": "```lean\nX : Type u_2\n```",
+                                        "children": []
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hAα",
+                        "hover_information": "```lean\nhAα : ∀ (α : ι), IsConnected (Aα α)\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "∀ <SLOT>, <SLOT>",
+                        "hover_information": "```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "α",
+                                "hover_information": "```lean\nα : ι\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "IsConnected <SLOT>",
+                                "hover_information": "```lean\nIsConnected.{u} {α : Type u} [TopologicalSpace α] (s : Set α) : Prop\n```\n***\nA connected set is one that is nonempty and where there is no non-trivial open partition. \n***\n*import Mathlib.Topology.Connected.Basic*```lean\nProp\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "Aα <SLOT>",
+                                        "hover_information": "```lean\nAα : ι → Set X\n``````lean\nSet X\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "α",
+                                                "hover_information": "```lean\nα : ι\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "h",
+                        "hover_information": "```lean\nh : ∀ (α : ι), (A ∩ Aα α).Nonempty\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "∀ <SLOT>, <SLOT>",
+                        "hover_information": "```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "α",
+                                "hover_information": "```lean\nα : ι\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "<SLOT>.<SLOT>",
+                                "hover_information": "```lean\nProp\n```\n***\nThe *extended field notation* `e.f` is roughly short for `T.f e` where `T` is the type of `e`.\nMore precisely,\n* if `e` is of a function type, `e.f` is translated to `Function.f (p := e)`\n  where `p` is the first explicit parameter of function type\n* if `e` is of a named type `T ...` and there is a declaration `T.f` (possibly from `export`),\n  `e.f` is translated to `T.f (p := e)` where `p` is the first explicit parameter of type `T ...`\n* otherwise, if `e` is of a structure type,\n  the above is repeated for every base type of the structure.\n\nThe field index notation `e.i`, where `i` is a positive number,\nis short for accessing the `i`-th field (1-indexed) of `e` if it is of a structure type. ",
+                                "children": [
+                                    {
+                                        "formal_content": "<SLOT> ∩ <SLOT>",
+                                        "hover_information": "```lean\nSet X\n```\n***\n`a ∩ b` is the intersection of`a` and `b`. ",
+                                        "children": [
+                                            {
+                                                "formal_content": "A",
+                                                "hover_information": "```lean\nA : Set X\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "Aα <SLOT>",
+                                                "hover_information": "```lean\nAα : ι → Set X\n``````lean\nSet X\n```",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "α",
+                                                        "hover_information": "```lean\nα : ι\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "Nonempty",
+                                        "hover_information": "```lean\nSet.Nonempty.{u_1} {α : Type u_1} (s : Set α) : Prop\n```\n***\nThe property `s.Nonempty` expresses the fact that the set `s` is not empty. It should be used\nin theorem assumptions instead of `∃ x, x ∈ s` or `s ≠ ∅` as it gives access to a nice API thanks\nto the dot notation. \n***\n*import Mathlib.Init.Set*",
+                                        "children": []
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "IsConnected <SLOT>",
+                "hover_information": "```lean\nIsConnected.{u} {α : Type u} [TopologicalSpace α] (s : Set α) : Prop\n```\n***\nA connected set is one that is nonempty and where there is no non-trivial open partition. \n***\n*import Mathlib.Topology.Connected.Basic*```lean\nProp\n```",
+                "children": [
+                    {
+                        "formal_content": "<SLOT> ∪ <SLOT>",
+                        "hover_information": "```lean\nSet X\n```\n***\n`a ∪ b` is the union of`a` and `b`. ",
+                        "children": [
+                            {
+                                "formal_content": "A",
+                                "hover_information": "```lean\nA : Set X\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "⋃ <SLOT>, <SLOT>",
+                                "hover_information": "```lean\nSet X\n```\n***\nNotation for `Set.iUnion`. Indexed union of a family of sets ",
+                                "children": [
+                                    {
+                                        "formal_content": "α",
+                                        "hover_information": "```lean\nα : ι\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "Aα <SLOT>",
+                                        "hover_information": "```lean\nAα : ι → Set X\n``````lean\nSet X\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "α",
+                                                "hover_information": "```lean\nα : ι\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

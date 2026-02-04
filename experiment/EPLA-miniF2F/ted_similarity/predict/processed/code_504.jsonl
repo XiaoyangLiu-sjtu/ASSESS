@@ -1,0 +1,20 @@
+{":": [[2, 28], [2, 77]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"let   ": [[2, 30], [2, 77]], "hover_information": "```lean\nSort u_1\n```\n***\n`let` is used to declare a local definition. Example:\n```\nlet x := 1\nlet y := x + 1\nx + y\n```\nSince functions are first class citizens in Lean, you can use `let` to declare\nlocal functions too.\n```\nlet double := fun x => 2*x\ndouble (double 3)\n```\nFor recursive definitions, you should use `let rec`.\nYou can also perform pattern matching using `let`. For example,\nassume `p` has type `Nat × Nat`, then you can write\n```\nlet (x, y) := p\nx + y\n```\n"}
+{"P": [[2, 34], [2, 35]], "hover_information": "```lean\nP : ℝ → ℝ\n```"}
+{":=": [[2, 34], [2, 77]], "hover_information": "`letDecl` matches the body of a let declaration `let f x1 x2 := e`,\n`let pat := e` (where `pat` is an arbitrary term) or `let f | pat1 => e1 | pat2 => e2 ...`\n(a pattern matching declaration), except for the `let` keyword itself.\n`let rec` declarations are not handled here. "}
+{"fun  :  => ": [[2, 39], [2, 77]], "hover_information": "```lean\nℝ → ℝ\n```"}
+{"x": [[2, 43], [2, 44]], "hover_information": "```lean\nx : ℝ\n```"}
+{"ℝ": [[2, 47], [2, 48]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{"x": [[2, 52], [2, 53]], "hover_information": "```lean\nx : ℝ\n```"}
+{"^": [[2, 52], [2, 55]], "hover_information": "```lean\nℝ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[2, 52], [2, 65]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[2, 52], [2, 73]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[2, 52], [2, 77]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"3": [[2, 54], [2, 55]], "hover_information": "```lean\n3 : ℕ\n```"}
+{"a": [[2, 58], [2, 59]], "hover_information": "```lean\na : ℝ\n```"}
+{" * ": [[2, 58], [2, 65]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"x": [[2, 62], [2, 63]], "hover_information": "```lean\nx : ℝ\n```"}
+{"^": [[2, 62], [2, 65]], "hover_information": "```lean\nℝ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{"2": [[2, 64], [2, 65]], "hover_information": "```lean\n2 : ℕ\n```"}
+{"b": [[2, 68], [2, 69]], "hover_information": "```lean\nb : ℝ\n```"}
+{" * ": [[2, 68], [2, 73]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}

@@ -1,0 +1,9 @@
+{":": [[7, 40], [7, 69]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"Irreducible ": [[7, 42], [7, 69]], "hover_information": "```lean\nIrreducible.{u_1} {α : Type u_1} [Monoid α] (p : α) : Prop\n```\n***\n`Irreducible p` states that `p` is non-unit and only factors into units.\n\nWe explicitly avoid stating that `p` is non-zero, this would require a semiring. Assuming only a\nmonoid allows us to reuse irreducible for associated elements.\n\n***\n*import Mathlib.Algebra.Associated*```lean\nProp\n```"}
+{"X": [[7, 55], [7, 56]], "hover_information": "```lean\nPolynomial.X.{u} {R : Type u} [Semiring R] : R[X]\n```\n***\n`X` is the polynomial variable (aka indeterminate). \n***\n*import Mathlib.Algebra.Polynomial.Basic*"}
+{" ^ ": [[7, 55], [7, 60]], "hover_information": "```lean\nℝ[X]\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{" - ": [[7, 55], [7, 68]], "hover_information": "```lean\nℝ[X]\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. "}
+{"2": [[7, 59], [7, 60]], "hover_information": "```lean\n2 : ℕ\n```"}
+{"C ": [[7, 63], [7, 68]], "hover_information": "```lean\nPolynomial.C.{u} {R : Type u} [Semiring R] : R →+* R[X]\n```\n***\n`C a` is the constant polynomial `a`.\n`C` is provided as a ring homomorphism.\n\n***\n*import Mathlib.Algebra.Polynomial.Basic*```lean\nℝ[X]\n```"}
+{"√": [[7, 65], [7, 68]], "hover_information": "```lean\nℝ\n```\n***\nThe square root of a real number. This returns 0 for negative inputs.\n\nThis has notation `√x`. Note that `√x⁻¹` is parsed as `√(x⁻¹)`. "}
+{"a2": [[7, 66], [7, 68]], "hover_information": "```lean\na2 : ℝ\n```"}

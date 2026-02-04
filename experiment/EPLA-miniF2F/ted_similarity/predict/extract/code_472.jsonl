@@ -1,0 +1,558 @@
+{"character": "t", "row": 2, "column": 1}
+{"character": "h", "row": 2, "column": 2}
+{"character": "e", "row": 2, "column": 3}
+{"character": "o", "row": 2, "column": 4}
+{"character": "r", "row": 2, "column": 5}
+{"character": "e", "row": 2, "column": 6}
+{"character": "m", "row": 2, "column": 7}
+{"character": " ", "row": 2, "column": 8}
+{"character": "m", "row": 2, "column": 9, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : let volumes := [1, 8, 27, 64, 125, 216, 343];\nsorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "y", "row": 2, "column": 10, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : let volumes := [1, 8, 27, 64, 125, 216, 343];\nsorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "_", "row": 2, "column": 11, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : let volumes := [1, 8, 27, 64, 125, 216, 343];\nsorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "f", "row": 2, "column": 12, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : let volumes := [1, 8, 27, 64, 125, 216, 343];\nsorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "a", "row": 2, "column": 13, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : let volumes := [1, 8, 27, 64, 125, 216, 343];\nsorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "v", "row": 2, "column": 14, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : let volumes := [1, 8, 27, 64, 125, 216, 343];\nsorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "o", "row": 2, "column": 15, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : let volumes := [1, 8, 27, 64, 125, 216, 343];\nsorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "r", "row": 2, "column": 16, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : let volumes := [1, 8, 27, 64, 125, 216, 343];\nsorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "i", "row": 2, "column": 17, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : let volumes := [1, 8, 27, 64, 125, 216, 343];\nsorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "t", "row": 2, "column": 18, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : let volumes := [1, 8, 27, 64, 125, 216, 343];\nsorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "e", "row": 2, "column": 19, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : let volumes := [1, 8, 27, 64, 125, 216, 343];\nsorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "_", "row": 2, "column": 20, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : let volumes := [1, 8, 27, 64, 125, 216, 343];\nsorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "t", "row": 2, "column": 21, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : let volumes := [1, 8, 27, 64, 125, 216, 343];\nsorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "h", "row": 2, "column": 22, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : let volumes := [1, 8, 27, 64, 125, 216, 343];\nsorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "e", "row": 2, "column": 23, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : let volumes := [1, 8, 27, 64, 125, 216, 343];\nsorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "o", "row": 2, "column": 24, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : let volumes := [1, 8, 27, 64, 125, 216, 343];\nsorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "r", "row": 2, "column": 25, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : let volumes := [1, 8, 27, 64, 125, 216, 343];\nsorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "e", "row": 2, "column": 26, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : let volumes := [1, 8, 27, 64, 125, 216, 343];\nsorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "m", "row": 2, "column": 27, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : let volumes := [1, 8, 27, 64, 125, 216, 343];\nsorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": " ", "row": 2, "column": 28}
+{"character": ":", "row": 2, "column": 29, "range": {"start": {"line": 2, "character": 28}, "end": {"line": 2, "character": 74}}, "contents": {"value": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ", "kind": "markdown"}}
+{"character": " ", "row": 2, "column": 30}
+{"character": "l", "row": 2, "column": 31, "range": {"start": {"line": 2, "character": 30}, "end": {"line": 2, "character": 74}}, "contents": {"value": "```lean\nSort u_1\n```\n***\n`let` is used to declare a local definition. Example:\n```\nlet x := 1\nlet y := x + 1\nx + y\n```\nSince functions are first class citizens in Lean, you can use `let` to declare\nlocal functions too.\n```\nlet double := fun x => 2*x\ndouble (double 3)\n```\nFor recursive definitions, you should use `let rec`.\nYou can also perform pattern matching using `let`. For example,\nassume `p` has type `Nat × Nat`, then you can write\n```\nlet (x, y) := p\nx + y\n```\n", "kind": "markdown"}}
+{"character": "e", "row": 2, "column": 32, "range": {"start": {"line": 2, "character": 30}, "end": {"line": 2, "character": 74}}, "contents": {"value": "```lean\nSort u_1\n```\n***\n`let` is used to declare a local definition. Example:\n```\nlet x := 1\nlet y := x + 1\nx + y\n```\nSince functions are first class citizens in Lean, you can use `let` to declare\nlocal functions too.\n```\nlet double := fun x => 2*x\ndouble (double 3)\n```\nFor recursive definitions, you should use `let rec`.\nYou can also perform pattern matching using `let`. For example,\nassume `p` has type `Nat × Nat`, then you can write\n```\nlet (x, y) := p\nx + y\n```\n", "kind": "markdown"}}
+{"character": "t", "row": 2, "column": 33, "range": {"start": {"line": 2, "character": 30}, "end": {"line": 2, "character": 74}}, "contents": {"value": "```lean\nSort u_1\n```\n***\n`let` is used to declare a local definition. Example:\n```\nlet x := 1\nlet y := x + 1\nx + y\n```\nSince functions are first class citizens in Lean, you can use `let` to declare\nlocal functions too.\n```\nlet double := fun x => 2*x\ndouble (double 3)\n```\nFor recursive definitions, you should use `let rec`.\nYou can also perform pattern matching using `let`. For example,\nassume `p` has type `Nat × Nat`, then you can write\n```\nlet (x, y) := p\nx + y\n```\n", "kind": "markdown"}}
+{"character": " ", "row": 2, "column": 34, "range": {"start": {"line": 2, "character": 30}, "end": {"line": 2, "character": 74}}, "contents": {"value": "```lean\nSort u_1\n```\n***\n`let` is used to declare a local definition. Example:\n```\nlet x := 1\nlet y := x + 1\nx + y\n```\nSince functions are first class citizens in Lean, you can use `let` to declare\nlocal functions too.\n```\nlet double := fun x => 2*x\ndouble (double 3)\n```\nFor recursive definitions, you should use `let rec`.\nYou can also perform pattern matching using `let`. For example,\nassume `p` has type `Nat × Nat`, then you can write\n```\nlet (x, y) := p\nx + y\n```\n", "kind": "markdown"}}
+{"character": "v", "row": 2, "column": 35, "range": {"start": {"line": 2, "character": 34}, "end": {"line": 2, "character": 41}}, "contents": {"value": "```lean\nvolumes : List ℕ\n```", "kind": "markdown"}}
+{"character": "o", "row": 2, "column": 36, "range": {"start": {"line": 2, "character": 34}, "end": {"line": 2, "character": 41}}, "contents": {"value": "```lean\nvolumes : List ℕ\n```", "kind": "markdown"}}
+{"character": "l", "row": 2, "column": 37, "range": {"start": {"line": 2, "character": 34}, "end": {"line": 2, "character": 41}}, "contents": {"value": "```lean\nvolumes : List ℕ\n```", "kind": "markdown"}}
+{"character": "u", "row": 2, "column": 38, "range": {"start": {"line": 2, "character": 34}, "end": {"line": 2, "character": 41}}, "contents": {"value": "```lean\nvolumes : List ℕ\n```", "kind": "markdown"}}
+{"character": "m", "row": 2, "column": 39, "range": {"start": {"line": 2, "character": 34}, "end": {"line": 2, "character": 41}}, "contents": {"value": "```lean\nvolumes : List ℕ\n```", "kind": "markdown"}}
+{"character": "e", "row": 2, "column": 40, "range": {"start": {"line": 2, "character": 34}, "end": {"line": 2, "character": 41}}, "contents": {"value": "```lean\nvolumes : List ℕ\n```", "kind": "markdown"}}
+{"character": "s", "row": 2, "column": 41, "range": {"start": {"line": 2, "character": 34}, "end": {"line": 2, "character": 41}}, "contents": {"value": "```lean\nvolumes : List ℕ\n```", "kind": "markdown"}}
+{"character": " ", "row": 2, "column": 42, "range": {"start": {"line": 2, "character": 30}, "end": {"line": 2, "character": 74}}, "contents": {"value": "```lean\nSort u_1\n```\n***\n`let` is used to declare a local definition. Example:\n```\nlet x := 1\nlet y := x + 1\nx + y\n```\nSince functions are first class citizens in Lean, you can use `let` to declare\nlocal functions too.\n```\nlet double := fun x => 2*x\ndouble (double 3)\n```\nFor recursive definitions, you should use `let rec`.\nYou can also perform pattern matching using `let`. For example,\nassume `p` has type `Nat × Nat`, then you can write\n```\nlet (x, y) := p\nx + y\n```\n", "kind": "markdown"}}
+{"character": ":", "row": 2, "column": 43, "range": {"start": {"line": 2, "character": 34}, "end": {"line": 2, "character": 74}}, "contents": {"value": "`letDecl` matches the body of a let declaration `let f x1 x2 := e`,\n`let pat := e` (where `pat` is an arbitrary term) or `let f | pat1 => e1 | pat2 => e2 ...`\n(a pattern matching declaration), except for the `let` keyword itself.\n`let rec` declarations are not handled here. ", "kind": "markdown"}}
+{"character": "=", "row": 2, "column": 44, "range": {"start": {"line": 2, "character": 34}, "end": {"line": 2, "character": 74}}, "contents": {"value": "`letDecl` matches the body of a let declaration `let f x1 x2 := e`,\n`let pat := e` (where `pat` is an arbitrary term) or `let f | pat1 => e1 | pat2 => e2 ...`\n(a pattern matching declaration), except for the `let` keyword itself.\n`let rec` declarations are not handled here. ", "kind": "markdown"}}
+{"character": " ", "row": 2, "column": 45, "range": {"start": {"line": 2, "character": 30}, "end": {"line": 2, "character": 74}}, "contents": {"value": "```lean\nSort u_1\n```\n***\n`let` is used to declare a local definition. Example:\n```\nlet x := 1\nlet y := x + 1\nx + y\n```\nSince functions are first class citizens in Lean, you can use `let` to declare\nlocal functions too.\n```\nlet double := fun x => 2*x\ndouble (double 3)\n```\nFor recursive definitions, you should use `let rec`.\nYou can also perform pattern matching using `let`. For example,\nassume `p` has type `Nat × Nat`, then you can write\n```\nlet (x, y) := p\nx + y\n```\n", "kind": "markdown"}}
+{"character": "[", "row": 2, "column": 46, "range": {"start": {"line": 2, "character": 45}, "end": {"line": 2, "character": 74}}, "contents": {"value": "```lean\nList ℕ\n```\n***\nThe syntax `[a, b, c]` is shorthand for `a :: b :: c :: []`, or\n`List.cons a (List.cons b (List.cons c List.nil))`. It allows conveniently constructing\nlist literals.\n\nFor lists of length at least 64, an alternative desugaring strategy is used\nwhich uses let bindings as intermediates as in\n`let left := [d, e, f]; a :: b :: c :: left` to avoid creating very deep expressions.\nNote that this changes the order of evaluation, although it should not be observable\nunless you use side effecting operations like `dbg_trace`.\n", "kind": "markdown"}}
+{"character": "1", "row": 2, "column": 47, "range": {"start": {"line": 2, "character": 46}, "end": {"line": 2, "character": 47}}, "contents": {"value": "```lean\n1 : ℕ\n```", "kind": "markdown"}}
+{"character": ",", "row": 2, "column": 48, "range": {"start": {"line": 2, "character": 45}, "end": {"line": 2, "character": 74}}, "contents": {"value": "```lean\nList ℕ\n```\n***\nThe syntax `[a, b, c]` is shorthand for `a :: b :: c :: []`, or\n`List.cons a (List.cons b (List.cons c List.nil))`. It allows conveniently constructing\nlist literals.\n\nFor lists of length at least 64, an alternative desugaring strategy is used\nwhich uses let bindings as intermediates as in\n`let left := [d, e, f]; a :: b :: c :: left` to avoid creating very deep expressions.\nNote that this changes the order of evaluation, although it should not be observable\nunless you use side effecting operations like `dbg_trace`.\n", "kind": "markdown"}}
+{"character": " ", "row": 2, "column": 49, "range": {"start": {"line": 2, "character": 45}, "end": {"line": 2, "character": 74}}, "contents": {"value": "```lean\nList ℕ\n```\n***\nThe syntax `[a, b, c]` is shorthand for `a :: b :: c :: []`, or\n`List.cons a (List.cons b (List.cons c List.nil))`. It allows conveniently constructing\nlist literals.\n\nFor lists of length at least 64, an alternative desugaring strategy is used\nwhich uses let bindings as intermediates as in\n`let left := [d, e, f]; a :: b :: c :: left` to avoid creating very deep expressions.\nNote that this changes the order of evaluation, although it should not be observable\nunless you use side effecting operations like `dbg_trace`.\n", "kind": "markdown"}}
+{"character": "8", "row": 2, "column": 50, "range": {"start": {"line": 2, "character": 49}, "end": {"line": 2, "character": 50}}, "contents": {"value": "```lean\n8 : ℕ\n```", "kind": "markdown"}}
+{"character": ",", "row": 2, "column": 51, "range": {"start": {"line": 2, "character": 45}, "end": {"line": 2, "character": 74}}, "contents": {"value": "```lean\nList ℕ\n```\n***\nThe syntax `[a, b, c]` is shorthand for `a :: b :: c :: []`, or\n`List.cons a (List.cons b (List.cons c List.nil))`. It allows conveniently constructing\nlist literals.\n\nFor lists of length at least 64, an alternative desugaring strategy is used\nwhich uses let bindings as intermediates as in\n`let left := [d, e, f]; a :: b :: c :: left` to avoid creating very deep expressions.\nNote that this changes the order of evaluation, although it should not be observable\nunless you use side effecting operations like `dbg_trace`.\n", "kind": "markdown"}}
+{"character": " ", "row": 2, "column": 52, "range": {"start": {"line": 2, "character": 45}, "end": {"line": 2, "character": 74}}, "contents": {"value": "```lean\nList ℕ\n```\n***\nThe syntax `[a, b, c]` is shorthand for `a :: b :: c :: []`, or\n`List.cons a (List.cons b (List.cons c List.nil))`. It allows conveniently constructing\nlist literals.\n\nFor lists of length at least 64, an alternative desugaring strategy is used\nwhich uses let bindings as intermediates as in\n`let left := [d, e, f]; a :: b :: c :: left` to avoid creating very deep expressions.\nNote that this changes the order of evaluation, although it should not be observable\nunless you use side effecting operations like `dbg_trace`.\n", "kind": "markdown"}}
+{"character": "2", "row": 2, "column": 53, "range": {"start": {"line": 2, "character": 52}, "end": {"line": 2, "character": 54}}, "contents": {"value": "```lean\n27 : ℕ\n```", "kind": "markdown"}}
+{"character": "7", "row": 2, "column": 54, "range": {"start": {"line": 2, "character": 52}, "end": {"line": 2, "character": 54}}, "contents": {"value": "```lean\n27 : ℕ\n```", "kind": "markdown"}}
+{"character": ",", "row": 2, "column": 55, "range": {"start": {"line": 2, "character": 45}, "end": {"line": 2, "character": 74}}, "contents": {"value": "```lean\nList ℕ\n```\n***\nThe syntax `[a, b, c]` is shorthand for `a :: b :: c :: []`, or\n`List.cons a (List.cons b (List.cons c List.nil))`. It allows conveniently constructing\nlist literals.\n\nFor lists of length at least 64, an alternative desugaring strategy is used\nwhich uses let bindings as intermediates as in\n`let left := [d, e, f]; a :: b :: c :: left` to avoid creating very deep expressions.\nNote that this changes the order of evaluation, although it should not be observable\nunless you use side effecting operations like `dbg_trace`.\n", "kind": "markdown"}}
+{"character": " ", "row": 2, "column": 56, "range": {"start": {"line": 2, "character": 45}, "end": {"line": 2, "character": 74}}, "contents": {"value": "```lean\nList ℕ\n```\n***\nThe syntax `[a, b, c]` is shorthand for `a :: b :: c :: []`, or\n`List.cons a (List.cons b (List.cons c List.nil))`. It allows conveniently constructing\nlist literals.\n\nFor lists of length at least 64, an alternative desugaring strategy is used\nwhich uses let bindings as intermediates as in\n`let left := [d, e, f]; a :: b :: c :: left` to avoid creating very deep expressions.\nNote that this changes the order of evaluation, although it should not be observable\nunless you use side effecting operations like `dbg_trace`.\n", "kind": "markdown"}}
+{"character": "6", "row": 2, "column": 57, "range": {"start": {"line": 2, "character": 56}, "end": {"line": 2, "character": 58}}, "contents": {"value": "```lean\n64 : ℕ\n```", "kind": "markdown"}}
+{"character": "4", "row": 2, "column": 58, "range": {"start": {"line": 2, "character": 56}, "end": {"line": 2, "character": 58}}, "contents": {"value": "```lean\n64 : ℕ\n```", "kind": "markdown"}}
+{"character": ",", "row": 2, "column": 59, "range": {"start": {"line": 2, "character": 45}, "end": {"line": 2, "character": 74}}, "contents": {"value": "```lean\nList ℕ\n```\n***\nThe syntax `[a, b, c]` is shorthand for `a :: b :: c :: []`, or\n`List.cons a (List.cons b (List.cons c List.nil))`. It allows conveniently constructing\nlist literals.\n\nFor lists of length at least 64, an alternative desugaring strategy is used\nwhich uses let bindings as intermediates as in\n`let left := [d, e, f]; a :: b :: c :: left` to avoid creating very deep expressions.\nNote that this changes the order of evaluation, although it should not be observable\nunless you use side effecting operations like `dbg_trace`.\n", "kind": "markdown"}}
+{"character": " ", "row": 2, "column": 60, "range": {"start": {"line": 2, "character": 45}, "end": {"line": 2, "character": 74}}, "contents": {"value": "```lean\nList ℕ\n```\n***\nThe syntax `[a, b, c]` is shorthand for `a :: b :: c :: []`, or\n`List.cons a (List.cons b (List.cons c List.nil))`. It allows conveniently constructing\nlist literals.\n\nFor lists of length at least 64, an alternative desugaring strategy is used\nwhich uses let bindings as intermediates as in\n`let left := [d, e, f]; a :: b :: c :: left` to avoid creating very deep expressions.\nNote that this changes the order of evaluation, although it should not be observable\nunless you use side effecting operations like `dbg_trace`.\n", "kind": "markdown"}}
+{"character": "1", "row": 2, "column": 61, "range": {"start": {"line": 2, "character": 60}, "end": {"line": 2, "character": 63}}, "contents": {"value": "```lean\n125 : ℕ\n```", "kind": "markdown"}}
+{"character": "2", "row": 2, "column": 62, "range": {"start": {"line": 2, "character": 60}, "end": {"line": 2, "character": 63}}, "contents": {"value": "```lean\n125 : ℕ\n```", "kind": "markdown"}}
+{"character": "5", "row": 2, "column": 63, "range": {"start": {"line": 2, "character": 60}, "end": {"line": 2, "character": 63}}, "contents": {"value": "```lean\n125 : ℕ\n```", "kind": "markdown"}}
+{"character": ",", "row": 2, "column": 64, "range": {"start": {"line": 2, "character": 45}, "end": {"line": 2, "character": 74}}, "contents": {"value": "```lean\nList ℕ\n```\n***\nThe syntax `[a, b, c]` is shorthand for `a :: b :: c :: []`, or\n`List.cons a (List.cons b (List.cons c List.nil))`. It allows conveniently constructing\nlist literals.\n\nFor lists of length at least 64, an alternative desugaring strategy is used\nwhich uses let bindings as intermediates as in\n`let left := [d, e, f]; a :: b :: c :: left` to avoid creating very deep expressions.\nNote that this changes the order of evaluation, although it should not be observable\nunless you use side effecting operations like `dbg_trace`.\n", "kind": "markdown"}}
+{"character": " ", "row": 2, "column": 65, "range": {"start": {"line": 2, "character": 45}, "end": {"line": 2, "character": 74}}, "contents": {"value": "```lean\nList ℕ\n```\n***\nThe syntax `[a, b, c]` is shorthand for `a :: b :: c :: []`, or\n`List.cons a (List.cons b (List.cons c List.nil))`. It allows conveniently constructing\nlist literals.\n\nFor lists of length at least 64, an alternative desugaring strategy is used\nwhich uses let bindings as intermediates as in\n`let left := [d, e, f]; a :: b :: c :: left` to avoid creating very deep expressions.\nNote that this changes the order of evaluation, although it should not be observable\nunless you use side effecting operations like `dbg_trace`.\n", "kind": "markdown"}}
+{"character": "2", "row": 2, "column": 66, "range": {"start": {"line": 2, "character": 65}, "end": {"line": 2, "character": 68}}, "contents": {"value": "```lean\n216 : ℕ\n```", "kind": "markdown"}}
+{"character": "1", "row": 2, "column": 67, "range": {"start": {"line": 2, "character": 65}, "end": {"line": 2, "character": 68}}, "contents": {"value": "```lean\n216 : ℕ\n```", "kind": "markdown"}}
+{"character": "6", "row": 2, "column": 68, "range": {"start": {"line": 2, "character": 65}, "end": {"line": 2, "character": 68}}, "contents": {"value": "```lean\n216 : ℕ\n```", "kind": "markdown"}}
+{"character": ",", "row": 2, "column": 69, "range": {"start": {"line": 2, "character": 45}, "end": {"line": 2, "character": 74}}, "contents": {"value": "```lean\nList ℕ\n```\n***\nThe syntax `[a, b, c]` is shorthand for `a :: b :: c :: []`, or\n`List.cons a (List.cons b (List.cons c List.nil))`. It allows conveniently constructing\nlist literals.\n\nFor lists of length at least 64, an alternative desugaring strategy is used\nwhich uses let bindings as intermediates as in\n`let left := [d, e, f]; a :: b :: c :: left` to avoid creating very deep expressions.\nNote that this changes the order of evaluation, although it should not be observable\nunless you use side effecting operations like `dbg_trace`.\n", "kind": "markdown"}}
+{"character": " ", "row": 2, "column": 70, "range": {"start": {"line": 2, "character": 45}, "end": {"line": 2, "character": 74}}, "contents": {"value": "```lean\nList ℕ\n```\n***\nThe syntax `[a, b, c]` is shorthand for `a :: b :: c :: []`, or\n`List.cons a (List.cons b (List.cons c List.nil))`. It allows conveniently constructing\nlist literals.\n\nFor lists of length at least 64, an alternative desugaring strategy is used\nwhich uses let bindings as intermediates as in\n`let left := [d, e, f]; a :: b :: c :: left` to avoid creating very deep expressions.\nNote that this changes the order of evaluation, although it should not be observable\nunless you use side effecting operations like `dbg_trace`.\n", "kind": "markdown"}}
+{"character": "3", "row": 2, "column": 71, "range": {"start": {"line": 2, "character": 70}, "end": {"line": 2, "character": 73}}, "contents": {"value": "```lean\n343 : ℕ\n```", "kind": "markdown"}}
+{"character": "4", "row": 2, "column": 72, "range": {"start": {"line": 2, "character": 70}, "end": {"line": 2, "character": 73}}, "contents": {"value": "```lean\n343 : ℕ\n```", "kind": "markdown"}}
+{"character": "3", "row": 2, "column": 73, "range": {"start": {"line": 2, "character": 70}, "end": {"line": 2, "character": 73}}, "contents": {"value": "```lean\n343 : ℕ\n```", "kind": "markdown"}}
+{"character": "]", "row": 2, "column": 74, "range": {"start": {"line": 2, "character": 45}, "end": {"line": 2, "character": 74}}, "contents": {"value": "```lean\nList ℕ\n```\n***\nThe syntax `[a, b, c]` is shorthand for `a :: b :: c :: []`, or\n`List.cons a (List.cons b (List.cons c List.nil))`. It allows conveniently constructing\nlist literals.\n\nFor lists of length at least 64, an alternative desugaring strategy is used\nwhich uses let bindings as intermediates as in\n`let left := [d, e, f]; a :: b :: c :: left` to avoid creating very deep expressions.\nNote that this changes the order of evaluation, although it should not be observable\nunless you use side effecting operations like `dbg_trace`.\n", "kind": "markdown"}}
+{"character": " ", "row": 2, "column": 75}
+{"character": "l", "row": 2, "column": 76}
+{"character": "e", "row": 2, "column": 77}
+{"character": "t", "row": 2, "column": 78}
+{"character": " ", "row": 2, "column": 79}
+{"character": "s", "row": 2, "column": 80}
+{"character": "i", "row": 2, "column": 81}
+{"character": "d", "row": 2, "column": 82}
+{"character": "e", "row": 2, "column": 83}
+{"character": "s", "row": 2, "column": 84}
+{"character": " ", "row": 2, "column": 85}
+{"character": ":", "row": 2, "column": 86}
+{"character": "=", "row": 2, "column": 87}
+{"character": " ", "row": 2, "column": 88}
+{"character": "v", "row": 2, "column": 89}
+{"character": "o", "row": 2, "column": 90}
+{"character": "l", "row": 2, "column": 91}
+{"character": "u", "row": 2, "column": 92}
+{"character": "m", "row": 2, "column": 93}
+{"character": "e", "row": 2, "column": 94}
+{"character": "s", "row": 2, "column": 95}
+{"character": ".", "row": 2, "column": 96}
+{"character": "m", "row": 2, "column": 97}
+{"character": "a", "row": 2, "column": 98}
+{"character": "p", "row": 2, "column": 99}
+{"character": " ", "row": 2, "column": 100}
+{"character": "(", "row": 2, "column": 101}
+{"character": "f", "row": 2, "column": 102}
+{"character": "u", "row": 2, "column": 103}
+{"character": "n", "row": 2, "column": 104}
+{"character": " ", "row": 2, "column": 105}
+{"character": "v", "row": 2, "column": 106}
+{"character": " ", "row": 2, "column": 107}
+{"character": "=", "row": 2, "column": 108}
+{"character": ">", "row": 2, "column": 109}
+{"character": " ", "row": 2, "column": 110}
+{"character": "N", "row": 2, "column": 111}
+{"character": "a", "row": 2, "column": 112}
+{"character": "t", "row": 2, "column": 113}
+{"character": ".", "row": 2, "column": 114}
+{"character": "p", "row": 2, "column": 115}
+{"character": "o", "row": 2, "column": 116}
+{"character": "w", "row": 2, "column": 117}
+{"character": " ", "row": 2, "column": 118}
+{"character": "v", "row": 2, "column": 119}
+{"character": " ", "row": 2, "column": 120}
+{"character": "(", "row": 2, "column": 121}
+{"character": "1", "row": 2, "column": 122}
+{"character": "/", "row": 2, "column": 123}
+{"character": "3", "row": 2, "column": 124}
+{"character": ")", "row": 2, "column": 125}
+{"character": ")", "row": 2, "column": 126}
+{"character": " ", "row": 2, "column": 127}
+{"character": "-", "row": 2, "column": 128}
+{"character": "-", "row": 2, "column": 129}
+{"character": " ", "row": 2, "column": 130}
+{"character": "s", "row": 2, "column": 131}
+{"character": "i", "row": 2, "column": 132}
+{"character": "d", "row": 2, "column": 133}
+{"character": "e", "row": 2, "column": 134}
+{"character": " ", "row": 2, "column": 135}
+{"character": "l", "row": 2, "column": 136}
+{"character": "e", "row": 2, "column": 137}
+{"character": "n", "row": 2, "column": 138}
+{"character": "g", "row": 2, "column": 139}
+{"character": "t", "row": 2, "column": 140}
+{"character": "h", "row": 2, "column": 141}
+{"character": "s", "row": 2, "column": 142}
+{"character": " ", "row": 2, "column": 143}
+{"character": "a", "row": 2, "column": 144}
+{"character": "r", "row": 2, "column": 145}
+{"character": "e", "row": 2, "column": 146}
+{"character": " ", "row": 2, "column": 147}
+{"character": "c", "row": 2, "column": 148}
+{"character": "u", "row": 2, "column": 149}
+{"character": "b", "row": 2, "column": 150}
+{"character": "e", "row": 2, "column": 151}
+{"character": " ", "row": 2, "column": 152}
+{"character": "r", "row": 2, "column": 153}
+{"character": "o", "row": 2, "column": 154}
+{"character": "o", "row": 2, "column": 155}
+{"character": "t", "row": 2, "column": 156}
+{"character": "s", "row": 2, "column": 157}
+{"character": " ", "row": 2, "column": 158}
+{"character": "o", "row": 2, "column": 159}
+{"character": "f", "row": 2, "column": 160}
+{"character": " ", "row": 2, "column": 161}
+{"character": "v", "row": 2, "column": 162}
+{"character": "o", "row": 2, "column": 163}
+{"character": "l", "row": 2, "column": 164}
+{"character": "u", "row": 2, "column": 165}
+{"character": "m", "row": 2, "column": 166}
+{"character": "e", "row": 2, "column": 167}
+{"character": "s", "row": 2, "column": 168}
+{"character": " ", "row": 2, "column": 169}
+{"character": "l", "row": 2, "column": 170}
+{"character": "e", "row": 2, "column": 171}
+{"character": "t", "row": 2, "column": 172}
+{"character": " ", "row": 2, "column": 173}
+{"character": "t", "row": 2, "column": 174}
+{"character": "o", "row": 2, "column": 175}
+{"character": "w", "row": 2, "column": 176}
+{"character": "e", "row": 2, "column": 177}
+{"character": "r", "row": 2, "column": 178}
+{"character": "_", "row": 2, "column": 179}
+{"character": "s", "row": 2, "column": 180}
+{"character": "u", "row": 2, "column": 181}
+{"character": "r", "row": 2, "column": 182}
+{"character": "f", "row": 2, "column": 183}
+{"character": "a", "row": 2, "column": 184}
+{"character": "c", "row": 2, "column": 185}
+{"character": "e", "row": 2, "column": 186}
+{"character": "_", "row": 2, "column": 187}
+{"character": "a", "row": 2, "column": 188}
+{"character": "r", "row": 2, "column": 189}
+{"character": "e", "row": 2, "column": 190}
+{"character": "a", "row": 2, "column": 191}
+{"character": " ", "row": 2, "column": 192}
+{"character": ":", "row": 2, "column": 193}
+{"character": "=", "row": 2, "column": 194}
+{"character": " ", "row": 2, "column": 195}
+{"character": "-", "row": 2, "column": 196}
+{"character": "-", "row": 2, "column": 197}
+{"character": " ", "row": 2, "column": 198}
+{"character": "b", "row": 2, "column": 199}
+{"character": "o", "row": 2, "column": 200}
+{"character": "t", "row": 2, "column": 201}
+{"character": "t", "row": 2, "column": 202}
+{"character": "o", "row": 2, "column": 203}
+{"character": "m", "row": 2, "column": 204}
+{"character": " ", "row": 2, "column": 205}
+{"character": "f", "row": 2, "column": 206}
+{"character": "a", "row": 2, "column": 207}
+{"character": "c", "row": 2, "column": 208}
+{"character": "e", "row": 2, "column": 209}
+{"character": " ", "row": 2, "column": 210}
+{"character": "o", "row": 2, "column": 211}
+{"character": "f", "row": 2, "column": 212}
+{"character": " ", "row": 2, "column": 213}
+{"character": "t", "row": 2, "column": 214}
+{"character": "h", "row": 2, "column": 215}
+{"character": "e", "row": 2, "column": 216}
+{"character": " ", "row": 2, "column": 217}
+{"character": "l", "row": 2, "column": 218}
+{"character": "a", "row": 2, "column": 219}
+{"character": "r", "row": 2, "column": 220}
+{"character": "g", "row": 2, "column": 221}
+{"character": "e", "row": 2, "column": 222}
+{"character": "s", "row": 2, "column": 223}
+{"character": "t", "row": 2, "column": 224}
+{"character": " ", "row": 2, "column": 225}
+{"character": "c", "row": 2, "column": 226}
+{"character": "u", "row": 2, "column": 227}
+{"character": "b", "row": 2, "column": 228}
+{"character": "e", "row": 2, "column": 229}
+{"character": " ", "row": 2, "column": 230}
+{"character": "(", "row": 2, "column": 231}
+{"character": "s", "row": 2, "column": 232}
+{"character": "i", "row": 2, "column": 233}
+{"character": "d", "row": 2, "column": 234}
+{"character": "e", "row": 2, "column": 235}
+{"character": "s", "row": 2, "column": 236}
+{"character": ".", "row": 2, "column": 237}
+{"character": "g", "row": 2, "column": 238}
+{"character": "e", "row": 2, "column": 239}
+{"character": "t", "row": 2, "column": 240}
+{"character": "!", "row": 2, "column": 241}
+{"character": " ", "row": 2, "column": 242}
+{"character": "6", "row": 2, "column": 243}
+{"character": ")", "row": 2, "column": 244}
+{"character": "^", "row": 2, "column": 245}
+{"character": "2", "row": 2, "column": 246}
+{"character": " ", "row": 2, "column": 247}
+{"character": "+", "row": 2, "column": 248}
+{"character": " ", "row": 2, "column": 249}
+{"character": "-", "row": 2, "column": 250}
+{"character": "-", "row": 2, "column": 251}
+{"character": " ", "row": 2, "column": 252}
+{"character": "t", "row": 2, "column": 253}
+{"character": "o", "row": 2, "column": 254}
+{"character": "p", "row": 2, "column": 255}
+{"character": " ", "row": 2, "column": 256}
+{"character": "f", "row": 2, "column": 257}
+{"character": "a", "row": 2, "column": 258}
+{"character": "c", "row": 2, "column": 259}
+{"character": "e", "row": 2, "column": 260}
+{"character": " ", "row": 2, "column": 261}
+{"character": "o", "row": 2, "column": 262}
+{"character": "f", "row": 2, "column": 263}
+{"character": " ", "row": 2, "column": 264}
+{"character": "t", "row": 2, "column": 265}
+{"character": "h", "row": 2, "column": 266}
+{"character": "e", "row": 2, "column": 267}
+{"character": " ", "row": 2, "column": 268}
+{"character": "s", "row": 2, "column": 269}
+{"character": "m", "row": 2, "column": 270}
+{"character": "a", "row": 2, "column": 271}
+{"character": "l", "row": 2, "column": 272}
+{"character": "l", "row": 2, "column": 273}
+{"character": "e", "row": 2, "column": 274}
+{"character": "s", "row": 2, "column": 275}
+{"character": "t", "row": 2, "column": 276}
+{"character": " ", "row": 2, "column": 277}
+{"character": "c", "row": 2, "column": 278}
+{"character": "u", "row": 2, "column": 279}
+{"character": "b", "row": 2, "column": 280}
+{"character": "e", "row": 2, "column": 281}
+{"character": " ", "row": 2, "column": 282}
+{"character": "(", "row": 2, "column": 283}
+{"character": "s", "row": 2, "column": 284}
+{"character": "i", "row": 2, "column": 285}
+{"character": "d", "row": 2, "column": 286}
+{"character": "e", "row": 2, "column": 287}
+{"character": "s", "row": 2, "column": 288}
+{"character": ".", "row": 2, "column": 289}
+{"character": "g", "row": 2, "column": 290}
+{"character": "e", "row": 2, "column": 291}
+{"character": "t", "row": 2, "column": 292}
+{"character": "!", "row": 2, "column": 293}
+{"character": " ", "row": 2, "column": 294}
+{"character": "0", "row": 2, "column": 295}
+{"character": ")", "row": 2, "column": 296}
+{"character": "^", "row": 2, "column": 297}
+{"character": "2", "row": 2, "column": 298}
+{"character": " ", "row": 2, "column": 299}
+{"character": "+", "row": 2, "column": 300}
+{"character": " ", "row": 2, "column": 301}
+{"character": "-", "row": 2, "column": 302}
+{"character": "-", "row": 2, "column": 303}
+{"character": " ", "row": 2, "column": 304}
+{"character": "l", "row": 2, "column": 305}
+{"character": "a", "row": 2, "column": 306}
+{"character": "t", "row": 2, "column": 307}
+{"character": "e", "row": 2, "column": 308}
+{"character": "r", "row": 2, "column": 309}
+{"character": "a", "row": 2, "column": 310}
+{"character": "l", "row": 2, "column": 311}
+{"character": " ", "row": 2, "column": 312}
+{"character": "s", "row": 2, "column": 313}
+{"character": "u", "row": 2, "column": 314}
+{"character": "r", "row": 2, "column": 315}
+{"character": "f", "row": 2, "column": 316}
+{"character": "a", "row": 2, "column": 317}
+{"character": "c", "row": 2, "column": 318}
+{"character": "e", "row": 2, "column": 319}
+{"character": " ", "row": 2, "column": 320}
+{"character": "a", "row": 2, "column": 321}
+{"character": "r", "row": 2, "column": 322}
+{"character": "e", "row": 2, "column": 323}
+{"character": "a", "row": 2, "column": 324}
+{"character": "s", "row": 2, "column": 325}
+{"character": " ", "row": 2, "column": 326}
+{"character": "o", "row": 2, "column": 327}
+{"character": "f", "row": 2, "column": 328}
+{"character": " ", "row": 2, "column": 329}
+{"character": "a", "row": 2, "column": 330}
+{"character": "l", "row": 2, "column": 331}
+{"character": "l", "row": 2, "column": 332}
+{"character": " ", "row": 2, "column": 333}
+{"character": "c", "row": 2, "column": 334}
+{"character": "u", "row": 2, "column": 335}
+{"character": "b", "row": 2, "column": 336}
+{"character": "e", "row": 2, "column": 337}
+{"character": "s", "row": 2, "column": 338}
+{"character": " ", "row": 2, "column": 339}
+{"character": "(", "row": 2, "column": 340}
+{"character": "L", "row": 2, "column": 341}
+{"character": "i", "row": 2, "column": 342}
+{"character": "s", "row": 2, "column": 343}
+{"character": "t", "row": 2, "column": 344}
+{"character": ".", "row": 2, "column": 345}
+{"character": "s", "row": 2, "column": 346}
+{"character": "u", "row": 2, "column": 347}
+{"character": "m", "row": 2, "column": 348}
+{"character": " ", "row": 2, "column": 349}
+{"character": "(", "row": 2, "column": 350}
+{"character": "s", "row": 2, "column": 351}
+{"character": "i", "row": 2, "column": 352}
+{"character": "d", "row": 2, "column": 353}
+{"character": "e", "row": 2, "column": 354}
+{"character": "s", "row": 2, "column": 355}
+{"character": ".", "row": 2, "column": 356}
+{"character": "m", "row": 2, "column": 357}
+{"character": "a", "row": 2, "column": 358}
+{"character": "p", "row": 2, "column": 359}
+{"character": " ", "row": 2, "column": 360}
+{"character": "(", "row": 2, "column": 361}
+{"character": "f", "row": 2, "column": 362}
+{"character": "u", "row": 2, "column": 363}
+{"character": "n", "row": 2, "column": 364}
+{"character": " ", "row": 2, "column": 365}
+{"character": "s", "row": 2, "column": 366}
+{"character": " ", "row": 2, "column": 367}
+{"character": "=", "row": 2, "column": 368}
+{"character": ">", "row": 2, "column": 369}
+{"character": " ", "row": 2, "column": 370}
+{"character": "4", "row": 2, "column": 371}
+{"character": " ", "row": 2, "column": 372}
+{"character": "*", "row": 2, "column": 373}
+{"character": " ", "row": 2, "column": 374}
+{"character": "s", "row": 2, "column": 375}
+{"character": "^", "row": 2, "column": 376}
+{"character": "2", "row": 2, "column": 377}
+{"character": ")", "row": 2, "column": 378}
+{"character": ")", "row": 2, "column": 379}
+{"character": ")", "row": 2, "column": 380}
+{"character": " ", "row": 2, "column": 381}
+{"character": "-", "row": 2, "column": 382}
+{"character": " ", "row": 2, "column": 383}
+{"character": "-", "row": 2, "column": 384}
+{"character": "-", "row": 2, "column": 385}
+{"character": " ", "row": 2, "column": 386}
+{"character": "s", "row": 2, "column": 387}
+{"character": "u", "row": 2, "column": 388}
+{"character": "b", "row": 2, "column": 389}
+{"character": "t", "row": 2, "column": 390}
+{"character": "r", "row": 2, "column": 391}
+{"character": "a", "row": 2, "column": 392}
+{"character": "c", "row": 2, "column": 393}
+{"character": "t", "row": 2, "column": 394}
+{"character": " ", "row": 2, "column": 395}
+{"character": "t", "row": 2, "column": 396}
+{"character": "w", "row": 2, "column": 397}
+{"character": "i", "row": 2, "column": 398}
+{"character": "c", "row": 2, "column": 399}
+{"character": "e", "row": 2, "column": 400}
+{"character": " ", "row": 2, "column": 401}
+{"character": "t", "row": 2, "column": 402}
+{"character": "h", "row": 2, "column": 403}
+{"character": "e", "row": 2, "column": 404}
+{"character": " ", "row": 2, "column": 405}
+{"character": "o", "row": 2, "column": 406}
+{"character": "v", "row": 2, "column": 407}
+{"character": "e", "row": 2, "column": 408}
+{"character": "r", "row": 2, "column": 409}
+{"character": "l", "row": 2, "column": 410}
+{"character": "a", "row": 2, "column": 411}
+{"character": "p", "row": 2, "column": 412}
+{"character": "p", "row": 2, "column": 413}
+{"character": "i", "row": 2, "column": 414}
+{"character": "n", "row": 2, "column": 415}
+{"character": "g", "row": 2, "column": 416}
+{"character": " ", "row": 2, "column": 417}
+{"character": "a", "row": 2, "column": 418}
+{"character": "r", "row": 2, "column": 419}
+{"character": "e", "row": 2, "column": 420}
+{"character": "a", "row": 2, "column": 421}
+{"character": "s", "row": 2, "column": 422}
+{"character": " ", "row": 2, "column": 423}
+{"character": "b", "row": 2, "column": 424}
+{"character": "e", "row": 2, "column": 425}
+{"character": "t", "row": 2, "column": 426}
+{"character": "w", "row": 2, "column": 427}
+{"character": "e", "row": 2, "column": 428}
+{"character": "e", "row": 2, "column": 429}
+{"character": "n", "row": 2, "column": 430}
+{"character": " ", "row": 2, "column": 431}
+{"character": "a", "row": 2, "column": 432}
+{"character": "d", "row": 2, "column": 433}
+{"character": "j", "row": 2, "column": 434}
+{"character": "a", "row": 2, "column": 435}
+{"character": "c", "row": 2, "column": 436}
+{"character": "e", "row": 2, "column": 437}
+{"character": "n", "row": 2, "column": 438}
+{"character": "t", "row": 2, "column": 439}
+{"character": " ", "row": 2, "column": 440}
+{"character": "c", "row": 2, "column": 441}
+{"character": "u", "row": 2, "column": 442}
+{"character": "b", "row": 2, "column": 443}
+{"character": "e", "row": 2, "column": 444}
+{"character": "s", "row": 2, "column": 445}
+{"character": " ", "row": 2, "column": 446}
+{"character": "(", "row": 2, "column": 447}
+{"character": "L", "row": 2, "column": 448}
+{"character": "i", "row": 2, "column": 449}
+{"character": "s", "row": 2, "column": 450}
+{"character": "t", "row": 2, "column": 451}
+{"character": ".", "row": 2, "column": 452}
+{"character": "s", "row": 2, "column": 453}
+{"character": "u", "row": 2, "column": 454}
+{"character": "m", "row": 2, "column": 455}
+{"character": " ", "row": 2, "column": 456}
+{"character": "(", "row": 2, "column": 457}
+{"character": "L", "row": 2, "column": 458}
+{"character": "i", "row": 2, "column": 459}
+{"character": "s", "row": 2, "column": 460}
+{"character": "t", "row": 2, "column": 461}
+{"character": ".", "row": 2, "column": 462}
+{"character": "z", "row": 2, "column": 463}
+{"character": "i", "row": 2, "column": 464}
+{"character": "p", "row": 2, "column": 465}
+{"character": "W", "row": 2, "column": 466}
+{"character": "i", "row": 2, "column": 467}
+{"character": "t", "row": 2, "column": 468}
+{"character": "h", "row": 2, "column": 469}
+{"character": " ", "row": 2, "column": 470}
+{"character": "(", "row": 2, "column": 471}
+{"character": "f", "row": 2, "column": 472}
+{"character": "u", "row": 2, "column": 473}
+{"character": "n", "row": 2, "column": 474}
+{"character": " ", "row": 2, "column": 475}
+{"character": "a", "row": 2, "column": 476}
+{"character": " ", "row": 2, "column": 477}
+{"character": "b", "row": 2, "column": 478}
+{"character": " ", "row": 2, "column": 479}
+{"character": "=", "row": 2, "column": 480}
+{"character": ">", "row": 2, "column": 481}
+{"character": " ", "row": 2, "column": 482}
+{"character": "2", "row": 2, "column": 483}
+{"character": " ", "row": 2, "column": 484}
+{"character": "*", "row": 2, "column": 485}
+{"character": " ", "row": 2, "column": 486}
+{"character": "(", "row": 2, "column": 487}
+{"character": "m", "row": 2, "column": 488}
+{"character": "i", "row": 2, "column": 489}
+{"character": "n", "row": 2, "column": 490}
+{"character": " ", "row": 2, "column": 491}
+{"character": "a", "row": 2, "column": 492}
+{"character": " ", "row": 2, "column": 493}
+{"character": "b", "row": 2, "column": 494}
+{"character": ")", "row": 2, "column": 495}
+{"character": "^", "row": 2, "column": 496}
+{"character": "2", "row": 2, "column": 497}
+{"character": ")", "row": 2, "column": 498}
+{"character": " ", "row": 2, "column": 499}
+{"character": "s", "row": 2, "column": 500}
+{"character": "i", "row": 2, "column": 501}
+{"character": "d", "row": 2, "column": 502}
+{"character": "e", "row": 2, "column": 503}
+{"character": "s", "row": 2, "column": 504}
+{"character": " ", "row": 2, "column": 505}
+{"character": "(", "row": 2, "column": 506}
+{"character": "s", "row": 2, "column": 507}
+{"character": "i", "row": 2, "column": 508}
+{"character": "d", "row": 2, "column": 509}
+{"character": "e", "row": 2, "column": 510}
+{"character": "s", "row": 2, "column": 511}
+{"character": ".", "row": 2, "column": 512}
+{"character": "d", "row": 2, "column": 513}
+{"character": "r", "row": 2, "column": 514}
+{"character": "o", "row": 2, "column": 515}
+{"character": "p", "row": 2, "column": 516}
+{"character": " ", "row": 2, "column": 517}
+{"character": "1", "row": 2, "column": 518}
+{"character": ")", "row": 2, "column": 519}
+{"character": ")", "row": 2, "column": 520}
+{"character": ")", "row": 2, "column": 521}
+{"character": " ", "row": 2, "column": 522}
+{"character": "t", "row": 2, "column": 523}
+{"character": "o", "row": 2, "column": 524}
+{"character": "w", "row": 2, "column": 525}
+{"character": "e", "row": 2, "column": 526}
+{"character": "r", "row": 2, "column": 527}
+{"character": "_", "row": 2, "column": 528}
+{"character": "s", "row": 2, "column": 529}
+{"character": "u", "row": 2, "column": 530}
+{"character": "r", "row": 2, "column": 531}
+{"character": "f", "row": 2, "column": 532}
+{"character": "a", "row": 2, "column": 533}
+{"character": "c", "row": 2, "column": 534}
+{"character": "e", "row": 2, "column": 535}
+{"character": "_", "row": 2, "column": 536}
+{"character": "a", "row": 2, "column": 537}
+{"character": "r", "row": 2, "column": 538}
+{"character": "e", "row": 2, "column": 539}
+{"character": "a", "row": 2, "column": 540}
+{"character": " ", "row": 2, "column": 541}
+{"character": "=", "row": 2, "column": 542}
+{"character": " ", "row": 2, "column": 543}
+{"character": "6", "row": 2, "column": 544}
+{"character": "5", "row": 2, "column": 545}
+{"character": "8", "row": 2, "column": 546}
+{"character": " ", "row": 2, "column": 547}
+{"character": ":", "row": 2, "column": 548}
+{"character": "=", "row": 2, "column": 549}
+{"character": " ", "row": 2, "column": 550}
+{"character": "b", "row": 2, "column": 551}
+{"character": "y", "row": 2, "column": 552}
+{"character": " ", "row": 2, "column": 553}
+{"character": "s", "row": 2, "column": 554}
+{"character": "o", "row": 2, "column": 555}
+{"character": "r", "row": 2, "column": 556}
+{"character": "r", "row": 2, "column": 557}
+{"character": "y", "row": 2, "column": 558}

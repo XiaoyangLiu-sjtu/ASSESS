@@ -1,0 +1,36 @@
+{"[]": [[4, 44], [4, 59]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{":": [[4, 44], [4, 157]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"MetricSpace ": [[4, 45], [4, 58]], "hover_information": "```lean\nMetricSpace.{u} (α : Type u) : Type u\n```\n***\nWe now define `MetricSpace`, extending `PseudoMetricSpace`. \n***\n*import Mathlib.Topology.MetricSpace.Basic*```lean\nType u_1\n```"}
+{"α": [[4, 57], [4, 58]], "hover_information": "```lean\nα : Type u_1\n```"}
+{"{:}": [[4, 60], [4, 73]], "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n"}
+{"K": [[4, 61], [4, 62]], "hover_information": "```lean\nK : Set α\n```"}
+{"F": [[4, 63], [4, 64]], "hover_information": "```lean\nF : Set α\n```"}
+{"Set ": [[4, 67], [4, 72]], "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType u_1\n```"}
+{"α": [[4, 71], [4, 72]], "hover_information": "```lean\nα : Type u_1\n```"}
+{"IsCompact ": [[4, 76], [4, 87]], "hover_information": "```lean\nIsCompact.{u_1} {X : Type u_1} [TopologicalSpace X] (s : Set X) : Prop\n```\n***\nA set `s` is compact if for every nontrivial filter `f` that contains `s`,\nthere exists `a ∈ s` such that every set of `f` meets every neighborhood of `a`. \n***\n*import Mathlib.Topology.Defs.Filter*```lean\nProp\n```"}
+{" → ": [[4, 76], [4, 157]], "hover_information": "```lean\nProp\n```"}
+{"K": [[4, 86], [4, 87]], "hover_information": "```lean\nK : Set α\n```"}
+{"IsClosed ": [[4, 90], [4, 100]], "hover_information": "```lean\nIsClosed.{u} {X : Type u} [TopologicalSpace X] (s : Set X) : Prop\n```\n***\nA set is closed if its complement is open \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```"}
+{" → ": [[4, 90], [4, 157]], "hover_information": "```lean\nProp\n```"}
+{"F": [[4, 99], [4, 100]], "hover_information": "```lean\nF : Set α\n```"}
+{"Disjoint  ": [[4, 103], [4, 115]], "hover_information": "```lean\nDisjoint.{u_1} {α : Type u_1} [PartialOrder α] [OrderBot α] (a b : α) : Prop\n```\n***\nTwo elements of a lattice are disjoint if their inf is the bottom element.\n  (This generalizes disjoint sets, viewed as members of the subset lattice.)\n\nNote that we define this without reference to `⊓`, as this allows us to talk about orders where\nthe infimum is not unique, or where implementing `Inf` would require additional `Decidable`\narguments. \n***\n*import Mathlib.Order.Disjoint*```lean\nProp\n```"}
+{" → ": [[4, 103], [4, 157]], "hover_information": "```lean\nProp\n```"}
+{"K": [[4, 112], [4, 113]], "hover_information": "```lean\nK : Set α\n```"}
+{"F": [[4, 114], [4, 115]], "hover_information": "```lean\nF : Set α\n```"}
+{"∃   , ": [[4, 118], [4, 157]], "hover_information": "```lean\nProp\n```\n***\nThe notation `∃ x < 2, p x` is shorthand for `∃ x, x < 2 ∧ p x`,\nand similarly for other binary operators.\n"}
+{"δ": [[4, 120], [4, 121]], "hover_information": "```lean\nδ : ℝ\n```"}
+{">": [[4, 122], [4, 125]], "hover_information": "Declare `∃ x > y, ...` as syntax for `∃ x, x > y ∧ ...` "}
+{"0": [[4, 124], [4, 125]], "hover_information": "```lean\n0 : ℝ\n```"}
+{"∀   , ": [[4, 127], [4, 157]], "hover_information": "```lean\nProp\n```\n***\nThe notation `∀ x < 2, p x` is shorthand for `∀ x, x < 2 → p x`,\nand similarly for other binary operators.\n"}
+{"p": [[4, 129], [4, 130]], "hover_information": "```lean\np : α\n```"}
+{"∈": [[4, 131], [4, 134]], "hover_information": "Declare `∀ x ∈ y, ...` as syntax for `∀ x, x ∈ y → ...` and `∃ x ∈ y, ...` as syntax for\n`∃ x, x ∈ y ∧ ...` "}
+{"K": [[4, 133], [4, 134]], "hover_information": "```lean\nK : Set α\n```"}
+{"∀   , ": [[4, 136], [4, 157]], "hover_information": "```lean\nProp\n```\n***\nThe notation `∀ x < 2, p x` is shorthand for `∀ x, x < 2 → p x`,\nand similarly for other binary operators.\n"}
+{"q": [[4, 138], [4, 139]], "hover_information": "```lean\nq : α\n```"}
+{"∈": [[4, 140], [4, 143]], "hover_information": "Declare `∀ x ∈ y, ...` as syntax for `∀ x, x ∈ y → ...` and `∃ x ∈ y, ...` as syntax for\n`∃ x, x ∈ y ∧ ...` "}
+{"F": [[4, 142], [4, 143]], "hover_information": "```lean\nF : Set α\n```"}
+{"δ": [[4, 145], [4, 146]], "hover_information": "```lean\nδ : ℝ\n```"}
+{" < ": [[4, 145], [4, 157]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{"dist  ": [[4, 149], [4, 157]], "hover_information": "```lean\nDist.dist.{u_3} {α : Type u_3} [self : Dist α] : α → α → ℝ\n```\n***\n*import Mathlib.Topology.MetricSpace.PseudoMetric*```lean\nℝ\n```"}
+{"p": [[4, 154], [4, 155]], "hover_information": "```lean\np : α\n```"}
+{"q": [[4, 156], [4, 157]], "hover_information": "```lean\nq : α\n```"}

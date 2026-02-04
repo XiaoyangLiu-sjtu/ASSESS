@@ -1,0 +1,75 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\n\nopen Fintype Subgroup Set Polynomial Ideal\nopen scoped BigOperators\n\n",
+        "formal_statement": "theorem exercise_9_4_9 : Irreducible (X^2 - C Zsqrtd.sqrtd : Polynomial (Zsqrtd 2)) := by sorry"
+    },
+    {
+        "formal_content": ": <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "Irreducible <SLOT>",
+                "hover_information": "```lean\nIrreducible.{u_1} {α : Type u_1} [Monoid α] (p : α) : Prop\n```\n***\n`Irreducible p` states that `p` is non-unit and only factors into units.\n\nWe explicitly avoid stating that `p` is non-zero, this would require a semiring. Assuming only a\nmonoid allows us to reuse irreducible for associated elements.\n\n***\n*import Mathlib.Algebra.Associated*```lean\nProp\n```",
+                "children": [
+                    {
+                        "formal_content": "<SLOT> : <SLOT>",
+                        "hover_information": "```lean\n(ℤ√2)[X]\n```\n***\nType ascription notation: `(0 : Int)` instructs Lean to process `0` as a value of type `Int`.\nAn empty type ascription `(e :)` elaborates `e` without the expected type.\nThis is occasionally useful when Lean's heuristics for filling arguments from the expected type\ndo not yield the right result.\n",
+                        "children": [
+                            {
+                                "formal_content": "<SLOT> - <SLOT>",
+                                "hover_information": "```lean\n(ℤ√2)[X]\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. ",
+                                "children": [
+                                    {
+                                        "formal_content": "<SLOT>^<SLOT>",
+                                        "hover_information": "```lean\n(ℤ√2)[X]\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. ",
+                                        "children": [
+                                            {
+                                                "formal_content": "X",
+                                                "hover_information": "```lean\nPolynomial.X.{u} {R : Type u} [Semiring R] : R[X]\n```\n***\n`X` is the polynomial variable (aka indeterminate). \n***\n*import Mathlib.Algebra.Polynomial.Basic*",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "2",
+                                                "hover_information": "```lean\n2 : ℕ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "C <SLOT>",
+                                        "hover_information": "```lean\nPolynomial.C.{u} {R : Type u} [Semiring R] : R →+* R[X]\n```\n***\n`C a` is the constant polynomial `a`.\n`C` is provided as a ring homomorphism.\n\n***\n*import Mathlib.Algebra.Polynomial.Basic*```lean\n(ℤ√2)[X]\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "Zsqrtd.sqrtd",
+                                                "hover_information": "```lean\nZsqrtd.sqrtd {d : ℤ} : ℤ√d\n```\n***\nThe representative of `√d` in the ring \n***\n*import Mathlib.NumberTheory.Zsqrtd.Basic*",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "Polynomial <SLOT>",
+                                "hover_information": "```lean\nPolynomial.{u_1} (R : Type u_1) [Semiring R] : Type u_1\n```\n***\n`Polynomial R` is the type of univariate polynomials over `R`.\n\nPolynomials should be seen as (semi-)rings with the additional constructor `X`.\nThe embedding from `R` is called `C`. \n***\n*import Mathlib.Algebra.Polynomial.Basic*```lean\nType\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "Zsqrtd <SLOT>",
+                                        "hover_information": "```lean\nZsqrtd (d : ℤ) : Type\n```\n***\nThe ring of integers adjoined with a square root of `d`.\nThese have the form `a + b √d` where `a b : ℤ`. The components\nare called `re` and `im` by analogy to the negative `d` case. \n***\n*import Mathlib.NumberTheory.Zsqrtd.Basic*```lean\nType\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "2",
+                                                "hover_information": "```lean\n2 : ℤ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

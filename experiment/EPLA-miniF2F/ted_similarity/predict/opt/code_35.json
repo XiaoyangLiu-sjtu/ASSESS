@@ -1,0 +1,204 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\n",
+        "formal_statement": "theorem my_favorite_theorem {α : Type*} [OfNat α 2] [OfNat α 4] (f : α ≃ α) (h1 : f 2 = 4) (h2 : f.symm 2 = 4) : f (f 2) = 2 := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> <SLOT> <SLOT> <SLOT> <SLOT> <SLOT> : <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "{<SLOT> : <SLOT>}",
+                "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n",
+                "children": [
+                    {
+                        "formal_content": "α",
+                        "hover_information": "```lean\nα : Type u_1\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Type*",
+                        "hover_information": "The syntax `variable (X Y ... Z : Type*)` creates a new distinct implicit universe variable\n`> 0` for each variable in the sequence. ",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "OfNat <SLOT> <SLOT>",
+                        "hover_information": "```lean\nOfNat.{u} (α : Type u) : ℕ → Type u\n```\n***\nThe class `OfNat α n` powers the numeric literal parser. If you write\n`37 : α`, Lean will attempt to synthesize `OfNat α 37`, and will generate\nthe term `(OfNat.ofNat 37 : α)`.\n\nThere is a bit of infinite regress here since the desugaring apparently\nstill contains a literal `37` in it. The type of expressions contains a\nprimitive constructor for \"raw natural number literals\", which you can directly\naccess using the macro `nat_lit 37`. Raw number literals are always of type `Nat`.\nSo it would be more correct to say that Lean looks for an instance of\n`OfNat α (nat_lit 37)`, and it generates the term `(OfNat.ofNat (nat_lit 37) : α)`.\n\n***\n*import Init.Prelude*```lean\nType u_1\n```",
+                        "children": [
+                            {
+                                "formal_content": "α",
+                                "hover_information": "```lean\nα : Type u_1\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "2",
+                                "hover_information": "```lean\n2 : ℕ\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "OfNat <SLOT> <SLOT>",
+                        "hover_information": "```lean\nOfNat.{u} (α : Type u) : ℕ → Type u\n```\n***\nThe class `OfNat α n` powers the numeric literal parser. If you write\n`37 : α`, Lean will attempt to synthesize `OfNat α 37`, and will generate\nthe term `(OfNat.ofNat 37 : α)`.\n\nThere is a bit of infinite regress here since the desugaring apparently\nstill contains a literal `37` in it. The type of expressions contains a\nprimitive constructor for \"raw natural number literals\", which you can directly\naccess using the macro `nat_lit 37`. Raw number literals are always of type `Nat`.\nSo it would be more correct to say that Lean looks for an instance of\n`OfNat α (nat_lit 37)`, and it generates the term `(OfNat.ofNat (nat_lit 37) : α)`.\n\n***\n*import Init.Prelude*```lean\nType u_1\n```",
+                        "children": [
+                            {
+                                "formal_content": "α",
+                                "hover_information": "```lean\nα : Type u_1\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "4",
+                                "hover_information": "```lean\n4 : ℕ\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "f",
+                        "hover_information": "```lean\nf : α ≃ α\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> ≃ <SLOT>",
+                        "hover_information": "```lean\nType u_1\n```\n***\n`α ≃ β` is the type of functions from `α → β` with a two-sided inverse. ",
+                        "children": [
+                            {
+                                "formal_content": "α",
+                                "hover_information": "```lean\nα : Type u_1\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "α",
+                                "hover_information": "```lean\nα : Type u_1\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "h1",
+                        "hover_information": "```lean\nh1 : f 2 = 4\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> = <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n",
+                        "children": [
+                            {
+                                "formal_content": "f <SLOT>",
+                                "hover_information": "```lean\nf : α ≃ α\n``````lean\nα\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "2",
+                                        "hover_information": "```lean\n2 : α\n```",
+                                        "children": []
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "4",
+                                "hover_information": "```lean\n4 : α\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "h2",
+                        "hover_information": "```lean\nh2 : f.symm 2 = 4\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> = <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n",
+                        "children": [
+                            {
+                                "formal_content": "<SLOT>.<SLOT> <SLOT>",
+                                "hover_information": "```lean\nα\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "f",
+                                        "hover_information": "```lean\nf : α ≃ α\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "symm",
+                                        "hover_information": "```lean\nEquiv.symm.{u, v} {α : Sort u} {β : Sort v} (e : α ≃ β) : β ≃ α\n```\n***\nInverse of an equivalence `e : α ≃ β`. \n***\n*import Mathlib.Logic.Equiv.Defs*",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "2",
+                                        "hover_information": "```lean\n2 : α\n```",
+                                        "children": []
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "4",
+                                "hover_information": "```lean\n4 : α\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> = <SLOT>",
+                "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n",
+                "children": [
+                    {
+                        "formal_content": "f <SLOT>",
+                        "hover_information": "```lean\nf : α ≃ α\n``````lean\nα\n```",
+                        "children": [
+                            {
+                                "formal_content": "f <SLOT>",
+                                "hover_information": "```lean\nf : α ≃ α\n``````lean\nα\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "2",
+                                        "hover_information": "```lean\n2 : α\n```",
+                                        "children": []
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "formal_content": "2",
+                        "hover_information": "```lean\n2 : α\n```",
+                        "children": []
+                    }
+                ]
+            }
+        ]
+    }
+]

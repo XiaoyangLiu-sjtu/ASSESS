@@ -1,0 +1,106 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib",
+        "formal_statement": "theorem my_favorite_theorem : IsGreatest { x : ℤ | x < 0 ∧ 24 * x ≡ 15 [ZMOD 1199] } (-449) := by sorry"
+    },
+    {
+        "formal_content": ": <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "IsGreatest <SLOT> <SLOT>",
+                "hover_information": "```lean\nIsGreatest.{u} {α : Type u} [Preorder α] (s : Set α) (a : α) : Prop\n```\n***\n`a` is a greatest element of a set `s`; for a partial order, it is unique if exists. \n***\n*import Mathlib.Order.Bounds.Basic*```lean\nProp\n```",
+                "children": [
+                    {
+                        "formal_content": "{ <SLOT> | <SLOT> }",
+                        "hover_information": "```lean\nSet ℤ\n```",
+                        "children": [
+                            {
+                                "formal_content": "<SLOT> : <SLOT>",
+                                "hover_information": "An extended binder has the form `x`, `x : ty`, or `x pred`\nwhere `pred` is a `binderPred` like `< 2`.\n",
+                                "children": [
+                                    {
+                                        "formal_content": "x",
+                                        "hover_information": "```lean\nx : ℤ\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "ℤ",
+                                        "hover_information": "```lean\nInt : Type\n```\n***\nThe type of integers. It is defined as an inductive type based on the\nnatural number type `Nat` featuring two constructors: \"a natural\nnumber is an integer\", and \"the negation of a successor of a natural\nnumber is an integer\". The former represents integers between `0`\n(inclusive) and `∞`, and the latter integers between `-∞` and `-1`\n(inclusive).\n\nThis type is special-cased by the compiler. The runtime has a special\nrepresentation for `Int` which stores \"small\" signed numbers directly,\nand larger numbers use an arbitrary precision \"bignum\" library\n(usually [GMP](https://gmplib.org/)). A \"small number\" is an integer\nthat can be encoded with 63 bits (31 bits on 32-bits architectures).\n\n***\n*import Init.Data.Int.Basic*",
+                                        "children": []
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "<SLOT> ∧ <SLOT>",
+                                "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n",
+                                "children": [
+                                    {
+                                        "formal_content": "<SLOT> < <SLOT>",
+                                        "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` ",
+                                        "children": [
+                                            {
+                                                "formal_content": "x",
+                                                "hover_information": "```lean\nx : ℤ\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "0",
+                                                "hover_information": "```lean\n0 : ℤ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "<SLOT> ≡ <SLOT> [ZMOD <SLOT>]",
+                                        "hover_information": "```lean\nProp\n```\n***\n`a ≡ b [ZMOD n]` when `a % n = b % n`. ",
+                                        "children": [
+                                            {
+                                                "formal_content": "<SLOT> * <SLOT>",
+                                                "hover_information": "```lean\nℤ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "24",
+                                                        "hover_information": "```lean\n24 : ℤ\n```",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "x",
+                                                        "hover_information": "```lean\nx : ℤ\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "formal_content": "15",
+                                                "hover_information": "```lean\n15 : ℤ\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "1199",
+                                                "hover_information": "```lean\n1199 : ℤ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "formal_content": "-<SLOT>",
+                        "hover_information": "```lean\nℤ\n```\n***\n`-a` computes the negative or opposite of `a`.\nThe meaning of this notation is type-dependent. ",
+                        "children": [
+                            {
+                                "formal_content": "449",
+                                "hover_information": "```lean\n449 : ℤ\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

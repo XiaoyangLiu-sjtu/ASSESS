@@ -1,0 +1,68 @@
+{":": [[2, 28], [2, 39]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{":": [[2, 28], [2, 174]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"a": [[2, 29], [2, 30]], "hover_information": "```lean\na : ℝ\n```"}
+{"b": [[2, 31], [2, 32]], "hover_information": "```lean\nb : ℝ\n```"}
+{"c": [[2, 33], [2, 34]], "hover_information": "```lean\nc : ℝ\n```"}
+{"ℝ": [[2, 37], [2, 38]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{":": [[2, 40], [2, 60]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"h₁": [[2, 41], [2, 43]], "hover_information": "```lean\nh₁ : a ≤ b ∧ b ≤ c\n```"}
+{"a": [[2, 46], [2, 47]], "hover_information": "```lean\na : ℝ\n```"}
+{" ≤ ": [[2, 46], [2, 51]], "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` "}
+{" ∧ ": [[2, 46], [2, 59]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"b": [[2, 50], [2, 51]], "hover_information": "```lean\nb : ℝ\n```"}
+{"b": [[2, 54], [2, 55]], "hover_information": "```lean\nb : ℝ\n```"}
+{" ≤ ": [[2, 54], [2, 59]], "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` "}
+{"c": [[2, 58], [2, 59]], "hover_information": "```lean\nc : ℝ\n```"}
+{":": [[2, 61], [2, 81]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"h₂": [[2, 62], [2, 64]], "hover_information": "```lean\nh₂ : a + b + c = 2\n```"}
+{"a": [[2, 67], [2, 68]], "hover_information": "```lean\na : ℝ\n```"}
+{" + ": [[2, 67], [2, 72]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[2, 67], [2, 76]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" = ": [[2, 67], [2, 80]], "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n"}
+{"b": [[2, 71], [2, 72]], "hover_information": "```lean\nb : ℝ\n```"}
+{"c": [[2, 75], [2, 76]], "hover_information": "```lean\nc : ℝ\n```"}
+{"2": [[2, 79], [2, 80]], "hover_information": "```lean\n2 : ℝ\n```"}
+{":": [[2, 82], [2, 114]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"h₃": [[2, 83], [2, 85]], "hover_information": "```lean\nh₃ : a * b + b * c + c * a = 1\n```"}
+{"a": [[2, 88], [2, 89]], "hover_information": "```lean\na : ℝ\n```"}
+{" * ": [[2, 88], [2, 93]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[2, 88], [2, 101]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[2, 88], [2, 109]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" = ": [[2, 88], [2, 113]], "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n"}
+{"b": [[2, 92], [2, 93]], "hover_information": "```lean\nb : ℝ\n```"}
+{"b": [[2, 96], [2, 97]], "hover_information": "```lean\nb : ℝ\n```"}
+{" * ": [[2, 96], [2, 101]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"c": [[2, 100], [2, 101]], "hover_information": "```lean\nc : ℝ\n```"}
+{"c": [[2, 104], [2, 105]], "hover_information": "```lean\nc : ℝ\n```"}
+{" * ": [[2, 104], [2, 109]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"a": [[2, 108], [2, 109]], "hover_information": "```lean\na : ℝ\n```"}
+{"1": [[2, 112], [2, 113]], "hover_information": "```lean\n1 : ℝ\n```"}
+{"0": [[2, 117], [2, 118]], "hover_information": "```lean\n0 : ℝ\n```"}
+{" ≤ ": [[2, 117], [2, 122]], "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` "}
+{" ∧ ": [[2, 117], [2, 174]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"a": [[2, 121], [2, 122]], "hover_information": "```lean\na : ℝ\n```"}
+{"a": [[2, 125], [2, 126]], "hover_information": "```lean\na : ℝ\n```"}
+{" ≤ ": [[2, 125], [2, 134]], "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` "}
+{" ∧ ": [[2, 125], [2, 174]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"1": [[2, 129], [2, 130]], "hover_information": "```lean\n1 : ℝ\n```"}
+{" / ": [[2, 129], [2, 134]], "hover_information": "```lean\nℝ\n```\n***\n`a / b` computes the result of dividing `a` by `b`.\nThe meaning of this notation is type-dependent.\n* For most types like `Nat`, `Int`, `Rat`, `Real`, `a / 0` is defined to be `0`.\n* For `Nat`, `a / b` rounds downwards.\n* For `Int`, `a / b` rounds downwards if `b` is positive or upwards if `b` is negative.\n  It is implemented as `Int.ediv`, the unique function satisfiying\n  `a % b + b * (a / b) = a` and `0 ≤ a % b < natAbs b` for `b ≠ 0`.\n  Other rounding conventions are available using the functions\n  `Int.fdiv` (floor rounding) and `Int.div` (truncation rounding).\n* For `Float`, `a / 0` follows the IEEE 754 semantics for division,\n  usually resulting in `inf` or `nan`. "}
+{"3": [[2, 133], [2, 134]], "hover_information": "```lean\n3 : ℝ\n```"}
+{"1": [[2, 137], [2, 138]], "hover_information": "```lean\n1 : ℝ\n```"}
+{" / ": [[2, 137], [2, 142]], "hover_information": "```lean\nℝ\n```\n***\n`a / b` computes the result of dividing `a` by `b`.\nThe meaning of this notation is type-dependent.\n* For most types like `Nat`, `Int`, `Rat`, `Real`, `a / 0` is defined to be `0`.\n* For `Nat`, `a / b` rounds downwards.\n* For `Int`, `a / b` rounds downwards if `b` is positive or upwards if `b` is negative.\n  It is implemented as `Int.ediv`, the unique function satisfiying\n  `a % b + b * (a / b) = a` and `0 ≤ a % b < natAbs b` for `b ≠ 0`.\n  Other rounding conventions are available using the functions\n  `Int.fdiv` (floor rounding) and `Int.div` (truncation rounding).\n* For `Float`, `a / 0` follows the IEEE 754 semantics for division,\n  usually resulting in `inf` or `nan`. "}
+{" ≤ ": [[2, 137], [2, 146]], "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` "}
+{" ∧ ": [[2, 137], [2, 174]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"3": [[2, 141], [2, 142]], "hover_information": "```lean\n3 : ℝ\n```"}
+{"b": [[2, 145], [2, 146]], "hover_information": "```lean\nb : ℝ\n```"}
+{"b": [[2, 149], [2, 150]], "hover_information": "```lean\nb : ℝ\n```"}
+{" ≤ ": [[2, 149], [2, 154]], "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` "}
+{" ∧ ": [[2, 149], [2, 174]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"1": [[2, 153], [2, 154]], "hover_information": "```lean\n1 : ℝ\n```"}
+{"1": [[2, 157], [2, 158]], "hover_information": "```lean\n1 : ℝ\n```"}
+{" ≤ ": [[2, 157], [2, 162]], "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` "}
+{" ∧ ": [[2, 157], [2, 174]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"c": [[2, 161], [2, 162]], "hover_information": "```lean\nc : ℝ\n```"}
+{"c": [[2, 165], [2, 166]], "hover_information": "```lean\nc : ℝ\n```"}
+{" ≤ ": [[2, 165], [2, 174]], "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` "}
+{"4": [[2, 169], [2, 170]], "hover_information": "```lean\n4 : ℝ\n```"}
+{" / ": [[2, 169], [2, 174]], "hover_information": "```lean\nℝ\n```\n***\n`a / b` computes the result of dividing `a` by `b`.\nThe meaning of this notation is type-dependent.\n* For most types like `Nat`, `Int`, `Rat`, `Real`, `a / 0` is defined to be `0`.\n* For `Nat`, `a / b` rounds downwards.\n* For `Int`, `a / b` rounds downwards if `b` is positive or upwards if `b` is negative.\n  It is implemented as `Int.ediv`, the unique function satisfiying\n  `a % b + b * (a / b) = a` and `0 ≤ a % b < natAbs b` for `b ≠ 0`.\n  Other rounding conventions are available using the functions\n  `Int.fdiv` (floor rounding) and `Int.div` (truncation rounding).\n* For `Float`, `a / 0` follows the IEEE 754 semantics for division,\n  usually resulting in `inf` or `nan`. "}
+{"3": [[2, 173], [2, 174]], "hover_information": "```lean\n3 : ℝ\n```"}

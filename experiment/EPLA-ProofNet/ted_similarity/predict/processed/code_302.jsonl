@@ -1,0 +1,62 @@
+{":": [[8, 21], [8, 32]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{":": [[8, 21], [8, 207]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"X": [[8, 22], [8, 23]], "hover_information": "```lean\nX : Type u_1\n```"}
+{"Type*": [[8, 26], [8, 31]], "hover_information": "The syntax `variable (X Y ... Z : Type*)` creates a new distinct implicit universe variable\n`> 0` for each variable in the sequence. "}
+{"[]": [[8, 33], [8, 48]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"MetricSpace ": [[8, 34], [8, 47]], "hover_information": "```lean\nMetricSpace.{u} (α : Type u) : Type u\n```\n***\nWe now define `MetricSpace`, extending `PseudoMetricSpace`. \n***\n*import Mathlib.Topology.MetricSpace.Basic*```lean\nType u_1\n```"}
+{"X": [[8, 46], [8, 47]], "hover_information": "```lean\nX : Type u_1\n```"}
+{":": [[8, 49], [8, 62]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"A": [[8, 50], [8, 51]], "hover_information": "```lean\nA : Set X\n```"}
+{"B": [[8, 52], [8, 53]], "hover_information": "```lean\nB : Set X\n```"}
+{"Set ": [[8, 56], [8, 61]], "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType u_1\n```"}
+{"X": [[8, 60], [8, 61]], "hover_information": "```lean\nX : Type u_1\n```"}
+{":": [[8, 63], [8, 87]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"h_disjoint": [[8, 64], [8, 74]], "hover_information": "```lean\nh_disjoint : A ∩ B = ∅\n```"}
+{"A": [[8, 77], [8, 78]], "hover_information": "```lean\nA : Set X\n```"}
+{" ∩ ": [[8, 77], [8, 82]], "hover_information": "```lean\nSet X\n```\n***\n`a ∩ b` is the intersection of`a` and `b`. "}
+{" = ": [[8, 77], [8, 86]], "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n"}
+{"B": [[8, 81], [8, 82]], "hover_information": "```lean\nB : Set X\n```"}
+{"∅": [[8, 85], [8, 86]], "hover_information": "```lean\n∅ : Set X\n```\n***\n`∅` or `{}` is the empty set or empty collection.\nIt is supported by the `EmptyCollection` typeclass. "}
+{":": [[8, 88], [8, 105]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hA": [[8, 89], [8, 91]], "hover_information": "```lean\nhA : IsClosed A\n```"}
+{"IsClosed ": [[8, 94], [8, 104]], "hover_information": "```lean\nIsClosed.{u} {X : Type u} [TopologicalSpace X] (s : Set X) : Prop\n```\n***\nA set is closed if its complement is open \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```"}
+{"A": [[8, 103], [8, 104]], "hover_information": "```lean\nA : Set X\n```"}
+{":": [[8, 106], [8, 123]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hB": [[8, 107], [8, 109]], "hover_information": "```lean\nhB : IsClosed B\n```"}
+{"IsClosed ": [[8, 112], [8, 122]], "hover_information": "```lean\nIsClosed.{u} {X : Type u} [TopologicalSpace X] (s : Set X) : Prop\n```\n***\nA set is closed if its complement is open \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```"}
+{"B": [[8, 121], [8, 122]], "hover_information": "```lean\nB : Set X\n```"}
+{"∀   , ": [[8, 126], [8, 207]], "hover_information": "```lean\nProp\n```\n***\nThe notation `∀ x < 2, p x` is shorthand for `∀ x, x < 2 → p x`,\nand similarly for other binary operators.\n"}
+{"a": [[8, 128], [8, 129]], "hover_information": "```lean\na : X\n```"}
+{"∈": [[8, 130], [8, 133]], "hover_information": "Declare `∀ x ∈ y, ...` as syntax for `∀ x, x ∈ y → ...` and `∃ x ∈ y, ...` as syntax for\n`∃ x, x ∈ y ∧ ...` "}
+{"A": [[8, 132], [8, 133]], "hover_information": "```lean\nA : Set X\n```"}
+{"∃   , ": [[8, 135], [8, 207]], "hover_information": "```lean\nProp\n```\n***\nThe notation `∃ x < 2, p x` is shorthand for `∃ x, x < 2 ∧ p x`,\nand similarly for other binary operators.\n"}
+{"r": [[8, 137], [8, 138]], "hover_information": "```lean\nr : ℝ\n```"}
+{">": [[8, 139], [8, 142]], "hover_information": "Declare `∃ x > y, ...` as syntax for `∃ x, x > y ∧ ...` "}
+{"0": [[8, 141], [8, 142]], "hover_information": "```lean\n0 : ℝ\n```"}
+{"∀   , ": [[8, 144], [8, 207]], "hover_information": "```lean\nProp\n```\n***\nThe notation `∀ x < 2, p x` is shorthand for `∀ x, x < 2 → p x`,\nand similarly for other binary operators.\n"}
+{"b": [[8, 146], [8, 147]], "hover_information": "```lean\nb : X\n```"}
+{"∈": [[8, 148], [8, 151]], "hover_information": "Declare `∀ x ∈ y, ...` as syntax for `∀ x, x ∈ y → ...` and `∃ x ∈ y, ...` as syntax for\n`∃ x, x ∈ y ∧ ...` "}
+{"B": [[8, 150], [8, 151]], "hover_information": "```lean\nB : Set X\n```"}
+{"dist  ": [[8, 153], [8, 161]], "hover_information": "```lean\nDist.dist.{u_3} {α : Type u_3} [self : Dist α] : α → α → ℝ\n```\n***\n*import Mathlib.Topology.MetricSpace.PseudoMetric*```lean\nℝ\n```"}
+{" ≥ ": [[8, 153], [8, 165]], "hover_information": "```lean\nProp\n```\n***\n`a ≥ b` is an abbreviation for `b ≤ a`. "}
+{" ∧ ": [[8, 153], [8, 207]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"a": [[8, 158], [8, 159]], "hover_information": "```lean\na : X\n```"}
+{"b": [[8, 160], [8, 161]], "hover_information": "```lean\nb : X\n```"}
+{"r": [[8, 164], [8, 165]], "hover_information": "```lean\nr : ℝ\n```"}
+{"∀   , ": [[8, 168], [8, 207]], "hover_information": "```lean\nProp\n```\n***\nThe notation `∀ x < 2, p x` is shorthand for `∀ x, x < 2 → p x`,\nand similarly for other binary operators.\n"}
+{"b": [[8, 170], [8, 171]], "hover_information": "```lean\nb : X\n```"}
+{"∈": [[8, 172], [8, 175]], "hover_information": "Declare `∀ x ∈ y, ...` as syntax for `∀ x, x ∈ y → ...` and `∃ x ∈ y, ...` as syntax for\n`∃ x, x ∈ y ∧ ...` "}
+{"B": [[8, 174], [8, 175]], "hover_information": "```lean\nB : Set X\n```"}
+{"∃   , ": [[8, 177], [8, 207]], "hover_information": "```lean\nProp\n```\n***\nThe notation `∃ x < 2, p x` is shorthand for `∃ x, x < 2 ∧ p x`,\nand similarly for other binary operators.\n"}
+{"r": [[8, 179], [8, 180]], "hover_information": "```lean\nr : ℝ\n```"}
+{">": [[8, 181], [8, 184]], "hover_information": "Declare `∃ x > y, ...` as syntax for `∃ x, x > y ∧ ...` "}
+{"0": [[8, 183], [8, 184]], "hover_information": "```lean\n0 : ℝ\n```"}
+{"∀   , ": [[8, 186], [8, 207]], "hover_information": "```lean\nProp\n```\n***\nThe notation `∀ x < 2, p x` is shorthand for `∀ x, x < 2 → p x`,\nand similarly for other binary operators.\n"}
+{"a": [[8, 188], [8, 189]], "hover_information": "```lean\na : X\n```"}
+{"∈": [[8, 190], [8, 193]], "hover_information": "Declare `∀ x ∈ y, ...` as syntax for `∀ x, x ∈ y → ...` and `∃ x ∈ y, ...` as syntax for\n`∃ x, x ∈ y ∧ ...` "}
+{"A": [[8, 192], [8, 193]], "hover_information": "```lean\nA : Set X\n```"}
+{"dist  ": [[8, 195], [8, 203]], "hover_information": "```lean\nDist.dist.{u_3} {α : Type u_3} [self : Dist α] : α → α → ℝ\n```\n***\n*import Mathlib.Topology.MetricSpace.PseudoMetric*```lean\nℝ\n```"}
+{" ≥ ": [[8, 195], [8, 207]], "hover_information": "```lean\nProp\n```\n***\n`a ≥ b` is an abbreviation for `b ≤ a`. "}
+{"a": [[8, 200], [8, 201]], "hover_information": "```lean\na : X\n```"}
+{"b": [[8, 202], [8, 203]], "hover_information": "```lean\nb : X\n```"}
+{"r": [[8, 206], [8, 207]], "hover_information": "```lean\nr : ℝ\n```"}

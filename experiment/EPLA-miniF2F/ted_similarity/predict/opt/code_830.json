@@ -1,0 +1,127 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\nimport Aesop\n\nset_option maxHeartbeats 0\n\nopen BigOperators Real Nat Topology Rat\n\n",
+        "formal_statement": "theorem test_problem (n : ℤ) (h : 3 ∣ n) : 9 ∣ ((n + 4) + (n + 6) + (n + 8)) := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> <SLOT> : <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "n",
+                        "hover_information": "```lean\nn : ℤ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "ℤ",
+                        "hover_information": "```lean\nInt : Type\n```\n***\nThe type of integers. It is defined as an inductive type based on the\nnatural number type `Nat` featuring two constructors: \"a natural\nnumber is an integer\", and \"the negation of a successor of a natural\nnumber is an integer\". The former represents integers between `0`\n(inclusive) and `∞`, and the latter integers between `-∞` and `-1`\n(inclusive).\n\nThis type is special-cased by the compiler. The runtime has a special\nrepresentation for `Int` which stores \"small\" signed numbers directly,\nand larger numbers use an arbitrary precision \"bignum\" library\n(usually [GMP](https://gmplib.org/)). A \"small number\" is an integer\nthat can be encoded with 63 bits (31 bits on 32-bits architectures).\n\n***\n*import Init.Data.Int.Basic*",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "h",
+                        "hover_information": "```lean\nh : 3 ∣ n\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> ∣ <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\nDivisibility. `a ∣ b` (typed as `\\|`) means that there is some `c` such that `b = a * c`. ",
+                        "children": [
+                            {
+                                "formal_content": "3",
+                                "hover_information": "```lean\n3 : ℤ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "n",
+                                "hover_information": "```lean\nn : ℤ\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> ∣ <SLOT>",
+                "hover_information": "```lean\nProp\n```\n***\nDivisibility. `a ∣ b` (typed as `\\|`) means that there is some `c` such that `b = a * c`. ",
+                "children": [
+                    {
+                        "formal_content": "9",
+                        "hover_information": "```lean\n9 : ℤ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> + <SLOT>",
+                        "hover_information": "```lean\nℤ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                        "children": [
+                            {
+                                "formal_content": "<SLOT> + <SLOT>",
+                                "hover_information": "```lean\nℤ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                "children": [
+                                    {
+                                        "formal_content": "<SLOT> + <SLOT>",
+                                        "hover_information": "```lean\nℤ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                        "children": [
+                                            {
+                                                "formal_content": "n",
+                                                "hover_information": "```lean\nn : ℤ\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "4",
+                                                "hover_information": "```lean\n4 : ℤ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "<SLOT> + <SLOT>",
+                                        "hover_information": "```lean\nℤ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                        "children": [
+                                            {
+                                                "formal_content": "n",
+                                                "hover_information": "```lean\nn : ℤ\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "6",
+                                                "hover_information": "```lean\n6 : ℤ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "<SLOT> + <SLOT>",
+                                "hover_information": "```lean\nℤ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                "children": [
+                                    {
+                                        "formal_content": "n",
+                                        "hover_information": "```lean\nn : ℤ\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "8",
+                                        "hover_information": "```lean\n8 : ℤ\n```",
+                                        "children": []
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

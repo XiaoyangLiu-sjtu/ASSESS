@@ -1,0 +1,15 @@
+{":": [[3, 24], [3, 33]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{":": [[3, 24], [3, 68]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"a": [[3, 25], [3, 26]], "hover_information": "```lean\na : G\n```"}
+{"b": [[3, 27], [3, 28]], "hover_information": "```lean\nb : G\n```"}
+{"G": [[3, 31], [3, 32]], "hover_information": "```lean\nG : Type u_1\n```"}
+{"[]": [[3, 34], [3, 43]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"Group ": [[3, 35], [3, 42]], "hover_information": "```lean\nGroup.{u} (G : Type u) : Type u\n```\n***\nA `Group` is a `Monoid` with an operation `⁻¹` satisfying `a⁻¹ * a = 1`.\n\nThere is also a division operation `/` such that `a / b = a * b⁻¹`,\nwith a default so that `a / b = a * b⁻¹` holds by definition.\n\nUse `Group.ofLeftAxioms` or `Group.ofRightAxioms` to define a group structure\non a type with the minumum proof obligations.\n\n***\n*import Mathlib.Algebra.Group.Defs*```lean\nType u_1\n```"}
+{"G": [[3, 41], [3, 42]], "hover_information": "```lean\nG : Type u_1\n```"}
+{"IsConj  ": [[3, 46], [3, 68]], "hover_information": "```lean\nIsConj.{u} {α : Type u} [Monoid α] (a b : α) : Prop\n```\n***\nWe say that `a` is conjugate to `b` if for some unit `c` we have `c * a * c⁻¹ = b`. \n***\n*import Mathlib.Algebra.Group.Conj*```lean\nProp\n```"}
+{"a": [[3, 54], [3, 55]], "hover_information": "```lean\na : G\n```"}
+{" * ": [[3, 54], [3, 59]], "hover_information": "```lean\nG\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"b": [[3, 58], [3, 59]], "hover_information": "```lean\nb : G\n```"}
+{"b": [[3, 62], [3, 63]], "hover_information": "```lean\nb : G\n```"}
+{" * ": [[3, 62], [3, 67]], "hover_information": "```lean\nG\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"a": [[3, 66], [3, 67]], "hover_information": "```lean\na : G\n```"}

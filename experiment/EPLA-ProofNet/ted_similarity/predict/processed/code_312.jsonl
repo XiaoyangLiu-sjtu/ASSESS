@@ -1,0 +1,23 @@
+{":": [[8, 21], [8, 105]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"∀  : , ": [[8, 23], [8, 105]], "hover_information": "```lean\nProp\n```"}
+{"f": [[8, 25], [8, 26]], "hover_information": "```lean\nf : ℝ → ℝ\n```"}
+{"ℝ": [[8, 29], [8, 30]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{" → ": [[8, 29], [8, 34]], "hover_information": "```lean\nType\n```"}
+{"ℝ": [[8, 33], [8, 34]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{"Continuous ": [[8, 36], [8, 48]], "hover_information": "```lean\nContinuous.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] (f : X → Y) : Prop\n```\n***\nA function between topological spaces is continuous if the preimage\nof every open set is open. Registered as a structure to make sure it is not unfolded by Lean. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```"}
+{" → ": [[8, 36], [8, 105]], "hover_information": "```lean\nProp\n```"}
+{"f": [[8, 47], [8, 48]], "hover_information": "```lean\nf : ℝ → ℝ\n```"}
+{" → ": [[8, 51], [8, 105]], "hover_information": "```lean\nProp\n```"}
+{"∀  : , ": [[8, 52], [8, 91]], "hover_information": "```lean\nProp\n```"}
+{"U": [[8, 54], [8, 55]], "hover_information": "```lean\nU : Set ℝ\n```"}
+{"Set ": [[8, 58], [8, 63]], "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType\n```"}
+{"ℝ": [[8, 62], [8, 63]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{"IsOpen ": [[8, 65], [8, 73]], "hover_information": "```lean\nIsOpen.{u} {X : Type u} [TopologicalSpace X] : Set X → Prop\n```\n***\n`IsOpen s` means that `s` is open in the ambient topological space on `X` \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```"}
+{" → ": [[8, 65], [8, 91]], "hover_information": "```lean\nProp\n```"}
+{"U": [[8, 72], [8, 73]], "hover_information": "```lean\nU : Set ℝ\n```"}
+{"IsOpen ": [[8, 76], [8, 91]], "hover_information": "```lean\nIsOpen.{u} {X : Type u} [TopologicalSpace X] : Set X → Prop\n```\n***\n`IsOpen s` means that `s` is open in the ambient topological space on `X` \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```"}
+{"f": [[8, 84], [8, 85]], "hover_information": "```lean\nf : ℝ → ℝ\n```"}
+{" '' ": [[8, 84], [8, 90]], "hover_information": "```lean\nSet ℝ\n```\n***\n`f '' s` denotes the image of `s : Set α` under the function `f : α → β`. "}
+{"U": [[8, 89], [8, 90]], "hover_information": "```lean\nU : Set ℝ\n```"}
+{"Monotone ": [[8, 95], [8, 105]], "hover_information": "```lean\nMonotone.{u, v} {α : Type u} {β : Type v} [Preorder α] [Preorder β] (f : α → β) : Prop\n```\n***\nA function `f` is monotone if `a ≤ b` implies `f a ≤ f b`. \n***\n*import Mathlib.Order.Monotone.Basic*```lean\nProp\n```"}
+{"f": [[8, 104], [8, 105]], "hover_information": "```lean\nf : ℝ → ℝ\n```"}

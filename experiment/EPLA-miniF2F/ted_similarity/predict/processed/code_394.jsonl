@@ -1,0 +1,14 @@
+{":": [[2, 28], [2, 54]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"∀   : , ": [[2, 30], [2, 54]], "hover_information": "```lean\nProp\n```"}
+{"x": [[2, 32], [2, 33]], "hover_information": "```lean\nx : ℤ\n```"}
+{"y": [[2, 34], [2, 35]], "hover_information": "```lean\ny : ℤ\n```"}
+{"ℤ": [[2, 38], [2, 39]], "hover_information": "```lean\nInt : Type\n```\n***\nThe type of integers. It is defined as an inductive type based on the\nnatural number type `Nat` featuring two constructors: \"a natural\nnumber is an integer\", and \"the negation of a successor of a natural\nnumber is an integer\". The former represents integers between `0`\n(inclusive) and `∞`, and the latter integers between `-∞` and `-1`\n(inclusive).\n\nThis type is special-cased by the compiler. The runtime has a special\nrepresentation for `Int` which stores \"small\" signed numbers directly,\nand larger numbers use an arbitrary precision \"bignum\" library\n(usually [GMP](https://gmplib.org/)). A \"small number\" is an integer\nthat can be encoded with 63 bits (31 bits on 32-bits architectures).\n\n***\n*import Init.Data.Int.Basic*"}
+{"x": [[2, 41], [2, 42]], "hover_information": "```lean\nx : ℤ\n```"}
+{"^": [[2, 41], [2, 44]], "hover_information": "```lean\nℤ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{" ≠ ": [[2, 41], [2, 54]], "hover_information": "```lean\nProp\n```\n***\n`a ≠ b`, or `Ne a b` is defined as `¬ (a = b)` or `a = b → False`,\nand asserts that `a` and `b` are not equal.\n"}
+{"5": [[2, 43], [2, 44]], "hover_information": "```lean\n5 : ℕ\n```"}
+{"y": [[2, 47], [2, 48]], "hover_information": "```lean\ny : ℤ\n```"}
+{"^": [[2, 47], [2, 50]], "hover_information": "```lean\nℤ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[2, 47], [2, 54]], "hover_information": "```lean\nℤ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"2": [[2, 49], [2, 50]], "hover_information": "```lean\n2 : ℕ\n```"}
+{"4": [[2, 53], [2, 54]], "hover_information": "```lean\n4 : ℤ\n```"}

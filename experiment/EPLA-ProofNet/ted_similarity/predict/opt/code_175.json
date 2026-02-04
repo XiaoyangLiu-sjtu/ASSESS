@@ -1,0 +1,177 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib",
+        "formal_statement": "theorem my_favorite_theorem (f : ℝ → ℝ) (E : Set ℝ) (hE : Bornology.IsBounded E) (hf : UniformContinuousOn f E) : ∃ M : ℝ, ∀ x ∈ E, |f x| ≤ M := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> <SLOT> <SLOT> <SLOT> : <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "f",
+                        "hover_information": "```lean\nf : ℝ → ℝ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> → <SLOT>",
+                        "hover_information": "```lean\nType\n```",
+                        "children": [
+                            {
+                                "formal_content": "ℝ",
+                                "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "ℝ",
+                                "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "E",
+                        "hover_information": "```lean\nE : Set ℝ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Set <SLOT>",
+                        "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType\n```",
+                        "children": [
+                            {
+                                "formal_content": "ℝ",
+                                "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hE",
+                        "hover_information": "```lean\nhE : Bornology.IsBounded E\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Bornology.IsBounded <SLOT>",
+                        "hover_information": "```lean\nBornology.IsBounded.{u_2} {α : Type u_2} [Bornology α] (s : Set α) : Prop\n```\n***\n`IsBounded` is the predicate that `s` is bounded relative to the ambient bornology on `α`. \n***\n*import Mathlib.Topology.Bornology.Basic*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "E",
+                                "hover_information": "```lean\nE : Set ℝ\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hf",
+                        "hover_information": "```lean\nhf : UniformContinuousOn f E\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "UniformContinuousOn <SLOT> <SLOT>",
+                        "hover_information": "```lean\nUniformContinuousOn.{ua, ub} {α : Type ua} {β : Type ub} [UniformSpace α] [UniformSpace β] (f : α → β) (s : Set α) :\n  Prop\n```\n***\nA function `f : α → β` is *uniformly continuous* on `s : Set α` if `(f x, f y)` tends to\nthe diagonal as `(x, y)` tends to the diagonal while remaining in `s ×ˢ s`.\nIn other words, if `x` is sufficiently close to `y`, then `f x` is close to\n`f y` no matter where `x` and `y` are located in `s`. \n***\n*import Mathlib.Topology.UniformSpace.Basic*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "f",
+                                "hover_information": "```lean\nf : ℝ → ℝ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "E",
+                                "hover_information": "```lean\nE : Set ℝ\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "∃ <SLOT> : <SLOT>, <SLOT>",
+                "hover_information": "```lean\nProp\n```",
+                "children": [
+                    {
+                        "formal_content": "M",
+                        "hover_information": "```lean\nM : ℝ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "ℝ",
+                        "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "∀ <SLOT> <SLOT>, <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\nThe notation `∀ x < 2, p x` is shorthand for `∀ x, x < 2 → p x`,\nand similarly for other binary operators.\n",
+                        "children": [
+                            {
+                                "formal_content": "x",
+                                "hover_information": "```lean\nx : ℝ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "∈ <SLOT>",
+                                "hover_information": "Declare `∀ x ∈ y, ...` as syntax for `∀ x, x ∈ y → ...` and `∃ x ∈ y, ...` as syntax for\n`∃ x, x ∈ y ∧ ...` ",
+                                "children": [
+                                    {
+                                        "formal_content": "E",
+                                        "hover_information": "```lean\nE : Set ℝ\n```",
+                                        "children": []
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "<SLOT> ≤ <SLOT>",
+                                "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` ",
+                                "children": [
+                                    {
+                                        "formal_content": "|<SLOT>|",
+                                        "hover_information": "```lean\nℝ\n```\n***\n`abs a` is the absolute value of `a`",
+                                        "children": [
+                                            {
+                                                "formal_content": "f <SLOT>",
+                                                "hover_information": "```lean\nf : ℝ → ℝ\n``````lean\nℝ\n```",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "x",
+                                                        "hover_information": "```lean\nx : ℝ\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "M",
+                                        "hover_information": "```lean\nM : ℝ\n```",
+                                        "children": []
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

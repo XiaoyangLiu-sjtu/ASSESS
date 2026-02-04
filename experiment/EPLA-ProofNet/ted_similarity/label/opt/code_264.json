@@ -1,0 +1,123 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\n\nopen Filter Set TopologicalSpace\nopen scoped Topology\n\n",
+        "formal_statement": "theorem exercise_28_6 {X : Type*} [MetricSpace X] [CompactSpace X] {f : X → X} (hf : Isometry f) : Function.Bijective f := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> <SLOT> <SLOT> <SLOT> <SLOT> : <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "{<SLOT> : <SLOT>}",
+                "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n",
+                "children": [
+                    {
+                        "formal_content": "X",
+                        "hover_information": "```lean\nX : Type u_1\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Type*",
+                        "hover_information": "The syntax `variable (X Y ... Z : Type*)` creates a new distinct implicit universe variable\n`> 0` for each variable in the sequence. ",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "MetricSpace <SLOT>",
+                        "hover_information": "```lean\nMetricSpace.{u} (α : Type u) : Type u\n```\n***\nWe now define `MetricSpace`, extending `PseudoMetricSpace`. \n***\n*import Mathlib.Topology.MetricSpace.Basic*```lean\nType u_1\n```",
+                        "children": [
+                            {
+                                "formal_content": "X",
+                                "hover_information": "```lean\nX : Type u_1\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "CompactSpace <SLOT>",
+                        "hover_information": "```lean\nCompactSpace.{u_1} (X : Type u_1) [TopologicalSpace X] : Prop\n```\n***\nType class for compact spaces. Separation is sometimes included in the definition, especially\nin the French literature, but we do not include it here. \n***\n*import Mathlib.Topology.Defs.Filter*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "X",
+                                "hover_information": "```lean\nX : Type u_1\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "{<SLOT> : <SLOT>}",
+                "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n",
+                "children": [
+                    {
+                        "formal_content": "f",
+                        "hover_information": "```lean\nf : X → X\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> → <SLOT>",
+                        "hover_information": "```lean\nType u_1\n```",
+                        "children": [
+                            {
+                                "formal_content": "X",
+                                "hover_information": "```lean\nX : Type u_1\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "X",
+                                "hover_information": "```lean\nX : Type u_1\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hf",
+                        "hover_information": "```lean\nhf : Isometry f\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Isometry <SLOT>",
+                        "hover_information": "```lean\nIsometry.{u, v} {α : Type u} {β : Type v} [PseudoEMetricSpace α] [PseudoEMetricSpace β] (f : α → β) : Prop\n```\n***\nAn isometry (also known as isometric embedding) is a map preserving the edistance\nbetween pseudoemetric spaces, or equivalently the distance between pseudometric space.  \n***\n*import Mathlib.Topology.MetricSpace.Isometry*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "f",
+                                "hover_information": "```lean\nf : X → X\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "Function.Bijective <SLOT>",
+                "hover_information": "```lean\nFunction.Bijective.{u₁, u₂} {α : Sort u₁} {β : Sort u₂} (f : α → β) : Prop\n```\n***\nA function is called bijective if it is both injective and surjective. \n***\n*import Mathlib.Init.Function*```lean\nProp\n```",
+                "children": [
+                    {
+                        "formal_content": "f",
+                        "hover_information": "```lean\nf : X → X\n```",
+                        "children": []
+                    }
+                ]
+            }
+        ]
+    }
+]

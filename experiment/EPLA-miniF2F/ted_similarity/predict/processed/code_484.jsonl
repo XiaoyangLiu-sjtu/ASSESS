@@ -1,0 +1,30 @@
+{":": [[2, 28], [2, 141]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{" * ": [[2, 30], [2, 133]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" = ": [[2, 30], [2, 141]], "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n"}
+{"∑  in , ": [[2, 31], [2, 80]], "hover_information": "```lean\nℝ\n```\n***\n(Deprecated, use `∑ x ∈ s, f x`)\n`∑ x in s, f x` is notation for `Finset.sum s f`. It is the sum of `f x`,\nwhere `x` ranges over the finite set `s`. "}
+{"k": [[2, 33], [2, 34]], "hover_information": "```lean\nk : ℕ\n```"}
+{"Finset.Icc  ": [[2, 38], [2, 53]], "hover_information": "```lean\nFinset.Icc.{u_1} {α : Type u_1} [Preorder α] [LocallyFiniteOrder α] (a b : α) : Finset α\n```\n***\nThe finset of elements `x` such that `a ≤ x` and `x ≤ b`. Basically `Set.Icc a b` as a finset.\n\n***\n*import Mathlib.Order.Interval.Finset.Defs*```lean\nFinset ℕ\n```"}
+{"1": [[2, 49], [2, 50]], "hover_information": "```lean\n1 : ℕ\n```"}
+{"20": [[2, 51], [2, 53]], "hover_information": "```lean\n20 : ℕ\n```"}
+{"Real.logb  ": [[2, 55], [2, 80]], "hover_information": "```lean\nReal.logb (b x : ℝ) : ℝ\n```\n***\nThe real logarithm in a given base. As with the natural logarithm, we define `logb b x` to\nbe `logb b |x|` for `x < 0`, and `0` for `x = 0`. \n***\n*import Mathlib.Analysis.SpecialFunctions.Log.Base*```lean\nℝ\n```"}
+{"5": [[2, 66], [2, 67]], "hover_information": "```lean\n5 : ℝ\n```"}
+{"^": [[2, 66], [2, 69]], "hover_information": "```lean\nℝ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{"k": [[2, 68], [2, 69]], "hover_information": "```lean\nk : ℕ\n```"}
+{"3": [[2, 72], [2, 73]], "hover_information": "```lean\n3 : ℝ\n```"}
+{"^": [[2, 72], [2, 79]], "hover_information": "```lean\nℝ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{"k": [[2, 75], [2, 76]], "hover_information": "```lean\nk : ℕ\n```"}
+{"^": [[2, 75], [2, 78]], "hover_information": "```lean\nℕ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{"2": [[2, 77], [2, 78]], "hover_information": "```lean\n2 : ℕ\n```"}
+{"∑  in , ": [[2, 85], [2, 132]], "hover_information": "```lean\nℝ\n```\n***\n(Deprecated, use `∑ x ∈ s, f x`)\n`∑ x in s, f x` is notation for `Finset.sum s f`. It is the sum of `f x`,\nwhere `x` ranges over the finite set `s`. "}
+{"k": [[2, 87], [2, 88]], "hover_information": "```lean\nk : ℕ\n```"}
+{"Finset.Icc  ": [[2, 92], [2, 108]], "hover_information": "```lean\nFinset.Icc.{u_1} {α : Type u_1} [Preorder α] [LocallyFiniteOrder α] (a b : α) : Finset α\n```\n***\nThe finset of elements `x` such that `a ≤ x` and `x ≤ b`. Basically `Set.Icc a b` as a finset.\n\n***\n*import Mathlib.Order.Interval.Finset.Defs*```lean\nFinset ℕ\n```"}
+{"1": [[2, 103], [2, 104]], "hover_information": "```lean\n1 : ℕ\n```"}
+{"100": [[2, 105], [2, 108]], "hover_information": "```lean\n100 : ℕ\n```"}
+{"Real.logb  ": [[2, 110], [2, 132]], "hover_information": "```lean\nReal.logb (b x : ℝ) : ℝ\n```\n***\nThe real logarithm in a given base. As with the natural logarithm, we define `logb b x` to\nbe `logb b |x|` for `x < 0`, and `0` for `x = 0`. \n***\n*import Mathlib.Analysis.SpecialFunctions.Log.Base*```lean\nℝ\n```"}
+{"9": [[2, 121], [2, 122]], "hover_information": "```lean\n9 : ℝ\n```"}
+{"^": [[2, 121], [2, 124]], "hover_information": "```lean\nℝ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{"k": [[2, 123], [2, 124]], "hover_information": "```lean\nk : ℕ\n```"}
+{"25": [[2, 127], [2, 129]], "hover_information": "```lean\n25 : ℝ\n```"}
+{"^": [[2, 127], [2, 131]], "hover_information": "```lean\nℝ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{"k": [[2, 130], [2, 131]], "hover_information": "```lean\nk : ℕ\n```"}
+{"21000": [[2, 136], [2, 141]], "hover_information": "```lean\n21000 : ℝ\n```"}

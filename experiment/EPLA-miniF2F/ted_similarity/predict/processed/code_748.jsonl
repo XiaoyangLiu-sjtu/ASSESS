@@ -1,0 +1,16 @@
+{":": [[8, 21], [8, 55]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{" % ": [[8, 23], [8, 51]], "hover_information": "```lean\nℕ\n```\n***\n`a % b` computes the remainder upon dividing `a` by `b`.\nThe meaning of this notation is type-dependent.\n* For `Nat` and `Int` it satisfies `a % b + b * (a / b) = a`,\n  and `a % 0` is defined to be `a`. "}
+{" = ": [[8, 23], [8, 55]], "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n"}
+{"16": [[8, 24], [8, 26]], "hover_information": "```lean\n16 : ℕ\n```"}
+{"^": [[8, 24], [8, 29]], "hover_information": "```lean\nℕ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{" * ": [[8, 24], [8, 37]], "hover_information": "```lean\nℕ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" * ": [[8, 24], [8, 45]], "hover_information": "```lean\nℕ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"17": [[8, 27], [8, 29]], "hover_information": "```lean\n17 : ℕ\n```"}
+{"17": [[8, 32], [8, 34]], "hover_information": "```lean\n17 : ℕ\n```"}
+{"^": [[8, 32], [8, 37]], "hover_information": "```lean\nℕ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{"18": [[8, 35], [8, 37]], "hover_information": "```lean\n18 : ℕ\n```"}
+{"18": [[8, 40], [8, 42]], "hover_information": "```lean\n18 : ℕ\n```"}
+{"^": [[8, 40], [8, 45]], "hover_information": "```lean\nℕ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{"19": [[8, 43], [8, 45]], "hover_information": "```lean\n19 : ℕ\n```"}
+{"10": [[8, 49], [8, 51]], "hover_information": "```lean\n10 : ℕ\n```"}
+{"8": [[8, 54], [8, 55]], "hover_information": "```lean\n8 : ℕ\n```"}

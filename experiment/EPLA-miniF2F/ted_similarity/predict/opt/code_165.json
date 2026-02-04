@@ -1,0 +1,210 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib.Analysis.Calculus.LocalExtr.Basic\n",
+        "formal_statement": "theorem my_favorite_theorem (p : ℝ) (hp_pos : 0 < p) (hp_lt_15 : p < 15) : IsMinOn (fun x ↦ |x - p| + |x - 15| + |x - p - 15|) (Set.Icc p 15) 15 := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> <SLOT> <SLOT> : <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "p",
+                        "hover_information": "```lean\np : ℝ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "ℝ",
+                        "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hp_pos",
+                        "hover_information": "```lean\nhp_pos : 0 < p\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> < <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` ",
+                        "children": [
+                            {
+                                "formal_content": "0",
+                                "hover_information": "```lean\n0 : ℝ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "p",
+                                "hover_information": "```lean\np : ℝ\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hp_lt_15",
+                        "hover_information": "```lean\nhp_lt_15 : p < 15\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> < <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` ",
+                        "children": [
+                            {
+                                "formal_content": "p",
+                                "hover_information": "```lean\np : ℝ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "15",
+                                "hover_information": "```lean\n15 : ℝ\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "IsMinOn <SLOT> <SLOT> <SLOT>",
+                "hover_information": "```lean\nIsMinOn.{u, v} {α : Type u} {β : Type v} [Preorder β] (f : α → β) (s : Set α) (a : α) : Prop\n```\n***\n`IsMinOn f s a` means that `f a ≤ f x` for all `x ∈ s`. Note that we do not assume `a ∈ s`. \n***\n*import Mathlib.Order.Filter.Extr*```lean\nProp\n```",
+                "children": [
+                    {
+                        "formal_content": "fun <SLOT> ↦ <SLOT>",
+                        "hover_information": "```lean\nℝ → ℝ\n```",
+                        "children": [
+                            {
+                                "formal_content": "x",
+                                "hover_information": "```lean\nx : ℝ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "<SLOT> + <SLOT>",
+                                "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                "children": [
+                                    {
+                                        "formal_content": "<SLOT> + <SLOT>",
+                                        "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                        "children": [
+                                            {
+                                                "formal_content": "|<SLOT>|",
+                                                "hover_information": "```lean\nℝ\n```\n***\n`abs a` is the absolute value of `a`",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "<SLOT> - <SLOT>",
+                                                        "hover_information": "```lean\nℝ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. ",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "x",
+                                                                "hover_information": "```lean\nx : ℝ\n```",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "formal_content": "p",
+                                                                "hover_information": "```lean\np : ℝ\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "formal_content": "|<SLOT>|",
+                                                "hover_information": "```lean\nℝ\n```\n***\n`abs a` is the absolute value of `a`",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "<SLOT> - <SLOT>",
+                                                        "hover_information": "```lean\nℝ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. ",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "x",
+                                                                "hover_information": "```lean\nx : ℝ\n```",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "formal_content": "15",
+                                                                "hover_information": "```lean\n15 : ℝ\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "|<SLOT>|",
+                                        "hover_information": "```lean\nℝ\n```\n***\n`abs a` is the absolute value of `a`",
+                                        "children": [
+                                            {
+                                                "formal_content": "<SLOT> - <SLOT>",
+                                                "hover_information": "```lean\nℝ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. ",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "<SLOT> - <SLOT>",
+                                                        "hover_information": "```lean\nℝ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. ",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "x",
+                                                                "hover_information": "```lean\nx : ℝ\n```",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "formal_content": "p",
+                                                                "hover_information": "```lean\np : ℝ\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "formal_content": "15",
+                                                        "hover_information": "```lean\n15 : ℝ\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "formal_content": "Set.Icc <SLOT> <SLOT>",
+                        "hover_information": "```lean\nSet.Icc.{u_1} {α : Type u_1} [Preorder α] (a b : α) : Set α\n```\n***\nLeft-closed right-closed interval \n***\n*import Mathlib.Order.Interval.Set.Basic*```lean\nSet ℝ\n```",
+                        "children": [
+                            {
+                                "formal_content": "p",
+                                "hover_information": "```lean\np : ℝ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "15",
+                                "hover_information": "```lean\n15 : ℝ\n```",
+                                "children": []
+                            }
+                        ]
+                    },
+                    {
+                        "formal_content": "15",
+                        "hover_information": "```lean\n15 : ℝ\n```",
+                        "children": []
+                    }
+                ]
+            }
+        ]
+    }
+]

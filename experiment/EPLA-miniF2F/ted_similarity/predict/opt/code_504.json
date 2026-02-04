@@ -1,0 +1,118 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib",
+        "formal_statement": "theorem my_favorite_theorem : let P := fun x : ℝ => x^3 + a * x^2 + b * x + c let r1 := Real.cos (2 * π / 7) let r2 := Real.cos (4 * π / 7) let r3 := Real.cos (6 * π / 7) (r1 + r2 + r3 = -a) ∧ (r1 * r2 + r2 * r3 + r3 * r1 = b) ∧ (r1 * r2 * r3 = -c) → a * b * c = 1 / 32 := by sorry"
+    },
+    {
+        "formal_content": ": <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "let <SLOT>",
+                "hover_information": "```lean\nSort u_1\n```\n***\n`let` is used to declare a local definition. Example:\n```\nlet x := 1\nlet y := x + 1\nx + y\n```\nSince functions are first class citizens in Lean, you can use `let` to declare\nlocal functions too.\n```\nlet double := fun x => 2*x\ndouble (double 3)\n```\nFor recursive definitions, you should use `let rec`.\nYou can also perform pattern matching using `let`. For example,\nassume `p` has type `Nat × Nat`, then you can write\n```\nlet (x, y) := p\nx + y\n```\n",
+                "children": [
+                    {
+                        "formal_content": "<SLOT> := <SLOT>",
+                        "hover_information": "`letDecl` matches the body of a let declaration `let f x1 x2 := e`,\n`let pat := e` (where `pat` is an arbitrary term) or `let f | pat1 => e1 | pat2 => e2 ...`\n(a pattern matching declaration), except for the `let` keyword itself.\n`let rec` declarations are not handled here. ",
+                        "children": [
+                            {
+                                "formal_content": "P",
+                                "hover_information": "```lean\nP : ℝ → ℝ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "fun <SLOT> : <SLOT> => <SLOT>",
+                                "hover_information": "```lean\nℝ → ℝ\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "x",
+                                        "hover_information": "```lean\nx : ℝ\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "ℝ",
+                                        "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "<SLOT> + c",
+                                        "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                        "children": [
+                                            {
+                                                "formal_content": "<SLOT> + <SLOT>",
+                                                "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "<SLOT> + <SLOT>",
+                                                        "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "<SLOT>^<SLOT>",
+                                                                "hover_information": "```lean\nℝ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. ",
+                                                                "children": [
+                                                                    {
+                                                                        "formal_content": "x",
+                                                                        "hover_information": "```lean\nx : ℝ\n```",
+                                                                        "children": []
+                                                                    },
+                                                                    {
+                                                                        "formal_content": "3",
+                                                                        "hover_information": "```lean\n3 : ℕ\n```",
+                                                                        "children": []
+                                                                    }
+                                                                ]
+                                                            },
+                                                            {
+                                                                "formal_content": "<SLOT> * <SLOT>",
+                                                                "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                                "children": [
+                                                                    {
+                                                                        "formal_content": "a",
+                                                                        "hover_information": "```lean\na : ℝ\n```",
+                                                                        "children": []
+                                                                    },
+                                                                    {
+                                                                        "formal_content": "<SLOT>^<SLOT>",
+                                                                        "hover_information": "```lean\nℝ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. ",
+                                                                        "children": [
+                                                                            {
+                                                                                "formal_content": "x",
+                                                                                "hover_information": "```lean\nx : ℝ\n```",
+                                                                                "children": []
+                                                                            },
+                                                                            {
+                                                                                "formal_content": "2",
+                                                                                "hover_information": "```lean\n2 : ℕ\n```",
+                                                                                "children": []
+                                                                            }
+                                                                        ]
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "formal_content": "<SLOT> * x",
+                                                        "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "b",
+                                                                "hover_information": "```lean\nb : ℝ\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

@@ -1,0 +1,69 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\n\nopen Function Fintype Subgroup Ideal Polynomial Submodule Zsqrtd\nopen scoped BigOperators\n\n",
+        "formal_statement": "theorem exercise_11_4_6c : Irreducible (X^3 - 9 : Polynomial (ZMod 31)) := by sorry"
+    },
+    {
+        "formal_content": ": <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "Irreducible <SLOT>",
+                "hover_information": "```lean\nIrreducible.{u_1} {α : Type u_1} [Monoid α] (p : α) : Prop\n```\n***\n`Irreducible p` states that `p` is non-unit and only factors into units.\n\nWe explicitly avoid stating that `p` is non-zero, this would require a semiring. Assuming only a\nmonoid allows us to reuse irreducible for associated elements.\n\n***\n*import Mathlib.Algebra.Associated*```lean\nProp\n```",
+                "children": [
+                    {
+                        "formal_content": "<SLOT> : <SLOT>",
+                        "hover_information": "```lean\n(ZMod 31)[X]\n```\n***\nType ascription notation: `(0 : Int)` instructs Lean to process `0` as a value of type `Int`.\nAn empty type ascription `(e :)` elaborates `e` without the expected type.\nThis is occasionally useful when Lean's heuristics for filling arguments from the expected type\ndo not yield the right result.\n",
+                        "children": [
+                            {
+                                "formal_content": "<SLOT> - <SLOT>",
+                                "hover_information": "```lean\n(ZMod 31)[X]\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. ",
+                                "children": [
+                                    {
+                                        "formal_content": "<SLOT>^<SLOT>",
+                                        "hover_information": "```lean\n(ZMod 31)[X]\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. ",
+                                        "children": [
+                                            {
+                                                "formal_content": "X",
+                                                "hover_information": "```lean\nPolynomial.X.{u} {R : Type u} [Semiring R] : R[X]\n```\n***\n`X` is the polynomial variable (aka indeterminate). \n***\n*import Mathlib.Algebra.Polynomial.Basic*",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "3",
+                                                "hover_information": "```lean\n3 : ℕ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "9",
+                                        "hover_information": "```lean\n9 : (ZMod 31)[X]\n```",
+                                        "children": []
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "Polynomial <SLOT>",
+                                "hover_information": "```lean\nPolynomial.{u_1} (R : Type u_1) [Semiring R] : Type u_1\n```\n***\n`Polynomial R` is the type of univariate polynomials over `R`.\n\nPolynomials should be seen as (semi-)rings with the additional constructor `X`.\nThe embedding from `R` is called `C`. \n***\n*import Mathlib.Algebra.Polynomial.Basic*```lean\nType\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "ZMod <SLOT>",
+                                        "hover_information": "```lean\nZMod : ℕ → Type\n```\n***\nThe integers modulo `n : ℕ`. \n***\n*import Mathlib.Data.ZMod.Defs*```lean\nType\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "31",
+                                                "hover_information": "```lean\n31 : ℕ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

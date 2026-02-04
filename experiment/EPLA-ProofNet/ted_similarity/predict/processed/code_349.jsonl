@@ -1,0 +1,18 @@
+{":": [[8, 21], [8, 32]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{":": [[8, 21], [8, 87]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"R": [[8, 22], [8, 23]], "hover_information": "```lean\nR : Type u_1\n```"}
+{"Type*": [[8, 26], [8, 31]], "hover_information": "The syntax `variable (X Y ... Z : Type*)` creates a new distinct implicit universe variable\n`> 0` for each variable in the sequence. "}
+{"[]": [[8, 33], [8, 41]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"Ring ": [[8, 34], [8, 40]], "hover_information": "```lean\nRing.{u} (R : Type u) : Type u\n```\n***\nA `Ring` is a `Semiring` with negation making it an additive group. \n***\n*import Mathlib.Algebra.Ring.Defs*```lean\nType u_1\n```"}
+{"R": [[8, 39], [8, 40]], "hover_information": "```lean\nR : Type u_1\n```"}
+{":": [[8, 42], [8, 49]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"x": [[8, 43], [8, 44]], "hover_information": "```lean\nx : R\n```"}
+{"R": [[8, 47], [8, 48]], "hover_information": "```lean\nR : Type u_1\n```"}
+{":": [[8, 50], [8, 70]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hx": [[8, 51], [8, 53]], "hover_information": "```lean\nhx : IsNilpotent x\n```"}
+{"IsNilpotent ": [[8, 56], [8, 69]], "hover_information": "```lean\nIsNilpotent.{u_1} {R : Type u_1} [Zero R] [Pow R ℕ] (x : R) : Prop\n```\n***\nAn element is said to be nilpotent if some natural-number-power of it equals zero.\n\nNote that we require only the bare minimum assumptions for the definition to make sense. Even\n`MonoidWithZero` is too strong since nilpotency is important in the study of rings that are only\npower-associative. \n***\n*import Mathlib.RingTheory.Nilpotent.Defs*```lean\nProp\n```"}
+{"x": [[8, 68], [8, 69]], "hover_information": "```lean\nx : R\n```"}
+{"IsUnit ": [[8, 73], [8, 87]], "hover_information": "```lean\nIsUnit.{u_1} {M : Type u_1} [Monoid M] (a : M) : Prop\n```\n***\nAn element `a : M` of a `Monoid` is a unit if it has a two-sided inverse.\nThe actual definition says that `a` is equal to some `u : Mˣ`, where\n`Mˣ` is a bundled version of `IsUnit`. \n***\n*import Mathlib.Algebra.Group.Units*```lean\nProp\n```"}
+{"1": [[8, 81], [8, 82]], "hover_information": "```lean\n1 : R\n```"}
+{" + ": [[8, 81], [8, 86]], "hover_information": "```lean\nR\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"x": [[8, 85], [8, 86]], "hover_information": "```lean\nx : R\n```"}

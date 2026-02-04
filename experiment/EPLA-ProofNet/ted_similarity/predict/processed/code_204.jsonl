@@ -1,0 +1,94 @@
+{":": [[2, 28], [2, 39]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{":": [[2, 28], [2, 321]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"f": [[2, 29], [2, 30]], "hover_information": "```lean\nf : ℝ → ℝ\n```"}
+{"ℝ": [[2, 33], [2, 34]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{" → ": [[2, 33], [2, 38]], "hover_information": "```lean\nType\n```"}
+{"ℝ": [[2, 37], [2, 38]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{":": [[2, 40], [2, 49]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"a": [[2, 41], [2, 42]], "hover_information": "```lean\na : ℝ\n```"}
+{"b": [[2, 43], [2, 44]], "hover_information": "```lean\nb : ℝ\n```"}
+{"ℝ": [[2, 47], [2, 48]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{":": [[2, 50], [2, 63]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hab": [[2, 51], [2, 54]], "hover_information": "```lean\nhab : a ≤ b\n```"}
+{"a": [[2, 57], [2, 58]], "hover_information": "```lean\na : ℝ\n```"}
+{" ≤ ": [[2, 57], [2, 62]], "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` "}
+{"b": [[2, 61], [2, 62]], "hover_information": "```lean\nb : ℝ\n```"}
+{"UniformContinuousOn  ": [[2, 66], [2, 101]], "hover_information": "```lean\nUniformContinuousOn.{ua, ub} {α : Type ua} {β : Type ub} [UniformSpace α] [UniformSpace β] (f : α → β) (s : Set α) :\n  Prop\n```\n***\nA function `f : α → β` is *uniformly continuous* on `s : Set α` if `(f x, f y)` tends to\nthe diagonal as `(x, y)` tends to the diagonal while remaining in `s ×ˢ s`.\nIn other words, if `x` is sufficiently close to `y`, then `f x` is close to\n`f y` no matter where `x` and `y` are located in `s`. \n***\n*import Mathlib.Topology.UniformSpace.Basic*```lean\nProp\n```"}
+{" ↔ ": [[2, 66], [2, 321]], "hover_information": "```lean\nProp\n```\n***\nIf and only if, or logical bi-implication. `a ↔ b` means that `a` implies `b` and vice versa.\nBy `propext`, this implies that `a` and `b` are equal and hence any expression involving `a`\nis equivalent to the corresponding expression with `b` instead.\n"}
+{"f": [[2, 86], [2, 87]], "hover_information": "```lean\nf : ℝ → ℝ\n```"}
+{"Set.Icc  ": [[2, 89], [2, 100]], "hover_information": "```lean\nSet.Icc.{u_1} {α : Type u_1} [Preorder α] (a b : α) : Set α\n```\n***\nLeft-closed right-closed interval \n***\n*import Mathlib.Order.Interval.Set.Basic*```lean\nSet ℝ\n```"}
+{"a": [[2, 97], [2, 98]], "hover_information": "```lean\na : ℝ\n```"}
+{"b": [[2, 99], [2, 100]], "hover_information": "```lean\nb : ℝ\n```"}
+{"∃  : , ": [[2, 104], [2, 321]], "hover_information": "```lean\nProp\n```"}
+{"μ": [[2, 107], [2, 108]], "hover_information": "```lean\nμ : ℝ → ℝ\n```"}
+{"ℝ": [[2, 111], [2, 112]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{" → ": [[2, 111], [2, 116]], "hover_information": "```lean\nType\n```"}
+{"ℝ": [[2, 115], [2, 116]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{" ∧ ": [[2, 119], [2, 321]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"∀   , ": [[2, 120], [2, 136]], "hover_information": "```lean\nProp\n```\n***\nThe notation `∀ x < 2, p x` is shorthand for `∀ x, x < 2 → p x`,\nand similarly for other binary operators.\n"}
+{"s": [[2, 122], [2, 123]], "hover_information": "```lean\ns : ℝ\n```"}
+{">": [[2, 124], [2, 127]], "hover_information": "Declare `∃ x > y, ...` as syntax for `∃ x, x > y ∧ ...` "}
+{"0": [[2, 126], [2, 127]], "hover_information": "```lean\n0 : ℝ\n```"}
+{"μ ": [[2, 129], [2, 132]], "hover_information": "```lean\nμ : ℝ → ℝ\n``````lean\nℝ\n```"}
+{" > ": [[2, 129], [2, 136]], "hover_information": "```lean\nProp\n```\n***\n`a > b` is an abbreviation for `b < a`. "}
+{"s": [[2, 131], [2, 132]], "hover_information": "```lean\ns : ℝ\n```"}
+{"0": [[2, 135], [2, 136]], "hover_information": "```lean\n0 : ℝ\n```"}
+{"ContinuousOn  ": [[2, 140], [2, 166]], "hover_information": "```lean\nContinuousOn.{u_2, u_1} {X : Type u_1} {Y : Type u_2} [TopologicalSpace X] [TopologicalSpace Y] (f : X → Y)\n  (s : Set X) : Prop\n```\n***\nA function between topological spaces is continuous on a subset `s`\nwhen it's continuous at every point of `s` within `s`. \n***\n*import Mathlib.Topology.Defs.Filter*```lean\nProp\n```"}
+{" ∧ ": [[2, 140], [2, 321]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"μ": [[2, 153], [2, 154]], "hover_information": "```lean\nμ : ℝ → ℝ\n```"}
+{"Set.Ioi ": [[2, 156], [2, 165]], "hover_information": "```lean\nSet.Ioi.{u_1} {α : Type u_1} [Preorder α] (a : α) : Set α\n```\n***\nLeft-open right-infinite interval \n***\n*import Mathlib.Order.Interval.Set.Basic*```lean\nSet ℝ\n```"}
+{"0": [[2, 164], [2, 165]], "hover_information": "```lean\n0 : ℝ\n```"}
+{"StrictMonoOn  ": [[2, 169], [2, 195]], "hover_information": "```lean\nStrictMonoOn.{u, v} {α : Type u} {β : Type v} [Preorder α] [Preorder β] (f : α → β) (s : Set α) : Prop\n```\n***\nA function `f` is strictly monotone on `s` if, for all `a, b ∈ s`, `a < b` implies\n`f a < f b`. \n***\n*import Mathlib.Order.Monotone.Basic*```lean\nProp\n```"}
+{" ∧ ": [[2, 169], [2, 321]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"μ": [[2, 182], [2, 183]], "hover_information": "```lean\nμ : ℝ → ℝ\n```"}
+{"Set.Ioi ": [[2, 185], [2, 194]], "hover_information": "```lean\nSet.Ioi.{u_1} {α : Type u_1} [Preorder α] (a : α) : Set α\n```\n***\nLeft-open right-infinite interval \n***\n*import Mathlib.Order.Interval.Set.Basic*```lean\nSet ℝ\n```"}
+{"0": [[2, 193], [2, 194]], "hover_information": "```lean\n0 : ℝ\n```"}
+{" ∧ ": [[2, 198], [2, 321]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"∀   , ": [[2, 199], [2, 249]], "hover_information": "```lean\nProp\n```\n***\nThe notation `∀ x < 2, p x` is shorthand for `∀ x, x < 2 → p x`,\nand similarly for other binary operators.\n"}
+{"ε": [[2, 201], [2, 202]], "hover_information": "```lean\nε : ℝ\n```"}
+{">": [[2, 203], [2, 206]], "hover_information": "Declare `∃ x > y, ...` as syntax for `∃ x, x > y ∧ ...` "}
+{"0": [[2, 205], [2, 206]], "hover_information": "```lean\n0 : ℝ\n```"}
+{"∃   , ": [[2, 208], [2, 249]], "hover_information": "```lean\nProp\n```\n***\nThe notation `∃ x < 2, p x` is shorthand for `∃ x, x < 2 ∧ p x`,\nand similarly for other binary operators.\n"}
+{"δ": [[2, 210], [2, 211]], "hover_information": "```lean\nδ : ℝ\n```"}
+{">": [[2, 212], [2, 215]], "hover_information": "Declare `∃ x > y, ...` as syntax for `∃ x, x > y ∧ ...` "}
+{"0": [[2, 214], [2, 215]], "hover_information": "```lean\n0 : ℝ\n```"}
+{"∀   , ": [[2, 217], [2, 249]], "hover_information": "```lean\nProp\n```\n***\nThe notation `∀ x < 2, p x` is shorthand for `∀ x, x < 2 → p x`,\nand similarly for other binary operators.\n"}
+{"s": [[2, 219], [2, 220]], "hover_information": "```lean\ns : ℝ\n```"}
+{"∈": [[2, 221], [2, 232]], "hover_information": "Declare `∀ x ∈ y, ...` as syntax for `∀ x, x ∈ y → ...` and `∃ x ∈ y, ...` as syntax for\n`∃ x, x ∈ y ∧ ...` "}
+{"Set.Ioi ": [[2, 223], [2, 232]], "hover_information": "```lean\nSet.Ioi.{u_1} {α : Type u_1} [Preorder α] (a : α) : Set α\n```\n***\nLeft-open right-infinite interval \n***\n*import Mathlib.Order.Interval.Set.Basic*```lean\nSet ℝ\n```"}
+{"0": [[2, 231], [2, 232]], "hover_information": "```lean\n0 : ℝ\n```"}
+{"s": [[2, 234], [2, 235]], "hover_information": "```lean\ns : ℝ\n```"}
+{" < ": [[2, 234], [2, 239]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{" → ": [[2, 234], [2, 249]], "hover_information": "```lean\nProp\n```"}
+{"δ": [[2, 238], [2, 239]], "hover_information": "```lean\nδ : ℝ\n```"}
+{"μ ": [[2, 242], [2, 245]], "hover_information": "```lean\nμ : ℝ → ℝ\n``````lean\nℝ\n```"}
+{" < ": [[2, 242], [2, 249]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{"s": [[2, 244], [2, 245]], "hover_information": "```lean\ns : ℝ\n```"}
+{"ε": [[2, 248], [2, 249]], "hover_information": "```lean\nε : ℝ\n```"}
+{"∀  , ": [[2, 254], [2, 320]], "hover_information": "```lean\nProp\n```"}
+{"s": [[2, 256], [2, 257]], "hover_information": "```lean\ns : ℝ\n```"}
+{"t": [[2, 258], [2, 259]], "hover_information": "```lean\nt : ℝ\n```"}
+{"s": [[2, 261], [2, 262]], "hover_information": "```lean\ns : ℝ\n```"}
+{" ∈ ": [[2, 261], [2, 276]], "hover_information": "```lean\nProp\n```\n***\nThe membership relation `a ∈ s : Prop` where `a : α`, `s : γ`. "}
+{" → ": [[2, 261], [2, 320]], "hover_information": "```lean\nProp\n```"}
+{"Set.Icc  ": [[2, 265], [2, 276]], "hover_information": "```lean\nSet.Icc.{u_1} {α : Type u_1} [Preorder α] (a b : α) : Set α\n```\n***\nLeft-closed right-closed interval \n***\n*import Mathlib.Order.Interval.Set.Basic*```lean\nSet ℝ\n```"}
+{"a": [[2, 273], [2, 274]], "hover_information": "```lean\na : ℝ\n```"}
+{"b": [[2, 275], [2, 276]], "hover_information": "```lean\nb : ℝ\n```"}
+{"t": [[2, 279], [2, 280]], "hover_information": "```lean\nt : ℝ\n```"}
+{" ∈ ": [[2, 279], [2, 294]], "hover_information": "```lean\nProp\n```\n***\nThe membership relation `a ∈ s : Prop` where `a : α`, `s : γ`. "}
+{" → ": [[2, 279], [2, 320]], "hover_information": "```lean\nProp\n```"}
+{"Set.Icc  ": [[2, 283], [2, 294]], "hover_information": "```lean\nSet.Icc.{u_1} {α : Type u_1} [Preorder α] (a b : α) : Set α\n```\n***\nLeft-closed right-closed interval \n***\n*import Mathlib.Order.Interval.Set.Basic*```lean\nSet ℝ\n```"}
+{"a": [[2, 291], [2, 292]], "hover_information": "```lean\na : ℝ\n```"}
+{"b": [[2, 293], [2, 294]], "hover_information": "```lean\nb : ℝ\n```"}
+{"||": [[2, 297], [2, 308]], "hover_information": "```lean\nℝ\n```\n***\n`abs a` is the absolute value of `a`"}
+{" ≤ ": [[2, 297], [2, 320]], "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` "}
+{"f ": [[2, 298], [2, 301]], "hover_information": "```lean\nf : ℝ → ℝ\n``````lean\nℝ\n```"}
+{" - ": [[2, 298], [2, 307]], "hover_information": "```lean\nℝ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. "}
+{"s": [[2, 300], [2, 301]], "hover_information": "```lean\ns : ℝ\n```"}
+{"f ": [[2, 304], [2, 307]], "hover_information": "```lean\nf : ℝ → ℝ\n``````lean\nℝ\n```"}
+{"t": [[2, 306], [2, 307]], "hover_information": "```lean\nt : ℝ\n```"}
+{"μ ": [[2, 311], [2, 320]], "hover_information": "```lean\nμ : ℝ → ℝ\n``````lean\nℝ\n```"}
+{"||": [[2, 313], [2, 320]], "hover_information": "```lean\nℝ\n```\n***\n`abs a` is the absolute value of `a`"}
+{"s": [[2, 314], [2, 315]], "hover_information": "```lean\ns : ℝ\n```"}
+{" - ": [[2, 314], [2, 319]], "hover_information": "```lean\nℝ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. "}
+{"t": [[2, 318], [2, 319]], "hover_information": "```lean\nt : ℝ\n```"}

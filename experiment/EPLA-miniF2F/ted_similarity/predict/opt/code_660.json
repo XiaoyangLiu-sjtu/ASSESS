@@ -1,0 +1,28 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\nimport Aesop\n\nset_option maxHeartbeats 0\n\nopen BigOperators Real Nat Topology Rat\n\n",
+        "formal_statement": "theorem test_problem (a b : ℝ) (ha_pos : 0 < a) (hb_pos : 0 < b) (h1 : a / 6 = b / a) -- geometric sequence condition for 6, a, b (h2 : (a * b) / 1 = 54 / a) -- geometric sequence condition for 1/b, a, 54 : a = 3 * Real.sqrt 2 := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> <SLOT> : <SLOT>",
+        "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+        "children": [
+            {
+                "formal_content": "a",
+                "hover_information": "```lean\na : ℝ\n```",
+                "children": []
+            },
+            {
+                "formal_content": "b",
+                "hover_information": "```lean\nb : ℝ\n```",
+                "children": []
+            },
+            {
+                "formal_content": "ℝ",
+                "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                "children": []
+            }
+        ]
+    }
+]

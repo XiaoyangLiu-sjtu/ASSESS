@@ -1,0 +1,23 @@
+{"[]": [[3, 29], [3, 37]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{":": [[3, 29], [3, 139]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"Ring ": [[3, 30], [3, 36]], "hover_information": "```lean\nRing.{u} (R : Type u) : Type u\n```\n***\nA `Ring` is a `Semiring` with negation making it an additive group. \n***\n*import Mathlib.Algebra.Ring.Defs*```lean\nType u_1\n```"}
+{"R": [[3, 35], [3, 36]], "hover_information": "```lean\nR : Type u_1\n```"}
+{"[]": [[3, 38], [3, 46]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"Ring ": [[3, 39], [3, 45]], "hover_information": "```lean\nRing.{u} (R : Type u) : Type u\n```\n***\nA `Ring` is a `Semiring` with negation making it an additive group. \n***\n*import Mathlib.Algebra.Ring.Defs*```lean\nType u_2\n```"}
+{"S": [[3, 44], [3, 45]], "hover_information": "```lean\nS : Type u_2\n```"}
+{":": [[3, 47], [3, 60]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"φ": [[3, 48], [3, 49]], "hover_information": "```lean\nφ : R →+* S\n```"}
+{"R": [[3, 52], [3, 53]], "hover_information": "```lean\nR : Type u_1\n```"}
+{" →+* ": [[3, 52], [3, 59]], "hover_information": "```lean\nType (max u_1 u_2)\n```\n***\n`α →+* β` denotes the type of ring homomorphisms from `α` to `β`. "}
+{"S": [[3, 58], [3, 59]], "hover_information": "```lean\nS : Type u_2\n```"}
+{"Function.Surjective ": [[3, 63], [3, 85]], "hover_information": "```lean\nFunction.Surjective.{u₁, u₂} {α : Sort u₁} {β : Sort u₂} (f : α → β) : Prop\n```\n***\nA function `f : α → β` is called surjective if every `b : β` is equal to `f a`\nfor some `a : α`. \n***\n*import Mathlib.Init.Function*```lean\nProp\n```"}
+{" → ": [[3, 63], [3, 139]], "hover_information": "```lean\nProp\n```"}
+{"⇑": [[3, 83], [3, 85]], "hover_information": "```lean\nR → S\n```\n***\n`⇑ t` coerces `t` to a function. "}
+{"φ": [[3, 84], [3, 85]], "hover_information": "```lean\nφ : R →+* S\n```"}
+{"Subring.map  ": [[3, 88], [3, 120]], "hover_information": "```lean\nSubring.map.{u, v} {R : Type u} {S : Type v} [Ring R] [Ring S] (f : R →+* S) (s : Subring R) : Subring S\n```\n***\nThe image of a subring along a ring homomorphism is a subring. \n***\n*import Mathlib.Algebra.Ring.Subring.Basic*```lean\nSubring S\n```"}
+{" ≤ ": [[3, 88], [3, 139]], "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` "}
+{"φ": [[3, 100], [3, 101]], "hover_information": "```lean\nφ : R →+* S\n```"}
+{"Subring.center ": [[3, 103], [3, 119]], "hover_information": "```lean\nSubring.center.{u} (R : Type u) [Ring R] : Subring R\n```\n***\nThe center of a ring `R` is the set of elements that commute with everything in `R` \n***\n*import Mathlib.Algebra.Ring.Subring.Basic*```lean\nSubring R\n```"}
+{"R": [[3, 118], [3, 119]], "hover_information": "```lean\nR : Type u_1\n```"}
+{"Subring.center ": [[3, 123], [3, 139]], "hover_information": "```lean\nSubring.center.{u} (R : Type u) [Ring R] : Subring R\n```\n***\nThe center of a ring `R` is the set of elements that commute with everything in `R` \n***\n*import Mathlib.Algebra.Ring.Subring.Basic*```lean\nSubring S\n```"}
+{"S": [[3, 138], [3, 139]], "hover_information": "```lean\nS : Type u_2\n```"}

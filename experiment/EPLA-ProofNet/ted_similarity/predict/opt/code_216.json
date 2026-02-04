@@ -1,0 +1,269 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib",
+        "formal_statement": "theorem my_favorite_theorem : ∃ (U : Set (ℝ × ℝ)), U ≠ ∅ ∧ (∀ (c : ℝ) (x : ℝ × ℝ), x ∈ U → c • x ∈ U) ∧ ¬ (∀ (x y : ℝ × ℝ), x ∈ U → y ∈ U → x + y ∈ U) := by sorry"
+    },
+    {
+        "formal_content": ": <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "∃ <SLOT> : <SLOT>, <SLOT>",
+                "hover_information": "```lean\nProp\n```",
+                "children": [
+                    {
+                        "formal_content": "U",
+                        "hover_information": "```lean\nU : Set (ℝ × ℝ)\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Set <SLOT>",
+                        "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType\n```",
+                        "children": [
+                            {
+                                "formal_content": "<SLOT> × <SLOT>",
+                                "hover_information": "```lean\nType\n```\n***\nProduct type (aka pair). You can use `α × β` as notation for `Prod α β`.\nGiven `a : α` and `b : β`, `Prod.mk a b : Prod α β`. You can use `(a, b)`\nas notation for `Prod.mk a b`. Moreover, `(a, b, c)` is notation for\n`Prod.mk a (Prod.mk b c)`.\nGiven `p : Prod α β`, `p.1 : α` and `p.2 : β`. They are short for `Prod.fst p`\nand `Prod.snd p` respectively. You can also write `p.fst` and `p.snd`.\nFor more information: [Constructors with Arguments](https://lean-lang.org/theorem_proving_in_lean4/inductive_types.html?highlight=Prod#constructors-with-arguments)\n",
+                                "children": [
+                                    {
+                                        "formal_content": "ℝ",
+                                        "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "ℝ",
+                                        "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                                        "children": []
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "formal_content": "<SLOT> ∧ <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n",
+                        "children": [
+                            {
+                                "formal_content": "<SLOT> ≠ <SLOT>",
+                                "hover_information": "```lean\nProp\n```\n***\n`a ≠ b`, or `Ne a b` is defined as `¬ (a = b)` or `a = b → False`,\nand asserts that `a` and `b` are not equal.\n",
+                                "children": [
+                                    {
+                                        "formal_content": "U",
+                                        "hover_information": "```lean\nU : Set (ℝ × ℝ)\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "∅",
+                                        "hover_information": "```lean\n∅ : Set (ℝ × ℝ)\n```\n***\n`∅` or `{}` is the empty set or empty collection.\nIt is supported by the `EmptyCollection` typeclass. ",
+                                        "children": []
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "<SLOT> ∧ <SLOT>",
+                                "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n",
+                                "children": [
+                                    {
+                                        "formal_content": "∀ (<SLOT> : <SLOT>) (<SLOT> : <SLOT>), <SLOT>",
+                                        "hover_information": "```lean\nProp\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "c",
+                                                "hover_information": "```lean\nc : ℝ\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "ℝ",
+                                                "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "x",
+                                                "hover_information": "```lean\nx : ℝ × ℝ\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "<SLOT> × <SLOT>",
+                                                "hover_information": "```lean\nType\n```\n***\nProduct type (aka pair). You can use `α × β` as notation for `Prod α β`.\nGiven `a : α` and `b : β`, `Prod.mk a b : Prod α β`. You can use `(a, b)`\nas notation for `Prod.mk a b`. Moreover, `(a, b, c)` is notation for\n`Prod.mk a (Prod.mk b c)`.\nGiven `p : Prod α β`, `p.1 : α` and `p.2 : β`. They are short for `Prod.fst p`\nand `Prod.snd p` respectively. You can also write `p.fst` and `p.snd`.\nFor more information: [Constructors with Arguments](https://lean-lang.org/theorem_proving_in_lean4/inductive_types.html?highlight=Prod#constructors-with-arguments)\n",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "ℝ",
+                                                        "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "ℝ",
+                                                        "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "formal_content": "<SLOT> → <SLOT>",
+                                                "hover_information": "```lean\nProp\n```",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "<SLOT> ∈ <SLOT>",
+                                                        "hover_information": "```lean\nProp\n```\n***\nThe membership relation `a ∈ s : Prop` where `a : α`, `s : γ`. ",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "x",
+                                                                "hover_information": "```lean\nx : ℝ × ℝ\n```",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "formal_content": "U",
+                                                                "hover_information": "```lean\nU : Set (ℝ × ℝ)\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "formal_content": "<SLOT> ∈ <SLOT>",
+                                                        "hover_information": "```lean\nProp\n```\n***\nThe membership relation `a ∈ s : Prop` where `a : α`, `s : γ`. ",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "<SLOT> • <SLOT>",
+                                                                "hover_information": "```lean\nℝ × ℝ\n```\n***\n`a • b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent, but it is intended to be used for left actions. ",
+                                                                "children": [
+                                                                    {
+                                                                        "formal_content": "c",
+                                                                        "hover_information": "```lean\nc : ℝ\n```",
+                                                                        "children": []
+                                                                    },
+                                                                    {
+                                                                        "formal_content": "x",
+                                                                        "hover_information": "```lean\nx : ℝ × ℝ\n```",
+                                                                        "children": []
+                                                                    }
+                                                                ]
+                                                            },
+                                                            {
+                                                                "formal_content": "U",
+                                                                "hover_information": "```lean\nU : Set (ℝ × ℝ)\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "¬ <SLOT>",
+                                        "hover_information": "```lean\nProp\n```\n***\n`Not p`, or `¬p`, is the negation of `p`. It is defined to be `p → False`,\nso if your goal is `¬p` you can use `intro h` to turn the goal into\n`h : p ⊢ False`, and if you have `hn : ¬p` and `h : p` then `hn h : False`\nand `(hn h).elim` will prove anything.\nFor more information: [Propositional Logic](https://lean-lang.org/theorem_proving_in_lean4/propositions_and_proofs.html#propositional-logic)\n",
+                                        "children": [
+                                            {
+                                                "formal_content": "∀ (<SLOT> <SLOT> : <SLOT>), <SLOT>",
+                                                "hover_information": "```lean\nProp\n```",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "x",
+                                                        "hover_information": "```lean\nx : ℝ × ℝ\n```",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "y",
+                                                        "hover_information": "```lean\ny : ℝ × ℝ\n```",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "<SLOT> × <SLOT>",
+                                                        "hover_information": "```lean\nType\n```\n***\nProduct type (aka pair). You can use `α × β` as notation for `Prod α β`.\nGiven `a : α` and `b : β`, `Prod.mk a b : Prod α β`. You can use `(a, b)`\nas notation for `Prod.mk a b`. Moreover, `(a, b, c)` is notation for\n`Prod.mk a (Prod.mk b c)`.\nGiven `p : Prod α β`, `p.1 : α` and `p.2 : β`. They are short for `Prod.fst p`\nand `Prod.snd p` respectively. You can also write `p.fst` and `p.snd`.\nFor more information: [Constructors with Arguments](https://lean-lang.org/theorem_proving_in_lean4/inductive_types.html?highlight=Prod#constructors-with-arguments)\n",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "ℝ",
+                                                                "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "formal_content": "ℝ",
+                                                                "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "formal_content": "<SLOT> → <SLOT>",
+                                                        "hover_information": "```lean\nProp\n```",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "<SLOT> ∈ <SLOT>",
+                                                                "hover_information": "```lean\nProp\n```\n***\nThe membership relation `a ∈ s : Prop` where `a : α`, `s : γ`. ",
+                                                                "children": [
+                                                                    {
+                                                                        "formal_content": "x",
+                                                                        "hover_information": "```lean\nx : ℝ × ℝ\n```",
+                                                                        "children": []
+                                                                    },
+                                                                    {
+                                                                        "formal_content": "U",
+                                                                        "hover_information": "```lean\nU : Set (ℝ × ℝ)\n```",
+                                                                        "children": []
+                                                                    }
+                                                                ]
+                                                            },
+                                                            {
+                                                                "formal_content": "<SLOT> → <SLOT>",
+                                                                "hover_information": "```lean\nProp\n```",
+                                                                "children": [
+                                                                    {
+                                                                        "formal_content": "<SLOT> ∈ <SLOT>",
+                                                                        "hover_information": "```lean\nProp\n```\n***\nThe membership relation `a ∈ s : Prop` where `a : α`, `s : γ`. ",
+                                                                        "children": [
+                                                                            {
+                                                                                "formal_content": "y",
+                                                                                "hover_information": "```lean\ny : ℝ × ℝ\n```",
+                                                                                "children": []
+                                                                            },
+                                                                            {
+                                                                                "formal_content": "U",
+                                                                                "hover_information": "```lean\nU : Set (ℝ × ℝ)\n```",
+                                                                                "children": []
+                                                                            }
+                                                                        ]
+                                                                    },
+                                                                    {
+                                                                        "formal_content": "<SLOT> ∈ <SLOT>",
+                                                                        "hover_information": "```lean\nProp\n```\n***\nThe membership relation `a ∈ s : Prop` where `a : α`, `s : γ`. ",
+                                                                        "children": [
+                                                                            {
+                                                                                "formal_content": "<SLOT> + <SLOT>",
+                                                                                "hover_information": "```lean\nℝ × ℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                                                "children": [
+                                                                                    {
+                                                                                        "formal_content": "x",
+                                                                                        "hover_information": "```lean\nx : ℝ × ℝ\n```",
+                                                                                        "children": []
+                                                                                    },
+                                                                                    {
+                                                                                        "formal_content": "y",
+                                                                                        "hover_information": "```lean\ny : ℝ × ℝ\n```",
+                                                                                        "children": []
+                                                                                    }
+                                                                                ]
+                                                                            },
+                                                                            {
+                                                                                "formal_content": "U",
+                                                                                "hover_information": "```lean\nU : Set (ℝ × ℝ)\n```",
+                                                                                "children": []
+                                                                            }
+                                                                        ]
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

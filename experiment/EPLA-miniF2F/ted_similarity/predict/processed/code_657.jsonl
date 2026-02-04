@@ -1,0 +1,12 @@
+{":": [[8, 21], [8, 58]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"let     ": [[8, 23], [8, 58]], "hover_information": "```lean\nSort u_1\n```\n***\n`let` is used to declare a local definition. Example:\n```\nlet x := 1\nlet y := x + 1\nx + y\n```\nSince functions are first class citizens in Lean, you can use `let` to declare\nlocal functions too.\n```\nlet double := fun x => 2*x\ndouble (double 3)\n```\nFor recursive definitions, you should use `let rec`.\nYou can also perform pattern matching using `let`. For example,\nassume `p` has type `Nat × Nat`, then you can write\n```\nlet (x, y) := p\nx + y\n```\n"}
+{"f": [[8, 27], [8, 28]], "hover_information": "```lean\nf : ℝ → ℝ\n```"}
+{"::=": [[8, 27], [8, 58]], "hover_information": "`letDecl` matches the body of a let declaration `let f x1 x2 := e`,\n`let pat := e` (where `pat` is an arbitrary term) or `let f | pat1 => e1 | pat2 => e2 ...`\n(a pattern matching declaration), except for the `let` keyword itself.\n`let rec` declarations are not handled here. "}
+{"ℝ": [[8, 31], [8, 32]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{" → ": [[8, 31], [8, 36]], "hover_information": "```lean\nType\n```"}
+{"ℝ": [[8, 35], [8, 36]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{"fun  => ": [[8, 40], [8, 58]], "hover_information": "```lean\nℝ → ℝ\n```"}
+{"x": [[8, 44], [8, 45]], "hover_information": "```lean\nx : ℝ\n```"}
+{"2": [[8, 49], [8, 50]], "hover_information": "```lean\n2 : ℝ\n```"}
+{" * ": [[8, 49], [8, 54]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" - ": [[8, 49], [8, 58]], "hover_information": "```lean\nℝ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. "}

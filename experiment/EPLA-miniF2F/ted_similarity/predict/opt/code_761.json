@@ -1,0 +1,24 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\nimport Aesop\n\nset_option maxHeartbeats 0\n\nopen BigOperators Real Nat Topology Rat\n\n",
+        "formal_statement": "theorem test_problem : let sally_marbles := 239 let wei_hwa_marbles := 174 let zoe_marbles := 83 let total_marbles := sally_marbles + wei_hwa_marbles + zoe_marbles let marbles_to_remove := total_marbles % 10 marbles_to_remove = 6 := by sorry"
+    },
+    {
+        "formal_content": ": <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "let <SLOT> := 239",
+                "hover_information": "```lean\nSort u_1\n```\n***\n`let` is used to declare a local definition. Example:\n```\nlet x := 1\nlet y := x + 1\nx + y\n```\nSince functions are first class citizens in Lean, you can use `let` to declare\nlocal functions too.\n```\nlet double := fun x => 2*x\ndouble (double 3)\n```\nFor recursive definitions, you should use `let rec`.\nYou can also perform pattern matching using `let`. For example,\nassume `p` has type `Nat × Nat`, then you can write\n```\nlet (x, y) := p\nx + y\n```\n",
+                "children": [
+                    {
+                        "formal_content": "sally_marbles",
+                        "hover_information": "```lean\nsally_marbles : ℕ\n```",
+                        "children": []
+                    }
+                ]
+            }
+        ]
+    }
+]

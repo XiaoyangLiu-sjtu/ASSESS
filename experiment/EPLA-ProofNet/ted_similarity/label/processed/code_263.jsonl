@@ -1,0 +1,16 @@
+{"{:}": [[14, 22], [14, 33]], "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n"}
+{":": [[14, 22], [14, 118]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"X": [[14, 23], [14, 24]], "hover_information": "```lean\nX : Type u_1\n```"}
+{"Type*": [[14, 27], [14, 32]], "hover_information": "The syntax `variable (X Y ... Z : Type*)` creates a new distinct implicit universe variable\n`> 0` for each variable in the sequence. "}
+{"[]": [[14, 34], [14, 54]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"TopologicalSpace ": [[14, 35], [14, 53]], "hover_information": "```lean\nTopologicalSpace.{u} (X : Type u) : Type u\n```\n***\nA topology on `X`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nType u_1\n```"}
+{"X": [[14, 52], [14, 53]], "hover_information": "```lean\nX : Type u_1\n```"}
+{":": [[14, 55], [14, 72]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hT1": [[14, 56], [14, 59]], "hover_information": "```lean\nhT1 : T1Space X\n```"}
+{"T1Space ": [[14, 62], [14, 71]], "hover_information": "```lean\nT1Space.{u} (X : Type u) [TopologicalSpace X] : Prop\n```\n***\nA T₁ space, also known as a Fréchet space, is a topological space\nwhere every singleton set is closed. Equivalently, for every pair\n`x ≠ y`, there is an open set containing `x` and not `y`. \n***\n*import Mathlib.Topology.Separation*```lean\nProp\n```"}
+{"X": [[14, 70], [14, 71]], "hover_information": "```lean\nX : Type u_1\n```"}
+{"countably_compact ": [[14, 75], [14, 94]], "hover_information": "```lean\ncountably_compact.{u_1} (X : Type u_1) [TopologicalSpace X] : Prop\n``````lean\nProp\n```"}
+{" ↔ ": [[14, 75], [14, 118]], "hover_information": "```lean\nProp\n```\n***\nIf and only if, or logical bi-implication. `a ↔ b` means that `a` implies `b` and vice versa.\nBy `propext`, this implies that `a` and `b` are equal and hence any expression involving `a`\nis equivalent to the corresponding expression with `b` instead.\n"}
+{"X": [[14, 93], [14, 94]], "hover_information": "```lean\nX : Type u_1\n```"}
+{"limit_point_compact ": [[14, 97], [14, 118]], "hover_information": "```lean\nlimit_point_compact.{u_1} (X : Type u_1) [TopologicalSpace X] : Prop\n``````lean\nProp\n```"}
+{"X": [[14, 117], [14, 118]], "hover_information": "```lean\nX : Type u_1\n```"}

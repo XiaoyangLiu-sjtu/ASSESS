@@ -1,0 +1,41 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib",
+        "formal_statement": "theorem my_favorite_theorem : let B := (7, -1) let C := (-1, 7) let m := (C.2 - B.2) / (C.1 - B.1) let b := B.2 - m * B.1 m + b = 5 := by sorry"
+    },
+    {
+        "formal_content": ": <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "let <SLOT>",
+                "hover_information": "```lean\nSort u_1\n```\n***\n`let` is used to declare a local definition. Example:\n```\nlet x := 1\nlet y := x + 1\nx + y\n```\nSince functions are first class citizens in Lean, you can use `let` to declare\nlocal functions too.\n```\nlet double := fun x => 2*x\ndouble (double 3)\n```\nFor recursive definitions, you should use `let rec`.\nYou can also perform pattern matching using `let`. For example,\nassume `p` has type `Nat × Nat`, then you can write\n```\nlet (x, y) := p\nx + y\n```\n",
+                "children": [
+                    {
+                        "formal_content": "<SLOT> := <SLOT>",
+                        "hover_information": "`letDecl` matches the body of a let declaration `let f x1 x2 := e`,\n`let pat := e` (where `pat` is an arbitrary term) or `let f | pat1 => e1 | pat2 => e2 ...`\n(a pattern matching declaration), except for the `let` keyword itself.\n`let rec` declarations are not handled here. ",
+                        "children": [
+                            {
+                                "formal_content": "B",
+                                "hover_information": "```lean\nB : ℕ × ℤ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "<SLOT>, -1",
+                                "hover_information": "```lean\nℕ × ℤ\n```\n***\nTuple notation; `()` is short for `Unit.unit`, `(a, b, c)` for `Prod.mk a (Prod.mk b c)`, etc. ",
+                                "children": [
+                                    {
+                                        "formal_content": "7",
+                                        "hover_information": "```lean\n7 : ℕ\n```",
+                                        "children": []
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

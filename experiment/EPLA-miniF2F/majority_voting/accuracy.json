@@ -1,0 +1,13 @@
+{
+    "majority_voting": {
+        "true_positive": 192,
+        "true_negative": 198,
+        "false_positive": 19,
+        "false_negative": 422,
+        "total": 831,
+        "precision": 0.909952606635071,
+        "recall": 0.3127035830618892,
+        "accuracy": 0.4693140794223827,
+        "kappa": 0.14068145952676292
+    }
+}

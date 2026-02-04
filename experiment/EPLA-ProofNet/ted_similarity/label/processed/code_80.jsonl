@@ -1,0 +1,23 @@
+{":": [[6, 22], [6, 33]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{":": [[6, 22], [6, 143]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"E": [[6, 23], [6, 24]], "hover_information": "```lean\nE : Set ℝ\n```"}
+{"Set ": [[6, 27], [6, 32]], "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType\n```"}
+{"ℝ": [[6, 31], [6, 32]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{":": [[6, 34], [6, 45]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"f": [[6, 35], [6, 36]], "hover_information": "```lean\nf : ℝ → ℝ\n```"}
+{"ℝ": [[6, 39], [6, 40]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{" → ": [[6, 39], [6, 44]], "hover_information": "```lean\nType\n```"}
+{"ℝ": [[6, 43], [6, 44]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{":": [[6, 46], [6, 76]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hf": [[6, 47], [6, 49]], "hover_information": "```lean\nhf : UniformContinuousOn f E\n```"}
+{"UniformContinuousOn  ": [[6, 52], [6, 75]], "hover_information": "```lean\nUniformContinuousOn.{ua, ub} {α : Type ua} {β : Type ub} [UniformSpace α] [UniformSpace β] (f : α → β) (s : Set α) :\n  Prop\n```\n***\nA function `f : α → β` is *uniformly continuous* on `s : Set α` if `(f x, f y)` tends to\nthe diagonal as `(x, y)` tends to the diagonal while remaining in `s ×ˢ s`.\nIn other words, if `x` is sufficiently close to `y`, then `f x` is close to\n`f y` no matter where `x` and `y` are located in `s`. \n***\n*import Mathlib.Topology.UniformSpace.Basic*```lean\nProp\n```"}
+{"f": [[6, 72], [6, 73]], "hover_information": "```lean\nf : ℝ → ℝ\n```"}
+{"E": [[6, 74], [6, 75]], "hover_information": "```lean\nE : Set ℝ\n```"}
+{":": [[6, 77], [6, 105]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hE": [[6, 78], [6, 80]], "hover_information": "```lean\nhE : Bornology.IsBounded E\n```"}
+{"Bornology.IsBounded ": [[6, 83], [6, 104]], "hover_information": "```lean\nBornology.IsBounded.{u_2} {α : Type u_2} [Bornology α] (s : Set α) : Prop\n```\n***\n`IsBounded` is the predicate that `s` is bounded relative to the ambient bornology on `α`. \n***\n*import Mathlib.Topology.Bornology.Basic*```lean\nProp\n```"}
+{"E": [[6, 103], [6, 104]], "hover_information": "```lean\nE : Set ℝ\n```"}
+{"Bornology.IsBounded ": [[6, 108], [6, 143]], "hover_information": "```lean\nBornology.IsBounded.{u_2} {α : Type u_2} [Bornology α] (s : Set α) : Prop\n```\n***\n`IsBounded` is the predicate that `s` is bounded relative to the ambient bornology on `α`. \n***\n*import Mathlib.Topology.Bornology.Basic*```lean\nProp\n```"}
+{"Set.image  ": [[6, 129], [6, 142]], "hover_information": "```lean\nSet.image.{u_1, u_2} {α : Type u_1} {β : Type u_2} (f : α → β) (s : Set α) : Set β\n```\n***\nThe image of `s : Set α` by `f : α → β`, written `f '' s`, is the set of `b : β` such that\n`f a = b` for some `a ∈ s`. \n***\n*import Mathlib.Init.Set*```lean\nSet ℝ\n```"}
+{"f": [[6, 139], [6, 140]], "hover_information": "```lean\nf : ℝ → ℝ\n```"}
+{"E": [[6, 141], [6, 142]], "hover_information": "```lean\nE : Set ℝ\n```"}

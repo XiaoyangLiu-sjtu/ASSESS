@@ -1,0 +1,67 @@
+{":": [[8, 21], [8, 178]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{" ∧ ": [[8, 23], [8, 178]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"∃    : , ": [[8, 24], [8, 98]], "hover_information": "```lean\nProp\n```"}
+{"I": [[8, 27], [8, 28]], "hover_information": "```lean\nI : ℕ+\n```"}
+{"M": [[8, 29], [8, 30]], "hover_information": "```lean\nM : ℕ+\n```"}
+{"O": [[8, 31], [8, 32]], "hover_information": "```lean\nO : ℕ+\n```"}
+{"ℕ+": [[8, 35], [8, 37]], "hover_information": "```lean\nPNat : Type\n```\n***\n`ℕ+` is the type of positive natural numbers. It is defined as a subtype,\nand the VM representation of `ℕ+` is the same as `ℕ` because the proof\nis not stored. \n***\n*import Mathlib.Data.PNat.Defs*"}
+{"I": [[8, 40], [8, 41]], "hover_information": "```lean\nI : ℕ+\n```"}
+{" ≠ ": [[8, 40], [8, 45]], "hover_information": "```lean\nProp\n```\n***\n`a ≠ b`, or `Ne a b` is defined as `¬ (a = b)` or `a = b → False`,\nand asserts that `a` and `b` are not equal.\n"}
+{" ∧ ": [[8, 40], [8, 98]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"M": [[8, 44], [8, 45]], "hover_information": "```lean\nM : ℕ+\n```"}
+{"M": [[8, 48], [8, 49]], "hover_information": "```lean\nM : ℕ+\n```"}
+{" ≠ ": [[8, 48], [8, 53]], "hover_information": "```lean\nProp\n```\n***\n`a ≠ b`, or `Ne a b` is defined as `¬ (a = b)` or `a = b → False`,\nand asserts that `a` and `b` are not equal.\n"}
+{" ∧ ": [[8, 48], [8, 98]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"O": [[8, 52], [8, 53]], "hover_information": "```lean\nO : ℕ+\n```"}
+{"I": [[8, 56], [8, 57]], "hover_information": "```lean\nI : ℕ+\n```"}
+{" ≠ ": [[8, 56], [8, 61]], "hover_information": "```lean\nProp\n```\n***\n`a ≠ b`, or `Ne a b` is defined as `¬ (a = b)` or `a = b → False`,\nand asserts that `a` and `b` are not equal.\n"}
+{" ∧ ": [[8, 56], [8, 98]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"O": [[8, 60], [8, 61]], "hover_information": "```lean\nO : ℕ+\n```"}
+{"I": [[8, 64], [8, 65]], "hover_information": "```lean\nI : ℕ+\n```"}
+{" * ": [[8, 64], [8, 69]], "hover_information": "```lean\nℕ+\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" * ": [[8, 64], [8, 73]], "hover_information": "```lean\nℕ+\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" = ": [[8, 64], [8, 80]], "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n"}
+{" ∧ ": [[8, 64], [8, 98]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"M": [[8, 68], [8, 69]], "hover_information": "```lean\nM : ℕ+\n```"}
+{"O": [[8, 72], [8, 73]], "hover_information": "```lean\nO : ℕ+\n```"}
+{"2001": [[8, 76], [8, 80]], "hover_information": "```lean\n2001 : ℕ+\n```"}
+{"I": [[8, 83], [8, 84]], "hover_information": "```lean\nI : ℕ+\n```"}
+{" + ": [[8, 83], [8, 88]], "hover_information": "```lean\nℕ+\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[8, 83], [8, 92]], "hover_information": "```lean\nℕ+\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" = ": [[8, 83], [8, 98]], "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n"}
+{"M": [[8, 87], [8, 88]], "hover_information": "```lean\nM : ℕ+\n```"}
+{"O": [[8, 91], [8, 92]], "hover_information": "```lean\nO : ℕ+\n```"}
+{"671": [[8, 95], [8, 98]], "hover_information": "```lean\n671 : ℕ+\n```"}
+{"∀     , ": [[8, 103], [8, 177]], "hover_information": "```lean\nProp\n```"}
+{":": [[8, 105], [8, 117]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"I": [[8, 106], [8, 107]], "hover_information": "```lean\nI : ℕ+\n```"}
+{"M": [[8, 108], [8, 109]], "hover_information": "```lean\nM : ℕ+\n```"}
+{"O": [[8, 110], [8, 111]], "hover_information": "```lean\nO : ℕ+\n```"}
+{"ℕ+": [[8, 114], [8, 116]], "hover_information": "```lean\nPNat : Type\n```\n***\n`ℕ+` is the type of positive natural numbers. It is defined as a subtype,\nand the VM representation of `ℕ+` is the same as `ℕ` because the proof\nis not stored. \n***\n*import Mathlib.Data.PNat.Defs*"}
+{"I": [[8, 119], [8, 120]], "hover_information": "```lean\nI : ℕ+\n```"}
+{" ≠ ": [[8, 119], [8, 124]], "hover_information": "```lean\nProp\n```\n***\n`a ≠ b`, or `Ne a b` is defined as `¬ (a = b)` or `a = b → False`,\nand asserts that `a` and `b` are not equal.\n"}
+{" ∧ ": [[8, 119], [8, 159]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{" → ": [[8, 119], [8, 177]], "hover_information": "```lean\nProp\n```"}
+{"M": [[8, 123], [8, 124]], "hover_information": "```lean\nM : ℕ+\n```"}
+{"M": [[8, 127], [8, 128]], "hover_information": "```lean\nM : ℕ+\n```"}
+{" ≠ ": [[8, 127], [8, 132]], "hover_information": "```lean\nProp\n```\n***\n`a ≠ b`, or `Ne a b` is defined as `¬ (a = b)` or `a = b → False`,\nand asserts that `a` and `b` are not equal.\n"}
+{" ∧ ": [[8, 127], [8, 159]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"O": [[8, 131], [8, 132]], "hover_information": "```lean\nO : ℕ+\n```"}
+{"I": [[8, 135], [8, 136]], "hover_information": "```lean\nI : ℕ+\n```"}
+{" ≠ ": [[8, 135], [8, 140]], "hover_information": "```lean\nProp\n```\n***\n`a ≠ b`, or `Ne a b` is defined as `¬ (a = b)` or `a = b → False`,\nand asserts that `a` and `b` are not equal.\n"}
+{" ∧ ": [[8, 135], [8, 159]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"O": [[8, 139], [8, 140]], "hover_information": "```lean\nO : ℕ+\n```"}
+{"I": [[8, 143], [8, 144]], "hover_information": "```lean\nI : ℕ+\n```"}
+{" * ": [[8, 143], [8, 148]], "hover_information": "```lean\nℕ+\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" * ": [[8, 143], [8, 152]], "hover_information": "```lean\nℕ+\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" = ": [[8, 143], [8, 159]], "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n"}
+{"M": [[8, 147], [8, 148]], "hover_information": "```lean\nM : ℕ+\n```"}
+{"O": [[8, 151], [8, 152]], "hover_information": "```lean\nO : ℕ+\n```"}
+{"2001": [[8, 155], [8, 159]], "hover_information": "```lean\n2001 : ℕ+\n```"}
+{"I": [[8, 162], [8, 163]], "hover_information": "```lean\nI : ℕ+\n```"}
+{" + ": [[8, 162], [8, 167]], "hover_information": "```lean\nℕ+\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[8, 162], [8, 171]], "hover_information": "```lean\nℕ+\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" ≤ ": [[8, 162], [8, 177]], "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` "}
+{"M": [[8, 166], [8, 167]], "hover_information": "```lean\nM : ℕ+\n```"}
+{"O": [[8, 170], [8, 171]], "hover_information": "```lean\nO : ℕ+\n```"}
+{"671": [[8, 174], [8, 177]], "hover_information": "```lean\n671 : ℕ+\n```"}

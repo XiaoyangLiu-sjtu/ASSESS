@@ -1,0 +1,12 @@
+{":": [[6, 24], [6, 50]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"∃   : , ": [[6, 26], [6, 50]], "hover_information": "```lean\nProp\n```"}
+{"a": [[6, 28], [6, 29]], "hover_information": "```lean\na : ℤ\n```"}
+{"b": [[6, 30], [6, 31]], "hover_information": "```lean\nb : ℤ\n```"}
+{"ℤ": [[6, 34], [6, 35]], "hover_information": "```lean\nInt : Type\n```\n***\nThe type of integers. It is defined as an inductive type based on the\nnatural number type `Nat` featuring two constructors: \"a natural\nnumber is an integer\", and \"the negation of a successor of a natural\nnumber is an integer\". The former represents integers between `0`\n(inclusive) and `∞`, and the latter integers between `-∞` and `-1`\n(inclusive).\n\nThis type is special-cased by the compiler. The runtime has a special\nrepresentation for `Int` which stores \"small\" signed numbers directly,\nand larger numbers use an arbitrary precision \"bignum\" library\n(usually [GMP](https://gmplib.org/)). A \"small number\" is an integer\nthat can be encoded with 63 bits (31 bits on 32-bits architectures).\n\n***\n*import Init.Data.Int.Basic*"}
+{"a": [[6, 37], [6, 38]], "hover_information": "```lean\na : ℤ\n```"}
+{" - ": [[6, 37], [6, 42]], "hover_information": "```lean\nℤ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. "}
+{" ≠ ": [[6, 37], [6, 50]], "hover_information": "```lean\nProp\n```\n***\n`a ≠ b`, or `Ne a b` is defined as `¬ (a = b)` or `a = b → False`,\nand asserts that `a` and `b` are not equal.\n"}
+{"b": [[6, 41], [6, 42]], "hover_information": "```lean\nb : ℤ\n```"}
+{"b": [[6, 45], [6, 46]], "hover_information": "```lean\nb : ℤ\n```"}
+{" - ": [[6, 45], [6, 50]], "hover_information": "```lean\nℤ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. "}
+{"a": [[6, 49], [6, 50]], "hover_information": "```lean\na : ℤ\n```"}

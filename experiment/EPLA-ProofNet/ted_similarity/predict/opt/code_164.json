@@ -1,0 +1,160 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib",
+        "formal_statement": "theorem my_favorite_theorem {X : Type _} [MetricSpace X] {A B : Set X} (h_disjoint : Disjoint A B) (hA : IsClosed A) (hB : IsClosed B) : SeparatedNhds A B := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> <SLOT> <SLOT> <SLOT> <SLOT> <SLOT> : <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "{<SLOT> : <SLOT>}",
+                "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n",
+                "children": [
+                    {
+                        "formal_content": "X",
+                        "hover_information": "```lean\nX : Type u_1\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Type _",
+                        "hover_information": "A type universe. `Type ≡ Type 0`, `Type u ≡ Sort (u + 1)`. ",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "MetricSpace <SLOT>",
+                        "hover_information": "```lean\nMetricSpace.{u} (α : Type u) : Type u\n```\n***\nWe now define `MetricSpace`, extending `PseudoMetricSpace`. \n***\n*import Mathlib.Topology.MetricSpace.Basic*```lean\nType u_1\n```",
+                        "children": [
+                            {
+                                "formal_content": "X",
+                                "hover_information": "```lean\nX : Type u_1\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "{<SLOT> <SLOT> : <SLOT>}",
+                "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n",
+                "children": [
+                    {
+                        "formal_content": "A",
+                        "hover_information": "```lean\nA : Set X\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "B",
+                        "hover_information": "```lean\nB : Set X\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Set <SLOT>",
+                        "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType u_1\n```",
+                        "children": [
+                            {
+                                "formal_content": "X",
+                                "hover_information": "```lean\nX : Type u_1\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "h_disjoint",
+                        "hover_information": "```lean\nh_disjoint : Disjoint A B\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Disjoint <SLOT> <SLOT>",
+                        "hover_information": "```lean\nDisjoint.{u_1} {α : Type u_1} [PartialOrder α] [OrderBot α] (a b : α) : Prop\n```\n***\nTwo elements of a lattice are disjoint if their inf is the bottom element.\n  (This generalizes disjoint sets, viewed as members of the subset lattice.)\n\nNote that we define this without reference to `⊓`, as this allows us to talk about orders where\nthe infimum is not unique, or where implementing `Inf` would require additional `Decidable`\narguments. \n***\n*import Mathlib.Order.Disjoint*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "A",
+                                "hover_information": "```lean\nA : Set X\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "B",
+                                "hover_information": "```lean\nB : Set X\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hA",
+                        "hover_information": "```lean\nhA : IsClosed A\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "IsClosed <SLOT>",
+                        "hover_information": "```lean\nIsClosed.{u} {X : Type u} [TopologicalSpace X] (s : Set X) : Prop\n```\n***\nA set is closed if its complement is open \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "A",
+                                "hover_information": "```lean\nA : Set X\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hB",
+                        "hover_information": "```lean\nhB : IsClosed B\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "IsClosed <SLOT>",
+                        "hover_information": "```lean\nIsClosed.{u} {X : Type u} [TopologicalSpace X] (s : Set X) : Prop\n```\n***\nA set is closed if its complement is open \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "B",
+                                "hover_information": "```lean\nB : Set X\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "SeparatedNhds <SLOT> <SLOT>",
+                "hover_information": "```lean\nSeparatedNhds.{u_1} {X : Type u_1} [TopologicalSpace X] : Set X → Set X → Prop\n```\n***\n`SeparatedNhds` is a predicate on pairs of sub`Set`s of a topological space.  It holds if the two\nsub`Set`s are contained in disjoint open sets.\n\n***\n*import Mathlib.Topology.Separation*```lean\nProp\n```",
+                "children": [
+                    {
+                        "formal_content": "A",
+                        "hover_information": "```lean\nA : Set X\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "B",
+                        "hover_information": "```lean\nB : Set X\n```",
+                        "children": []
+                    }
+                ]
+            }
+        ]
+    }
+]

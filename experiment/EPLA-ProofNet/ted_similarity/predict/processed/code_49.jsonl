@@ -1,0 +1,36 @@
+{":": [[2, 28], [2, 41]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{":": [[2, 28], [2, 170]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"X": [[2, 29], [2, 30]], "hover_information": "```lean\nX : Type u_1\n```"}
+{"ι": [[2, 31], [2, 32]], "hover_information": "```lean\nι : Type u_2\n```"}
+{"Type*": [[2, 35], [2, 40]], "hover_information": "The syntax `variable (X Y ... Z : Type*)` creates a new distinct implicit universe variable\n`> 0` for each variable in the sequence. "}
+{":": [[2, 42], [2, 70]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"T": [[2, 43], [2, 44]], "hover_information": "```lean\nT : ι → TopologicalSpace X\n```"}
+{"ι": [[2, 47], [2, 48]], "hover_information": "```lean\nι : Type u_2\n```"}
+{" → ": [[2, 47], [2, 69]], "hover_information": "```lean\nType (max u_1 u_2)\n```"}
+{"TopologicalSpace ": [[2, 51], [2, 69]], "hover_information": "```lean\nTopologicalSpace.{u} (X : Type u) : Type u\n```\n***\nA topology on `X`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nType u_1\n```"}
+{"X": [[2, 68], [2, 69]], "hover_information": "```lean\nX : Type u_1\n```"}
+{"∃!  : , ": [[2, 73], [2, 170]], "hover_information": "```lean\nProp\n```\n***\n`∃! x : α, p x` means that there exists a unique `x` in `α` such that `p x`.\nThis is notation for `ExistsUnique (fun (x : α) ↦ p x)`.\n\nThis notation does not allow multiple binders like `∃! (x : α) (y : β), p x y`\nas a shorthand for `∃! (x : α), ∃! (y : β), p x y` since it is liable to be misunderstood.\nOften, the intended meaning is instead `∃! q : α × β, p q.1 q.2`.\n"}
+{"t": [[2, 76], [2, 77]], "hover_information": "```lean\nt : TopologicalSpace X\n```"}
+{"TopologicalSpace ": [[2, 80], [2, 98]], "hover_information": "```lean\nTopologicalSpace.{u} (X : Type u) : Type u\n```\n***\nA topology on `X`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nType u_1\n```"}
+{"X": [[2, 97], [2, 98]], "hover_information": "```lean\nX : Type u_1\n```"}
+{" ∧ ": [[2, 100], [2, 170]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"∀ , ": [[2, 101], [2, 113]], "hover_information": "```lean\nProp\n```"}
+{"i": [[2, 103], [2, 104]], "hover_information": "```lean\ni : ι\n```"}
+{"t": [[2, 106], [2, 107]], "hover_information": "```lean\nt : TopologicalSpace X\n```"}
+{" ≤ ": [[2, 106], [2, 113]], "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` "}
+{"T ": [[2, 110], [2, 113]], "hover_information": "```lean\nT : ι → TopologicalSpace X\n``````lean\nTopologicalSpace X\n```"}
+{"i": [[2, 112], [2, 113]], "hover_information": "```lean\ni : ι\n```"}
+{"∀  : , ": [[2, 118], [2, 169]], "hover_information": "```lean\nProp\n```"}
+{"t'": [[2, 120], [2, 122]], "hover_information": "```lean\nt' : TopologicalSpace X\n```"}
+{"TopologicalSpace ": [[2, 125], [2, 143]], "hover_information": "```lean\nTopologicalSpace.{u} (X : Type u) : Type u\n```\n***\nA topology on `X`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nType u_1\n```"}
+{"X": [[2, 142], [2, 143]], "hover_information": "```lean\nX : Type u_1\n```"}
+{" → ": [[2, 145], [2, 169]], "hover_information": "```lean\nProp\n```"}
+{"∀ , ": [[2, 146], [2, 159]], "hover_information": "```lean\nProp\n```"}
+{"i": [[2, 148], [2, 149]], "hover_information": "```lean\ni : ι\n```"}
+{"t'": [[2, 151], [2, 153]], "hover_information": "```lean\nt' : TopologicalSpace X\n```"}
+{" ≤ ": [[2, 151], [2, 159]], "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` "}
+{"T ": [[2, 156], [2, 159]], "hover_information": "```lean\nT : ι → TopologicalSpace X\n``````lean\nTopologicalSpace X\n```"}
+{"i": [[2, 158], [2, 159]], "hover_information": "```lean\ni : ι\n```"}
+{"t'": [[2, 163], [2, 165]], "hover_information": "```lean\nt' : TopologicalSpace X\n```"}
+{" ≤ ": [[2, 163], [2, 169]], "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` "}
+{"t": [[2, 168], [2, 169]], "hover_information": "```lean\nt : TopologicalSpace X\n```"}

@@ -1,0 +1,155 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\nopen FiniteDimensional Polynomial\nopen Lean in\nopen Lean PrettyPrinter.Delaborator SubExpr in\nopen Set CompleteLattice\nopen FiniteDimensional Module\n",
+        "formal_statement": "theorem of_pow_tac_31505 (F : Type u_1) [Field F] [Field K] [Algebra F K] (a : K) (h : IsAlgebraic F (a ^ 2)) : IsAlgebraic F a := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> <SLOT> <SLOT> <SLOT> <SLOT> <SLOT> : <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "F",
+                        "hover_information": "```lean\nF : Type u_1\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Type u_1",
+                        "hover_information": "A type universe. `Type ≡ Type 0`, `Type u ≡ Sort (u + 1)`. ",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "Field <SLOT>",
+                        "hover_information": "```lean\nField.{u} (K : Type u) : Type u\n```\n***\nA `Field` is a `CommRing` with multiplicative inverses for nonzero elements.\n\nAn instance of `Field K` includes maps `ratCast : ℚ → K` and `qsmul : ℚ → K → K`.\nThose two fields are needed to implement the `DivisionRing K → Algebra ℚ K` instance since we need\nto control the specific definitions for some special cases of `K` (in particular `K = ℚ` itself).\nSee also note [forgetful inheritance].\n\nIf the field has positive characteristic `p`, our division by zero convention forces\n`ratCast (1 / p) = 1 / 0 = 0`. \n***\n*import Mathlib.Algebra.Field.Defs*```lean\nType u_1\n```",
+                        "children": [
+                            {
+                                "formal_content": "F",
+                                "hover_information": "```lean\nF : Type u_1\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "Field <SLOT>",
+                        "hover_information": "```lean\nField.{u} (K : Type u) : Type u\n```\n***\nA `Field` is a `CommRing` with multiplicative inverses for nonzero elements.\n\nAn instance of `Field K` includes maps `ratCast : ℚ → K` and `qsmul : ℚ → K → K`.\nThose two fields are needed to implement the `DivisionRing K → Algebra ℚ K` instance since we need\nto control the specific definitions for some special cases of `K` (in particular `K = ℚ` itself).\nSee also note [forgetful inheritance].\n\nIf the field has positive characteristic `p`, our division by zero convention forces\n`ratCast (1 / p) = 1 / 0 = 0`. \n***\n*import Mathlib.Algebra.Field.Defs*```lean\nType u_2\n```",
+                        "children": [
+                            {
+                                "formal_content": "K",
+                                "hover_information": "```lean\nK : Type u_2\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "Algebra <SLOT> <SLOT>",
+                        "hover_information": "```lean\nAlgebra.{u, v} (R : Type u) (A : Type v) [CommSemiring R] [Semiring A] : Type (max u v)\n```\n***\nAn associative unital `R`-algebra is a semiring `A` equipped with a map into its center `R → A`.\n\nSee the implementation notes in this file for discussion of the details of this definition.\n\n***\n*import Mathlib.Algebra.Algebra.Defs*```lean\nType (max u_1 u_2)\n```",
+                        "children": [
+                            {
+                                "formal_content": "F",
+                                "hover_information": "```lean\nF : Type u_1\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "K",
+                                "hover_information": "```lean\nK : Type u_2\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "a",
+                        "hover_information": "```lean\na : K\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "K",
+                        "hover_information": "```lean\nK : Type u_2\n```",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "h",
+                        "hover_information": "```lean\nh : IsAlgebraic F (a ^ 2)\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "IsAlgebraic <SLOT> <SLOT>",
+                        "hover_information": "```lean\nIsAlgebraic.{u, v} (R : Type u) {A : Type v} [CommRing R] [Ring A] [Algebra R A] (x : A) : Prop\n```\n***\nAn element of an R-algebra is algebraic over R if it is a root of a nonzero polynomial\nwith coefficients in R. \n***\n*import Mathlib.RingTheory.Algebraic*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "F",
+                                "hover_information": "```lean\nF : Type u_1\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "<SLOT> ^ <SLOT>",
+                                "hover_information": "```lean\nK\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. ",
+                                "children": [
+                                    {
+                                        "formal_content": "a",
+                                        "hover_information": "```lean\na : K\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "2",
+                                        "hover_information": "```lean\n2 : ℕ\n```",
+                                        "children": []
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "IsAlgebraic <SLOT> <SLOT>",
+                "hover_information": "```lean\nIsAlgebraic.{u, v} (R : Type u) {A : Type v} [CommRing R] [Ring A] [Algebra R A] (x : A) : Prop\n```\n***\nAn element of an R-algebra is algebraic over R if it is a root of a nonzero polynomial\nwith coefficients in R. \n***\n*import Mathlib.RingTheory.Algebraic*```lean\nProp\n```",
+                "children": [
+                    {
+                        "formal_content": "F",
+                        "hover_information": "```lean\nF : Type u_1\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "a",
+                        "hover_information": "```lean\na : K\n```",
+                        "children": []
+                    }
+                ]
+            }
+        ]
+    }
+]

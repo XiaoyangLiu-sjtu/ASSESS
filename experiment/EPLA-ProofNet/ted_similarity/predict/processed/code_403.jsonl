@@ -1,0 +1,46 @@
+{":": [[8, 21], [8, 32]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{":": [[8, 21], [8, 192]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"α": [[8, 22], [8, 23]], "hover_information": "```lean\nα : Type u_1\n```"}
+{"Type*": [[8, 26], [8, 31]], "hover_information": "The syntax `variable (X Y ... Z : Type*)` creates a new distinct implicit universe variable\n`> 0` for each variable in the sequence. "}
+{"[]": [[8, 33], [8, 46]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"Countable ": [[8, 34], [8, 45]], "hover_information": "```lean\nCountable.{u} (α : Sort u) : Prop\n```\n***\nA type `α` is countable if there exists an injective map `α → ℕ`. \n***\n*import Mathlib.Data.Countable.Defs*```lean\nProp\n```"}
+{"α": [[8, 44], [8, 45]], "hover_information": "```lean\nα : Type u_1\n```"}
+{":": [[8, 47], [8, 62]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"Y": [[8, 48], [8, 49]], "hover_information": "```lean\nY : α → Type u_2\n```"}
+{"α": [[8, 52], [8, 53]], "hover_information": "```lean\nα : Type u_1\n```"}
+{" → ": [[8, 52], [8, 61]], "hover_information": "```lean\nType (max u_1 (u_2 + 1))\n```"}
+{"Type*": [[8, 56], [8, 61]], "hover_information": "The syntax `variable (X Y ... Z : Type*)` creates a new distinct implicit universe variable\n`> 0` for each variable in the sequence. "}
+{"[]": [[8, 63], [8, 92]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"∀ , ": [[8, 64], [8, 91]], "hover_information": "```lean\nType (max u_1 u_2)\n```"}
+{"i": [[8, 66], [8, 67]], "hover_information": "```lean\ni : α\n```"}
+{"TopologicalSpace ": [[8, 69], [8, 91]], "hover_information": "```lean\nTopologicalSpace.{u} (X : Type u) : Type u\n```\n***\nA topology on `X`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nType u_2\n```"}
+{"Y ": [[8, 87], [8, 90]], "hover_information": "```lean\nY : α → Type u_2\n``````lean\nType u_2\n```"}
+{"i": [[8, 89], [8, 90]], "hover_information": "```lean\ni : α\n```"}
+{":": [[8, 93], [8, 144]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"h": [[8, 94], [8, 95]], "hover_information": "```lean\nh : ∀ (i : α), ∃ S, S.Countable ∧ Dense S\n```"}
+{"∀ , ": [[8, 98], [8, 143]], "hover_information": "```lean\nProp\n```"}
+{"i": [[8, 100], [8, 101]], "hover_information": "```lean\ni : α\n```"}
+{"∃  : , ": [[8, 103], [8, 143]], "hover_information": "```lean\nProp\n```"}
+{"S": [[8, 106], [8, 107]], "hover_information": "```lean\nS : Set (Y i)\n```"}
+{"Set ": [[8, 110], [8, 119]], "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType u_2\n```"}
+{"Y ": [[8, 115], [8, 118]], "hover_information": "```lean\nY : α → Type u_2\n``````lean\nType u_2\n```"}
+{"i": [[8, 117], [8, 118]], "hover_information": "```lean\ni : α\n```"}
+{"S": [[8, 122], [8, 123]], "hover_information": "```lean\nS : Set (Y i)\n```"}
+{".": [[8, 122], [8, 133]], "hover_information": "```lean\nProp\n```"}
+{" ∧ ": [[8, 122], [8, 143]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"Countable": [[8, 124], [8, 133]], "hover_information": "```lean\nSet.Countable.{u} {α : Type u} (s : Set α) : Prop\n```\n***\nA set `s` is countable if the corresponding subtype is countable,\ni.e., there exists an injective map `f : s → ℕ`.\n\nNote that this is an abbreviation, so `hs : Set.Countable s` in the proof context\nis the same as an instance `Countable s`.\nFor a constructive version, see `Encodable`.\n\n***\n*import Mathlib.Data.Set.Countable*"}
+{"Dense ": [[8, 136], [8, 143]], "hover_information": "```lean\nDense.{u} {X : Type u} [TopologicalSpace X] (s : Set X) : Prop\n```\n***\nA set is dense in a topological space if every point belongs to its closure. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```"}
+{"S": [[8, 142], [8, 143]], "hover_information": "```lean\nS : Set (Y i)\n```"}
+{"∃  : , ": [[8, 147], [8, 192]], "hover_information": "```lean\nProp\n```"}
+{"T": [[8, 150], [8, 151]], "hover_information": "```lean\nT : Set ((i : α) → Y i)\n```"}
+{"Set ": [[8, 154], [8, 168]], "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType (max u_1 u_2)\n```"}
+{"Π , ": [[8, 159], [8, 167]], "hover_information": "```lean\nType (max u_1 u_2)\n```"}
+{"i": [[8, 161], [8, 162]], "hover_information": "```lean\ni : α\n```"}
+{"Y ": [[8, 164], [8, 167]], "hover_information": "```lean\nY : α → Type u_2\n``````lean\nType u_2\n```"}
+{"i": [[8, 166], [8, 167]], "hover_information": "```lean\ni : α\n```"}
+{"T": [[8, 171], [8, 172]], "hover_information": "```lean\nT : Set ((i : α) → Y i)\n```"}
+{".": [[8, 171], [8, 182]], "hover_information": "```lean\nProp\n```"}
+{" ∧ ": [[8, 171], [8, 192]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"Countable": [[8, 173], [8, 182]], "hover_information": "```lean\nSet.Countable.{u} {α : Type u} (s : Set α) : Prop\n```\n***\nA set `s` is countable if the corresponding subtype is countable,\ni.e., there exists an injective map `f : s → ℕ`.\n\nNote that this is an abbreviation, so `hs : Set.Countable s` in the proof context\nis the same as an instance `Countable s`.\nFor a constructive version, see `Encodable`.\n\n***\n*import Mathlib.Data.Set.Countable*"}
+{"Dense ": [[8, 185], [8, 192]], "hover_information": "```lean\nDense.{u} {X : Type u} [TopologicalSpace X] (s : Set X) : Prop\n```\n***\nA set is dense in a topological space if every point belongs to its closure. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```"}
+{"T": [[8, 191], [8, 192]], "hover_information": "```lean\nT : Set ((i : α) → Y i)\n```"}

@@ -1,0 +1,42 @@
+{"{:}": [[2, 28], [2, 40]], "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n"}
+{":": [[2, 28], [2, 208]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"ι": [[2, 29], [2, 30]], "hover_information": "```lean\nι : Type u_1\n```"}
+{"Type _": [[2, 33], [2, 39]], "hover_information": "A type universe. `Type ≡ Type 0`, `Type u ≡ Sort (u + 1)`. "}
+{"[]": [[2, 41], [2, 54]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"Countable ": [[2, 42], [2, 53]], "hover_information": "```lean\nCountable.{u} (α : Sort u) : Prop\n```\n***\nA type `α` is countable if there exists an injective map `α → ℕ`. \n***\n*import Mathlib.Data.Countable.Defs*```lean\nProp\n```"}
+{"ι": [[2, 52], [2, 53]], "hover_information": "```lean\nι : Type u_1\n```"}
+{"{:}": [[2, 55], [2, 71]], "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n"}
+{"X": [[2, 56], [2, 57]], "hover_information": "```lean\nX : ι → Type u_2\n```"}
+{"ι": [[2, 60], [2, 61]], "hover_information": "```lean\nι : Type u_1\n```"}
+{" → ": [[2, 60], [2, 70]], "hover_information": "```lean\nType (max (u_2 + 1) u_1)\n```"}
+{"Type _": [[2, 64], [2, 70]], "hover_information": "A type universe. `Type ≡ Type 0`, `Type u ≡ Sort (u + 1)`. "}
+{"[]": [[2, 72], [2, 101]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"∀ , ": [[2, 73], [2, 100]], "hover_information": "```lean\nType (max u_2 u_1)\n```"}
+{"i": [[2, 75], [2, 76]], "hover_information": "```lean\ni : ι\n```"}
+{"TopologicalSpace ": [[2, 78], [2, 100]], "hover_information": "```lean\nTopologicalSpace.{u} (X : Type u) : Type u\n```\n***\nA topology on `X`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nType u_2\n```"}
+{"X ": [[2, 96], [2, 99]], "hover_information": "```lean\nX : ι → Type u_2\n``````lean\nType u_2\n```"}
+{"i": [[2, 98], [2, 99]], "hover_information": "```lean\ni : ι\n```"}
+{"[]": [[2, 102], [2, 123]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"∀ , ": [[2, 103], [2, 122]], "hover_information": "```lean\nProp\n```"}
+{"i": [[2, 105], [2, 106]], "hover_information": "```lean\ni : ι\n```"}
+{"Nonempty ": [[2, 108], [2, 122]], "hover_information": "```lean\nNonempty.{u} (α : Sort u) : Prop\n```\n***\n`Nonempty α` is a typeclass that says that `α` is not an empty type,\nthat is, there exists an element in the type. It differs from `Inhabited α`\nin that `Nonempty α` is a `Prop`, which means that it does not actually carry\nan element of `α`, only a proof that *there exists* such an element.\nGiven `Nonempty α`, you can construct an element of `α` *nonconstructively*\nusing `Classical.choice`.\n\n***\n*import Init.Prelude*```lean\nProp\n```"}
+{"X ": [[2, 118], [2, 121]], "hover_information": "```lean\nX : ι → Type u_2\n``````lean\nType u_2\n```"}
+{"i": [[2, 120], [2, 121]], "hover_information": "```lean\ni : ι\n```"}
+{"[]": [[2, 124], [2, 160]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"∀ , ": [[2, 125], [2, 159]], "hover_information": "```lean\nProp\n```"}
+{"i": [[2, 127], [2, 128]], "hover_information": "```lean\ni : ι\n```"}
+{"SecondCountableTopology ": [[2, 130], [2, 159]], "hover_information": "```lean\nSecondCountableTopology.{u} (α : Type u) [t : TopologicalSpace α] : Prop\n```\n***\nA second-countable space is one with a countable basis. \n***\n*import Mathlib.Topology.Bases*```lean\nProp\n```"}
+{"X ": [[2, 155], [2, 158]], "hover_information": "```lean\nX : ι → Type u_2\n``````lean\nType u_2\n```"}
+{"i": [[2, 157], [2, 158]], "hover_information": "```lean\ni : ι\n```"}
+{"∃  : , ": [[2, 163], [2, 208]], "hover_information": "```lean\nProp\n```"}
+{"D": [[2, 166], [2, 167]], "hover_information": "```lean\nD : Set ((i : ι) → X i)\n```"}
+{"Set ": [[2, 170], [2, 184]], "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType (max u_1 u_2)\n```"}
+{"∀ , ": [[2, 175], [2, 183]], "hover_information": "```lean\nType (max u_1 u_2)\n```"}
+{"i": [[2, 177], [2, 178]], "hover_information": "```lean\ni : ι\n```"}
+{"X ": [[2, 180], [2, 183]], "hover_information": "```lean\nX : ι → Type u_2\n``````lean\nType u_2\n```"}
+{"i": [[2, 182], [2, 183]], "hover_information": "```lean\ni : ι\n```"}
+{"Countable ": [[2, 187], [2, 198]], "hover_information": "```lean\nCountable.{u} (α : Sort u) : Prop\n```\n***\nA type `α` is countable if there exists an injective map `α → ℕ`. \n***\n*import Mathlib.Data.Countable.Defs*```lean\nProp\n```"}
+{" ∧ ": [[2, 187], [2, 208]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"D": [[2, 197], [2, 198]], "hover_information": "```lean\nD : Set ((i : ι) → X i)\n```"}
+{"Dense ": [[2, 201], [2, 208]], "hover_information": "```lean\nDense.{u} {X : Type u} [TopologicalSpace X] (s : Set X) : Prop\n```\n***\nA set is dense in a topological space if every point belongs to its closure. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```"}
+{"D": [[2, 207], [2, 208]], "hover_information": "```lean\nD : Set ((i : ι) → X i)\n```"}

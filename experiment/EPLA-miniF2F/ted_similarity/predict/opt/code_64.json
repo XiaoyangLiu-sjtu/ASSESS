@@ -1,0 +1,155 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\n",
+        "formal_statement": "theorem my_favorite_theorem (n : ℕ+) : Finset.prod (Finset.Icc 1 n) (fun k ↦ 1 + 1 / (k : ℝ) ^ 3) ≤ 3 - 1 / (n : ℝ) := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> : <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "n",
+                        "hover_information": "```lean\nn : ℕ+\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "ℕ+",
+                        "hover_information": "```lean\nPNat : Type\n```\n***\n`ℕ+` is the type of positive natural numbers. It is defined as a subtype,\nand the VM representation of `ℕ+` is the same as `ℕ` because the proof\nis not stored. \n***\n*import Mathlib.Data.PNat.Defs*",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> ≤ <SLOT>",
+                "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` ",
+                "children": [
+                    {
+                        "formal_content": "Finset.prod <SLOT> <SLOT>",
+                        "hover_information": "```lean\nFinset.prod.{u_4, u_3} {α : Type u_3} {β : Type u_4} [CommMonoid β] (s : Finset α) (f : α → β) : β\n```\n***\n`∏ x ∈ s, f x` is the product of `f x`\nas `x` ranges over the elements of the finite set `s`.\n\n***\n*import Mathlib.Algebra.BigOperators.Group.Finset*```lean\nℝ\n```",
+                        "children": [
+                            {
+                                "formal_content": "Finset.Icc <SLOT> <SLOT>",
+                                "hover_information": "```lean\nFinset.Icc.{u_1} {α : Type u_1} [Preorder α] [LocallyFiniteOrder α] (a b : α) : Finset α\n```\n***\nThe finset of elements `x` such that `a ≤ x` and `x ≤ b`. Basically `Set.Icc a b` as a finset.\n\n***\n*import Mathlib.Order.Interval.Finset.Defs*```lean\nFinset ℕ+\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "1",
+                                        "hover_information": "```lean\n1 : ℕ+\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "n",
+                                        "hover_information": "```lean\nn : ℕ+\n```",
+                                        "children": []
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "fun <SLOT> ↦ <SLOT>",
+                                "hover_information": "```lean\nℕ+ → ℝ\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "k",
+                                        "hover_information": "```lean\nk : ℕ+\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "<SLOT> + <SLOT>",
+                                        "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                        "children": [
+                                            {
+                                                "formal_content": "1",
+                                                "hover_information": "```lean\n1 : ℝ\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "<SLOT> / <SLOT>",
+                                                "hover_information": "```lean\nℝ\n```\n***\n`a / b` computes the result of dividing `a` by `b`.\nThe meaning of this notation is type-dependent.\n* For most types like `Nat`, `Int`, `Rat`, `Real`, `a / 0` is defined to be `0`.\n* For `Nat`, `a / b` rounds downwards.\n* For `Int`, `a / b` rounds downwards if `b` is positive or upwards if `b` is negative.\n  It is implemented as `Int.ediv`, the unique function satisfiying\n  `a % b + b * (a / b) = a` and `0 ≤ a % b < natAbs b` for `b ≠ 0`.\n  Other rounding conventions are available using the functions\n  `Int.fdiv` (floor rounding) and `Int.div` (truncation rounding).\n* For `Float`, `a / 0` follows the IEEE 754 semantics for division,\n  usually resulting in `inf` or `nan`. ",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "1",
+                                                        "hover_information": "```lean\n1 : ℝ\n```",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "<SLOT> ^ <SLOT>",
+                                                        "hover_information": "```lean\nℝ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. ",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "<SLOT> : <SLOT>",
+                                                                "hover_information": "```lean\nℝ\n```\n***\nType ascription notation: `(0 : Int)` instructs Lean to process `0` as a value of type `Int`.\nAn empty type ascription `(e :)` elaborates `e` without the expected type.\nThis is occasionally useful when Lean's heuristics for filling arguments from the expected type\ndo not yield the right result.\n",
+                                                                "children": [
+                                                                    {
+                                                                        "formal_content": "k",
+                                                                        "hover_information": "```lean\nk : ℕ+\n```",
+                                                                        "children": []
+                                                                    },
+                                                                    {
+                                                                        "formal_content": "ℝ",
+                                                                        "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                                                                        "children": []
+                                                                    }
+                                                                ]
+                                                            },
+                                                            {
+                                                                "formal_content": "3",
+                                                                "hover_information": "```lean\n3 : ℕ\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "formal_content": "<SLOT> - <SLOT>",
+                        "hover_information": "```lean\nℝ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. ",
+                        "children": [
+                            {
+                                "formal_content": "3",
+                                "hover_information": "```lean\n3 : ℝ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "<SLOT> / <SLOT>",
+                                "hover_information": "```lean\nℝ\n```\n***\n`a / b` computes the result of dividing `a` by `b`.\nThe meaning of this notation is type-dependent.\n* For most types like `Nat`, `Int`, `Rat`, `Real`, `a / 0` is defined to be `0`.\n* For `Nat`, `a / b` rounds downwards.\n* For `Int`, `a / b` rounds downwards if `b` is positive or upwards if `b` is negative.\n  It is implemented as `Int.ediv`, the unique function satisfiying\n  `a % b + b * (a / b) = a` and `0 ≤ a % b < natAbs b` for `b ≠ 0`.\n  Other rounding conventions are available using the functions\n  `Int.fdiv` (floor rounding) and `Int.div` (truncation rounding).\n* For `Float`, `a / 0` follows the IEEE 754 semantics for division,\n  usually resulting in `inf` or `nan`. ",
+                                "children": [
+                                    {
+                                        "formal_content": "1",
+                                        "hover_information": "```lean\n1 : ℝ\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "<SLOT> : <SLOT>",
+                                        "hover_information": "```lean\nℝ\n```\n***\nType ascription notation: `(0 : Int)` instructs Lean to process `0` as a value of type `Int`.\nAn empty type ascription `(e :)` elaborates `e` without the expected type.\nThis is occasionally useful when Lean's heuristics for filling arguments from the expected type\ndo not yield the right result.\n",
+                                        "children": [
+                                            {
+                                                "formal_content": "n",
+                                                "hover_information": "```lean\nn : ℕ+\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "ℝ",
+                                                "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

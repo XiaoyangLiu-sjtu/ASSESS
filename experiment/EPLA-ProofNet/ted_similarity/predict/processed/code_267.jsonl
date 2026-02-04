@@ -1,0 +1,43 @@
+{":": [[2, 28], [2, 40]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{":": [[2, 28], [2, 190]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"X": [[2, 29], [2, 30]], "hover_information": "```lean\nX : Type u_1\n```"}
+{"Type _": [[2, 33], [2, 39]], "hover_information": "A type universe. `Type ≡ Type 0`, `Type u ≡ Sort (u + 1)`. "}
+{"[]": [[2, 41], [2, 61]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"TopologicalSpace ": [[2, 42], [2, 60]], "hover_information": "```lean\nTopologicalSpace.{u} (X : Type u) : Type u\n```\n***\nA topology on `X`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nType u_1\n```"}
+{"X": [[2, 59], [2, 60]], "hover_information": "```lean\nX : Type u_1\n```"}
+{"[]": [[2, 62], [2, 78]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"RegularSpace ": [[2, 63], [2, 77]], "hover_information": "```lean\nRegularSpace.{u} (X : Type u) [TopologicalSpace X] : Prop\n```\n***\nA topological space is called a *regular space* if for any closed set `s` and `a ∉ s`, there\nexist disjoint open sets `U ⊇ s` and `V ∋ a`. We formulate this condition in terms of `Disjoint`ness\nof filters `𝓝ˢ s` and `𝓝 a`. \n***\n*import Mathlib.Topology.Separation*```lean\nProp\n```"}
+{"X": [[2, 76], [2, 77]], "hover_information": "```lean\nX : Type u_1\n```"}
+{":": [[2, 79], [2, 88]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"x": [[2, 80], [2, 81]], "hover_information": "```lean\nx : X\n```"}
+{"y": [[2, 82], [2, 83]], "hover_information": "```lean\ny : X\n```"}
+{"X": [[2, 86], [2, 87]], "hover_information": "```lean\nX : Type u_1\n```"}
+{":": [[2, 89], [2, 100]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"h": [[2, 90], [2, 91]], "hover_information": "```lean\nh : x ≠ y\n```"}
+{"x": [[2, 94], [2, 95]], "hover_information": "```lean\nx : X\n```"}
+{" ≠ ": [[2, 94], [2, 99]], "hover_information": "```lean\nProp\n```\n***\n`a ≠ b`, or `Ne a b` is defined as `¬ (a = b)` or `a = b → False`,\nand asserts that `a` and `b` are not equal.\n"}
+{"y": [[2, 98], [2, 99]], "hover_information": "```lean\ny : X\n```"}
+{"∃   : , ": [[2, 103], [2, 190]], "hover_information": "```lean\nProp\n```"}
+{"U": [[2, 106], [2, 107]], "hover_information": "```lean\nU : Set X\n```"}
+{"V": [[2, 108], [2, 109]], "hover_information": "```lean\nV : Set X\n```"}
+{"Set ": [[2, 112], [2, 117]], "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType u_1\n```"}
+{"X": [[2, 116], [2, 117]], "hover_information": "```lean\nX : Type u_1\n```"}
+{"IsOpen ": [[2, 120], [2, 128]], "hover_information": "```lean\nIsOpen.{u} {X : Type u} [TopologicalSpace X] : Set X → Prop\n```\n***\n`IsOpen s` means that `s` is open in the ambient topological space on `X` \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```"}
+{" ∧ ": [[2, 120], [2, 190]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"U": [[2, 127], [2, 128]], "hover_information": "```lean\nU : Set X\n```"}
+{"IsOpen ": [[2, 131], [2, 139]], "hover_information": "```lean\nIsOpen.{u} {X : Type u} [TopologicalSpace X] : Set X → Prop\n```\n***\n`IsOpen s` means that `s` is open in the ambient topological space on `X` \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```"}
+{" ∧ ": [[2, 131], [2, 190]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"V": [[2, 138], [2, 139]], "hover_information": "```lean\nV : Set X\n```"}
+{"x": [[2, 142], [2, 143]], "hover_information": "```lean\nx : X\n```"}
+{" ∈ ": [[2, 142], [2, 147]], "hover_information": "```lean\nProp\n```\n***\nThe membership relation `a ∈ s : Prop` where `a : α`, `s : γ`. "}
+{" ∧ ": [[2, 142], [2, 190]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"U": [[2, 146], [2, 147]], "hover_information": "```lean\nU : Set X\n```"}
+{"y": [[2, 150], [2, 151]], "hover_information": "```lean\ny : X\n```"}
+{" ∈ ": [[2, 150], [2, 155]], "hover_information": "```lean\nProp\n```\n***\nThe membership relation `a ∈ s : Prop` where `a : α`, `s : γ`. "}
+{" ∧ ": [[2, 150], [2, 190]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"V": [[2, 154], [2, 155]], "hover_information": "```lean\nV : Set X\n```"}
+{"Disjoint  ": [[2, 158], [2, 190]], "hover_information": "```lean\nDisjoint.{u_1} {α : Type u_1} [PartialOrder α] [OrderBot α] (a b : α) : Prop\n```\n***\nTwo elements of a lattice are disjoint if their inf is the bottom element.\n  (This generalizes disjoint sets, viewed as members of the subset lattice.)\n\nNote that we define this without reference to `⊓`, as this allows us to talk about orders where\nthe infimum is not unique, or where implementing `Inf` would require additional `Decidable`\narguments. \n***\n*import Mathlib.Order.Disjoint*```lean\nProp\n```"}
+{"closure ": [[2, 168], [2, 177]], "hover_information": "```lean\nclosure.{u} {X : Type u} [TopologicalSpace X] (s : Set X) : Set X\n```\n***\nThe closure of `s` is the smallest closed set containing `s`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nSet X\n```"}
+{"U": [[2, 176], [2, 177]], "hover_information": "```lean\nU : Set X\n```"}
+{"closure ": [[2, 180], [2, 189]], "hover_information": "```lean\nclosure.{u} {X : Type u} [TopologicalSpace X] (s : Set X) : Set X\n```\n***\nThe closure of `s` is the smallest closed set containing `s`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nSet X\n```"}
+{"V": [[2, 188], [2, 189]], "hover_information": "```lean\nV : Set X\n```"}

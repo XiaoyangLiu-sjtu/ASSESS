@@ -1,0 +1,49 @@
+{":": [[11, 24], [11, 37]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{":": [[11, 24], [11, 191]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"X": [[11, 25], [11, 26]], "hover_information": "```lean\nX : Type u_1\n```"}
+{"I": [[11, 27], [11, 28]], "hover_information": "```lean\nI : Type u_2\n```"}
+{"Type*": [[11, 31], [11, 36]], "hover_information": "The syntax `variable (X Y ... Z : Type*)` creates a new distinct implicit universe variable\n`> 0` for each variable in the sequence. "}
+{":": [[11, 38], [11, 59]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"T": [[11, 39], [11, 40]], "hover_information": "```lean\nT : I → Set (Set X)\n```"}
+{"I": [[11, 43], [11, 44]], "hover_information": "```lean\nI : Type u_2\n```"}
+{" → ": [[11, 43], [11, 58]], "hover_information": "```lean\nType (max u_1 u_2)\n```"}
+{"Set ": [[11, 47], [11, 58]], "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType u_1\n```"}
+{"Set ": [[11, 52], [11, 57]], "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType u_1\n```"}
+{"X": [[11, 56], [11, 57]], "hover_information": "```lean\nX : Type u_1\n```"}
+{":": [[11, 60], [11, 90]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"h": [[11, 61], [11, 62]], "hover_information": "```lean\nh : ∀ (i : I), is_topology X (T i)\n```"}
+{"∀ , ": [[11, 65], [11, 89]], "hover_information": "```lean\nProp\n```"}
+{"i": [[11, 67], [11, 68]], "hover_information": "```lean\ni : I\n```"}
+{"is_topology  ": [[11, 70], [11, 89]], "hover_information": "```lean\nis_topology.{u_1} (X : Type u_1) (T : Set (Set X)) : Prop\n``````lean\nProp\n```"}
+{"X": [[11, 82], [11, 83]], "hover_information": "```lean\nX : Type u_1\n```"}
+{"T ": [[11, 85], [11, 88]], "hover_information": "```lean\nT : I → Set (Set X)\n``````lean\nSet (Set X)\n```"}
+{"i": [[11, 87], [11, 88]], "hover_information": "```lean\ni : I\n```"}
+{"∃! , ": [[11, 93], [11, 191]], "hover_information": "```lean\nProp\n```\n***\n`∃! x : α, p x` means that there exists a unique `x` in `α` such that `p x`.\nThis is notation for `ExistsUnique (fun (x : α) ↦ p x)`.\n\nThis notation does not allow multiple binders like `∃! (x : α) (y : β), p x y`\nas a shorthand for `∃! (x : α), ∃! (y : β), p x y` since it is liable to be misunderstood.\nOften, the intended meaning is instead `∃! q : α × β, p q.1 q.2`.\n"}
+{"T'": [[11, 96], [11, 98]], "hover_information": "```lean\nT' : Set (Set X)\n```"}
+{"is_topology  ": [[11, 100], [11, 116]], "hover_information": "```lean\nis_topology.{u_1} (X : Type u_1) (T : Set (Set X)) : Prop\n``````lean\nProp\n```"}
+{" ∧ ": [[11, 100], [11, 191]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"X": [[11, 112], [11, 113]], "hover_information": "```lean\nX : Type u_1\n```"}
+{"T'": [[11, 114], [11, 116]], "hover_information": "```lean\nT' : Set (Set X)\n```"}
+{" ∧ ": [[11, 119], [11, 191]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"∀ , ": [[11, 120], [11, 133]], "hover_information": "```lean\nProp\n```"}
+{"i": [[11, 122], [11, 123]], "hover_information": "```lean\ni : I\n```"}
+{"T'": [[11, 125], [11, 127]], "hover_information": "```lean\nT' : Set (Set X)\n```"}
+{" ⊆ ": [[11, 125], [11, 133]], "hover_information": "```lean\nProp\n```\n***\nSubset relation: `a ⊆ b`  "}
+{"T ": [[11, 130], [11, 133]], "hover_information": "```lean\nT : I → Set (Set X)\n``````lean\nSet (Set X)\n```"}
+{"i": [[11, 132], [11, 133]], "hover_information": "```lean\ni : I\n```"}
+{"∀ , ": [[11, 137], [11, 191]], "hover_information": "```lean\nProp\n```"}
+{"T''": [[11, 139], [11, 142]], "hover_information": "```lean\nT'' : Set (Set X)\n```"}
+{"is_topology  ": [[11, 144], [11, 161]], "hover_information": "```lean\nis_topology.{u_1} (X : Type u_1) (T : Set (Set X)) : Prop\n``````lean\nProp\n```"}
+{" → ": [[11, 144], [11, 191]], "hover_information": "```lean\nProp\n```"}
+{"X": [[11, 156], [11, 157]], "hover_information": "```lean\nX : Type u_1\n```"}
+{"T''": [[11, 158], [11, 161]], "hover_information": "```lean\nT'' : Set (Set X)\n```"}
+{" → ": [[11, 164], [11, 191]], "hover_information": "```lean\nProp\n```"}
+{"∀ , ": [[11, 165], [11, 179]], "hover_information": "```lean\nProp\n```"}
+{"i": [[11, 167], [11, 168]], "hover_information": "```lean\ni : I\n```"}
+{"T''": [[11, 170], [11, 173]], "hover_information": "```lean\nT'' : Set (Set X)\n```"}
+{" ⊆ ": [[11, 170], [11, 179]], "hover_information": "```lean\nProp\n```\n***\nSubset relation: `a ⊆ b`  "}
+{"T ": [[11, 176], [11, 179]], "hover_information": "```lean\nT : I → Set (Set X)\n``````lean\nSet (Set X)\n```"}
+{"i": [[11, 178], [11, 179]], "hover_information": "```lean\ni : I\n```"}
+{"T'": [[11, 183], [11, 185]], "hover_information": "```lean\nT' : Set (Set X)\n```"}
+{" ⊆ ": [[11, 183], [11, 191]], "hover_information": "```lean\nProp\n```\n***\nSubset relation: `a ⊆ b`  "}
+{"T''": [[11, 188], [11, 191]], "hover_information": "```lean\nT'' : Set (Set X)\n```"}

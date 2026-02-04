@@ -1,0 +1,203 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\nopen Set Filter\nopen OrderDual (toDual)\nopen scoped Topology\n",
+        "formal_statement": "theorem isClosed_le_ext [TopologicalSpace α] [LinearOrder α] [OrderClosedTopology α] {f g : β → α} [TopologicalSpace β] : Continuous f → Continuous g → IsClosed {b : β | f b ≤ g b} := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> <SLOT> <SLOT> <SLOT> <SLOT> : <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "TopologicalSpace <SLOT>",
+                        "hover_information": "```lean\nTopologicalSpace.{u} (X : Type u) : Type u\n```\n***\nA topology on `X`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nType u_1\n```",
+                        "children": [
+                            {
+                                "formal_content": "α",
+                                "hover_information": "```lean\nα : Type u_1\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "LinearOrder <SLOT>",
+                        "hover_information": "```lean\nLinearOrder.{u} (α : Type u) : Type u\n```\n***\nA linear order is reflexive, transitive, antisymmetric and total relation `≤`.\nWe assume that every linear ordered type has decidable `(≤)`, `(<)`, and `(=)`. \n***\n*import Mathlib.Init.Order.Defs*```lean\nType u_1\n```",
+                        "children": [
+                            {
+                                "formal_content": "α",
+                                "hover_information": "```lean\nα : Type u_1\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "OrderClosedTopology <SLOT>",
+                        "hover_information": "```lean\nOrderClosedTopology.{u_1} (α : Type u_1) [TopologicalSpace α] [Preorder α] : Prop\n```\n***\nA topology on a set which is both a topological space and a preorder is _order-closed_ if the\nset of points `(x, y)` with `x ≤ y` is closed in the product space. We introduce this as a mixin.\nThis property is satisfied for the order topology on a linear order, but it can be satisfied more\ngenerally, and suffices to derive many interesting properties relating order and topology. \n***\n*import Mathlib.Topology.Order.OrderClosed*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "α",
+                                "hover_information": "```lean\nα : Type u_1\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "{<SLOT> <SLOT> : <SLOT>}",
+                "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n",
+                "children": [
+                    {
+                        "formal_content": "f",
+                        "hover_information": "```lean\nf : β → α\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "g",
+                        "hover_information": "```lean\ng : β → α\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> → <SLOT>",
+                        "hover_information": "```lean\nType (max u_1 u_2)\n```",
+                        "children": [
+                            {
+                                "formal_content": "β",
+                                "hover_information": "```lean\nβ : Type u_2\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "α",
+                                "hover_information": "```lean\nα : Type u_1\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "TopologicalSpace <SLOT>",
+                        "hover_information": "```lean\nTopologicalSpace.{u} (X : Type u) : Type u\n```\n***\nA topology on `X`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nType u_2\n```",
+                        "children": [
+                            {
+                                "formal_content": "β",
+                                "hover_information": "```lean\nβ : Type u_2\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> → <SLOT>",
+                "hover_information": "```lean\nProp\n```",
+                "children": [
+                    {
+                        "formal_content": "Continuous <SLOT>",
+                        "hover_information": "```lean\nContinuous.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] (f : X → Y) : Prop\n```\n***\nA function between topological spaces is continuous if the preimage\nof every open set is open. Registered as a structure to make sure it is not unfolded by Lean. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "f",
+                                "hover_information": "```lean\nf : β → α\n```",
+                                "children": []
+                            }
+                        ]
+                    },
+                    {
+                        "formal_content": "<SLOT> → <SLOT>",
+                        "hover_information": "```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "Continuous <SLOT>",
+                                "hover_information": "```lean\nContinuous.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] (f : X → Y) : Prop\n```\n***\nA function between topological spaces is continuous if the preimage\nof every open set is open. Registered as a structure to make sure it is not unfolded by Lean. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "g",
+                                        "hover_information": "```lean\ng : β → α\n```",
+                                        "children": []
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "IsClosed <SLOT>",
+                                "hover_information": "```lean\nIsClosed.{u} {X : Type u} [TopologicalSpace X] (s : Set X) : Prop\n```\n***\nA set is closed if its complement is open \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "{<SLOT> | <SLOT>}",
+                                        "hover_information": "```lean\nSet β\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "<SLOT> : <SLOT>",
+                                                "hover_information": "An extended binder has the form `x`, `x : ty`, or `x pred`\nwhere `pred` is a `binderPred` like `< 2`.\n",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "b",
+                                                        "hover_information": "```lean\nb : β\n```",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "β",
+                                                        "hover_information": "```lean\nβ : Type u_2\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "formal_content": "<SLOT> ≤ <SLOT>",
+                                                "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` ",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "f <SLOT>",
+                                                        "hover_information": "```lean\nf : β → α\n``````lean\nα\n```",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "b",
+                                                                "hover_information": "```lean\nb : β\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "formal_content": "g <SLOT>",
+                                                        "hover_information": "```lean\ng : β → α\n``````lean\nα\n```",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "b",
+                                                                "hover_information": "```lean\nb : β\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

@@ -1,0 +1,242 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\n\nopen Topology Filter Real Complex TopologicalSpace Finset\nopen scoped BigOperators\n\n",
+        "formal_statement": "theorem exercise_5_3 {g : ℝ → ℝ} (hg : Continuous g) (hg' : ∃ M : ℝ, ∀ x : ℝ, |deriv g x| ≤ M) : ∃ N, ∀ ε > 0, ε < N → Function.Injective (λ x : ℝ => x + ε * g x) := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> <SLOT> <SLOT> : <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "{<SLOT> : <SLOT>}",
+                "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n",
+                "children": [
+                    {
+                        "formal_content": "g",
+                        "hover_information": "```lean\ng : ℝ → ℝ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> → <SLOT>",
+                        "hover_information": "```lean\nType\n```",
+                        "children": [
+                            {
+                                "formal_content": "ℝ",
+                                "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "ℝ",
+                                "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hg",
+                        "hover_information": "```lean\nhg : Continuous g\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Continuous <SLOT>",
+                        "hover_information": "```lean\nContinuous.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] (f : X → Y) : Prop\n```\n***\nA function between topological spaces is continuous if the preimage\nof every open set is open. Registered as a structure to make sure it is not unfolded by Lean. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "g",
+                                "hover_information": "```lean\ng : ℝ → ℝ\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hg'",
+                        "hover_information": "```lean\nhg' : ∃ M, ∀ (x : ℝ), |deriv g x| ≤ M\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "∃ <SLOT> : <SLOT>, <SLOT>",
+                        "hover_information": "```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "M",
+                                "hover_information": "```lean\nM : ℝ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "ℝ",
+                                "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "∀ <SLOT> : <SLOT>, <SLOT>",
+                                "hover_information": "```lean\nProp\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "x",
+                                        "hover_information": "```lean\nx : ℝ\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "ℝ",
+                                        "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "<SLOT> ≤ <SLOT>",
+                                        "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` ",
+                                        "children": [
+                                            {
+                                                "formal_content": "|<SLOT>|",
+                                                "hover_information": "```lean\nℝ\n```\n***\n`abs a` is the absolute value of `a`",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "deriv <SLOT> <SLOT>",
+                                                        "hover_information": "```lean\nderiv.{u, v} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {F : Type v} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : 𝕜 → F)\n  (x : 𝕜) : F\n```\n***\nDerivative of `f` at the point `x`, if it exists.  Zero otherwise.\n\nIf the derivative exists (i.e., `∃ f', HasDerivAt f f' x`), then\n`f x' = f x + (x' - x) • deriv f x + o(x' - x)` where `x'` converges to `x`.\n\n***\n*import Mathlib.Analysis.Calculus.Deriv.Basic*```lean\nℝ\n```",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "g",
+                                                                "hover_information": "```lean\ng : ℝ → ℝ\n```",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "formal_content": "x",
+                                                                "hover_information": "```lean\nx : ℝ\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "formal_content": "M",
+                                                "hover_information": "```lean\nM : ℝ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "∃ <SLOT>, <SLOT>",
+                "hover_information": "```lean\nProp\n```",
+                "children": [
+                    {
+                        "formal_content": "N",
+                        "hover_information": "```lean\nN : ℝ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "∀ <SLOT> (> <SLOT>), <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\nThe notation `∀ x < 2, p x` is shorthand for `∀ x, x < 2 → p x`,\nand similarly for other binary operators.\n",
+                        "children": [
+                            {
+                                "formal_content": "ε",
+                                "hover_information": "```lean\nε : ℝ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "0",
+                                "hover_information": "```lean\n0 : ℝ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "<SLOT> → <SLOT>",
+                                "hover_information": "```lean\nProp\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "<SLOT> < <SLOT>",
+                                        "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` ",
+                                        "children": [
+                                            {
+                                                "formal_content": "ε",
+                                                "hover_information": "```lean\nε : ℝ\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "N",
+                                                "hover_information": "```lean\nN : ℝ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "Function.Injective <SLOT>",
+                                        "hover_information": "```lean\nFunction.Injective.{u₁, u₂} {α : Sort u₁} {β : Sort u₂} (f : α → β) : Prop\n```\n***\nA function `f : α → β` is called injective if `f x = f y` implies `x = y`. \n***\n*import Mathlib.Init.Function*```lean\nProp\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "λ <SLOT> : <SLOT> => <SLOT>",
+                                                "hover_information": "```lean\nℝ → ℝ\n```",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "x",
+                                                        "hover_information": "```lean\nx : ℝ\n```",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "ℝ",
+                                                        "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "<SLOT> + <SLOT>",
+                                                        "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "x",
+                                                                "hover_information": "```lean\nx : ℝ\n```",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "formal_content": "<SLOT> * <SLOT>",
+                                                                "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                                "children": [
+                                                                    {
+                                                                        "formal_content": "ε",
+                                                                        "hover_information": "```lean\nε : ℝ\n```",
+                                                                        "children": []
+                                                                    },
+                                                                    {
+                                                                        "formal_content": "g <SLOT>",
+                                                                        "hover_information": "```lean\ng : ℝ → ℝ\n``````lean\nℝ\n```",
+                                                                        "children": [
+                                                                            {
+                                                                                "formal_content": "x",
+                                                                                "hover_information": "```lean\nx : ℝ\n```",
+                                                                                "children": []
+                                                                            }
+                                                                        ]
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

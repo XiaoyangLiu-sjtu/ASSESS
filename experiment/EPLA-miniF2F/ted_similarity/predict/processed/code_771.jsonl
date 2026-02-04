@@ -1,0 +1,68 @@
+{":": [[8, 21], [8, 205]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"∃  : , ": [[8, 23], [8, 205]], "hover_information": "```lean\nProp\n```"}
+{"roots": [[8, 26], [8, 31]], "hover_information": "```lean\nroots : Finset ℝ\n```"}
+{"Finset ": [[8, 34], [8, 42]], "hover_information": "```lean\nFinset.{u_4} (α : Type u_4) : Type u_4\n```\n***\n`Finset α` is the type of finite sets of elements of `α`. It is implemented\nas a multiset (a list up to permutation) which has no duplicate elements. \n***\n*import Mathlib.Data.Finset.Basic*```lean\nType\n```"}
+{"ℝ": [[8, 41], [8, 42]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{" ∧ ": [[8, 45], [8, 205]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"∀   , ": [[8, 46], [8, 108]], "hover_information": "```lean\nProp\n```\n***\nThe notation `∀ x < 2, p x` is shorthand for `∀ x, x < 2 → p x`,\nand similarly for other binary operators.\n"}
+{"x": [[8, 48], [8, 49]], "hover_information": "```lean\nx : ℝ\n```"}
+{"∈": [[8, 50], [8, 57]], "hover_information": "Declare `∀ x ∈ y, ...` as syntax for `∀ x, x ∈ y → ...` and `∃ x ∈ y, ...` as syntax for\n`∃ x, x ∈ y ∧ ...` "}
+{"roots": [[8, 52], [8, 57]], "hover_information": "```lean\nroots : Finset ℝ\n```"}
+{"x": [[8, 59], [8, 60]], "hover_information": "```lean\nx : ℝ\n```"}
+{"^": [[8, 59], [8, 62]], "hover_information": "```lean\nℝ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[8, 59], [8, 69]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[8, 59], [8, 74]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" = ": [[8, 59], [8, 108]], "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n"}
+{"2": [[8, 61], [8, 62]], "hover_information": "```lean\n2 : ℕ\n```"}
+{"18": [[8, 65], [8, 67]], "hover_information": "```lean\n18 : ℝ\n```"}
+{"*": [[8, 65], [8, 69]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"x": [[8, 68], [8, 69]], "hover_information": "```lean\nx : ℝ\n```"}
+{"30": [[8, 72], [8, 74]], "hover_information": "```lean\n30 : ℝ\n```"}
+{"2": [[8, 77], [8, 78]], "hover_information": "```lean\n2 : ℝ\n```"}
+{" * ": [[8, 77], [8, 108]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"Real.sqrt ": [[8, 81], [8, 108]], "hover_information": "```lean\nReal.sqrt (x : ℝ) : ℝ\n```\n***\nThe square root of a real number. This returns 0 for negative inputs.\n\nThis has notation `√x`. Note that `√x⁻¹` is parsed as `√(x⁻¹)`. \n***\n*import Mathlib.Data.Real.Sqrt*```lean\nℝ\n```"}
+{"x": [[8, 92], [8, 93]], "hover_information": "```lean\nx : ℝ\n```"}
+{"^": [[8, 92], [8, 95]], "hover_information": "```lean\nℝ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[8, 92], [8, 102]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[8, 92], [8, 107]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"2": [[8, 94], [8, 95]], "hover_information": "```lean\n2 : ℕ\n```"}
+{"18": [[8, 98], [8, 100]], "hover_information": "```lean\n18 : ℝ\n```"}
+{"*": [[8, 98], [8, 102]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"x": [[8, 101], [8, 102]], "hover_information": "```lean\nx : ℝ\n```"}
+{"45": [[8, 105], [8, 107]], "hover_information": "```lean\n45 : ℝ\n```"}
+{" ∧ ": [[8, 112], [8, 205]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"∀  : , ": [[8, 113], [8, 183]], "hover_information": "```lean\nProp\n```"}
+{"x": [[8, 115], [8, 116]], "hover_information": "```lean\nx : ℝ\n```"}
+{"ℝ": [[8, 119], [8, 120]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{"x": [[8, 122], [8, 123]], "hover_information": "```lean\nx : ℝ\n```"}
+{"^": [[8, 122], [8, 125]], "hover_information": "```lean\nℝ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[8, 122], [8, 132]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[8, 122], [8, 137]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" = ": [[8, 122], [8, 171]], "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n"}
+{" → ": [[8, 122], [8, 183]], "hover_information": "```lean\nProp\n```"}
+{"2": [[8, 124], [8, 125]], "hover_information": "```lean\n2 : ℕ\n```"}
+{"18": [[8, 128], [8, 130]], "hover_information": "```lean\n18 : ℝ\n```"}
+{"*": [[8, 128], [8, 132]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"x": [[8, 131], [8, 132]], "hover_information": "```lean\nx : ℝ\n```"}
+{"30": [[8, 135], [8, 137]], "hover_information": "```lean\n30 : ℝ\n```"}
+{"2": [[8, 140], [8, 141]], "hover_information": "```lean\n2 : ℝ\n```"}
+{" * ": [[8, 140], [8, 171]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"Real.sqrt ": [[8, 144], [8, 171]], "hover_information": "```lean\nReal.sqrt (x : ℝ) : ℝ\n```\n***\nThe square root of a real number. This returns 0 for negative inputs.\n\nThis has notation `√x`. Note that `√x⁻¹` is parsed as `√(x⁻¹)`. \n***\n*import Mathlib.Data.Real.Sqrt*```lean\nℝ\n```"}
+{"x": [[8, 155], [8, 156]], "hover_information": "```lean\nx : ℝ\n```"}
+{"^": [[8, 155], [8, 158]], "hover_information": "```lean\nℝ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[8, 155], [8, 165]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[8, 155], [8, 170]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"2": [[8, 157], [8, 158]], "hover_information": "```lean\n2 : ℕ\n```"}
+{"18": [[8, 161], [8, 163]], "hover_information": "```lean\n18 : ℝ\n```"}
+{"*": [[8, 161], [8, 165]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"x": [[8, 164], [8, 165]], "hover_information": "```lean\nx : ℝ\n```"}
+{"45": [[8, 168], [8, 170]], "hover_information": "```lean\n45 : ℝ\n```"}
+{"x": [[8, 174], [8, 175]], "hover_information": "```lean\nx : ℝ\n```"}
+{" ∈ ": [[8, 174], [8, 183]], "hover_information": "```lean\nProp\n```\n***\nThe membership relation `a ∈ s : Prop` where `a : α`, `s : γ`. "}
+{"roots": [[8, 178], [8, 183]], "hover_information": "```lean\nroots : Finset ℝ\n```"}
+{"roots": [[8, 187], [8, 192]], "hover_information": "```lean\nroots : Finset ℝ\n```"}
+{". ": [[8, 187], [8, 200]], "hover_information": "```lean\nℝ\n```"}
+{" = ": [[8, 187], [8, 205]], "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n"}
+{"prod": [[8, 193], [8, 197]], "hover_information": "```lean\nFinset.prod.{u_4, u_3} {α : Type u_3} {β : Type u_4} [CommMonoid β] (s : Finset α) (f : α → β) : β\n```\n***\n`∏ x ∈ s, f x` is the product of `f x`\nas `x` ranges over the elements of the finite set `s`.\n\n***\n*import Mathlib.Algebra.BigOperators.Group.Finset*"}
+{"id": [[8, 198], [8, 200]], "hover_information": "```lean\nid.{u} {α : Sort u} (a : α) : α\n```\n***\nThe identity function. `id` takes an implicit argument `α : Sort u`\n(a type in any universe), and an argument `a : α`, and returns `a`.\n\nAlthough this may look like a useless function, one application of the identity\nfunction is to explicitly put a type on an expression. If `e` has type `T`,\nand `T'` is definitionally equal to `T`, then `@id T' e` typechecks, and Lean\nknows that this expression has type `T'` rather than `T`. This can make a\ndifference for typeclass inference, since `T` and `T'` may have different\ntypeclass instances on them. `show T' from e` is sugar for an `@id T' e`\nexpression.\n\n***\n*import Init.Prelude*"}
+{"20": [[8, 203], [8, 205]], "hover_information": "```lean\n20 : ℝ\n```"}

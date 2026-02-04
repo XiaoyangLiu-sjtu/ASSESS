@@ -1,0 +1,490 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\n\nopen Fintype Subgroup Set Polynomial Ideal\nopen scoped BigOperators\n\n",
+        "formal_statement": "theorem exercise_8_2_4 {R : Type*} [Ring R][NoZeroDivisors R] [CancelCommMonoidWithZero R] [GCDMonoid R] (h1 : ∀ a b : R, a ≠ 0 → b ≠ 0 → ∃ r s : R, gcd a b = r*a + s*b) (h2 : ∀ a : ℕ → R, (∀ i j : ℕ, i < j → a i ∣ a j) → ∃ N : ℕ, ∀ n ≥ N, ∃ u : R, IsUnit u ∧ a n = u * a N) : IsPrincipalIdealRing R := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> <SLOT><SLOT> <SLOT> <SLOT> <SLOT> <SLOT> : <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "{<SLOT> : <SLOT>}",
+                "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n",
+                "children": [
+                    {
+                        "formal_content": "R",
+                        "hover_information": "```lean\nR : Type u_1\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Type*",
+                        "hover_information": "The syntax `variable (X Y ... Z : Type*)` creates a new distinct implicit universe variable\n`> 0` for each variable in the sequence. ",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "Ring <SLOT>",
+                        "hover_information": "```lean\nRing.{u} (R : Type u) : Type u\n```\n***\nA `Ring` is a `Semiring` with negation making it an additive group. \n***\n*import Mathlib.Algebra.Ring.Defs*```lean\nType u_1\n```",
+                        "children": [
+                            {
+                                "formal_content": "R",
+                                "hover_information": "```lean\nR : Type u_1\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "NoZeroDivisors <SLOT>",
+                        "hover_information": "```lean\nNoZeroDivisors.{u_4} (M₀ : Type u_4) [Mul M₀] [Zero M₀] : Prop\n```\n***\nPredicate typeclass for expressing that `a * b = 0` implies `a = 0` or `b = 0`\nfor all `a` and `b` of type `G₀`. \n***\n*import Mathlib.Algebra.GroupWithZero.Defs*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "R",
+                                "hover_information": "```lean\nR : Type u_1\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "CancelCommMonoidWithZero <SLOT>",
+                        "hover_information": "```lean\nCancelCommMonoidWithZero.{u_4} (M₀ : Type u_4) : Type u_4\n```\n***\nA type `M` is a `CancelCommMonoidWithZero` if it is a commutative monoid with zero element,\n`0` is left and right absorbing,\n and left/right multiplication by a non-zero element is injective. \n***\n*import Mathlib.Algebra.GroupWithZero.Defs*```lean\nType u_1\n```",
+                        "children": [
+                            {
+                                "formal_content": "R",
+                                "hover_information": "```lean\nR : Type u_1\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "GCDMonoid <SLOT>",
+                        "hover_information": "```lean\nGCDMonoid.{u_2} (α : Type u_2) [CancelCommMonoidWithZero α] : Type u_2\n```\n***\nGCD monoid: a `CancelCommMonoidWithZero` with `gcd` (greatest common divisor) and\n`lcm` (least common multiple) operations, determined up to a unit. The type class focuses on `gcd`\nand we derive the corresponding `lcm` facts from `gcd`.\n\n***\n*import Mathlib.Algebra.GCDMonoid.Basic*```lean\nType u_1\n```",
+                        "children": [
+                            {
+                                "formal_content": "R",
+                                "hover_information": "```lean\nR : Type u_1\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "h1",
+                        "hover_information": "```lean\nh1 : ∀ (a b : R), a ≠ 0 → b ≠ 0 → ∃ r s, gcd a b = r * a + s * b\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "∀ <SLOT> <SLOT> : <SLOT>, <SLOT>",
+                        "hover_information": "```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "a",
+                                "hover_information": "```lean\na : R\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "b",
+                                "hover_information": "```lean\nb : R\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "R",
+                                "hover_information": "```lean\nR : Type u_1\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "<SLOT> → <SLOT>",
+                                "hover_information": "```lean\nProp\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "<SLOT> ≠ <SLOT>",
+                                        "hover_information": "```lean\nProp\n```\n***\n`a ≠ b`, or `Ne a b` is defined as `¬ (a = b)` or `a = b → False`,\nand asserts that `a` and `b` are not equal.\n",
+                                        "children": [
+                                            {
+                                                "formal_content": "a",
+                                                "hover_information": "```lean\na : R\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "0",
+                                                "hover_information": "```lean\n0 : R\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "<SLOT> → <SLOT>",
+                                        "hover_information": "```lean\nProp\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "<SLOT> ≠ <SLOT>",
+                                                "hover_information": "```lean\nProp\n```\n***\n`a ≠ b`, or `Ne a b` is defined as `¬ (a = b)` or `a = b → False`,\nand asserts that `a` and `b` are not equal.\n",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "b",
+                                                        "hover_information": "```lean\nb : R\n```",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "0",
+                                                        "hover_information": "```lean\n0 : R\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "formal_content": "∃ <SLOT> <SLOT> : <SLOT>, <SLOT>",
+                                                "hover_information": "```lean\nProp\n```",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "r",
+                                                        "hover_information": "```lean\nr : R\n```",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "s",
+                                                        "hover_information": "```lean\ns : R\n```",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "R",
+                                                        "hover_information": "```lean\nR : Type u_1\n```",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "<SLOT> = <SLOT>",
+                                                        "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "gcd <SLOT> <SLOT>",
+                                                                "hover_information": "```lean\nGCDMonoid.gcd.{u_2} {α : Type u_2} [CancelCommMonoidWithZero α] [self : GCDMonoid α] : α → α → α\n```\n***\nThe greatest common divisor between two elements. \n***\n*import Mathlib.Algebra.GCDMonoid.Basic*```lean\nR\n```",
+                                                                "children": [
+                                                                    {
+                                                                        "formal_content": "a",
+                                                                        "hover_information": "```lean\na : R\n```",
+                                                                        "children": []
+                                                                    },
+                                                                    {
+                                                                        "formal_content": "b",
+                                                                        "hover_information": "```lean\nb : R\n```",
+                                                                        "children": []
+                                                                    }
+                                                                ]
+                                                            },
+                                                            {
+                                                                "formal_content": "<SLOT> + <SLOT>",
+                                                                "hover_information": "```lean\nR\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                                "children": [
+                                                                    {
+                                                                        "formal_content": "<SLOT>*<SLOT>",
+                                                                        "hover_information": "```lean\nR\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                                        "children": [
+                                                                            {
+                                                                                "formal_content": "r",
+                                                                                "hover_information": "```lean\nr : R\n```",
+                                                                                "children": []
+                                                                            },
+                                                                            {
+                                                                                "formal_content": "a",
+                                                                                "hover_information": "```lean\na : R\n```",
+                                                                                "children": []
+                                                                            }
+                                                                        ]
+                                                                    },
+                                                                    {
+                                                                        "formal_content": "<SLOT>*<SLOT>",
+                                                                        "hover_information": "```lean\nR\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                                        "children": [
+                                                                            {
+                                                                                "formal_content": "s",
+                                                                                "hover_information": "```lean\ns : R\n```",
+                                                                                "children": []
+                                                                            },
+                                                                            {
+                                                                                "formal_content": "b",
+                                                                                "hover_information": "```lean\nb : R\n```",
+                                                                                "children": []
+                                                                            }
+                                                                        ]
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "h2",
+                        "hover_information": "```lean\nh2 : ∀ (a : ℕ → R), (∀ (i j : ℕ), i < j → a i ∣ a j) → ∃ N, ∀ n ≥ N, ∃ u, IsUnit u ∧ a n = u * a N\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "∀ <SLOT> : <SLOT>, <SLOT>",
+                        "hover_information": "```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "a",
+                                "hover_information": "```lean\na : ℕ → R\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "<SLOT> → <SLOT>",
+                                "hover_information": "```lean\nType u_1\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "ℕ",
+                                        "hover_information": "```lean\nNat : Type\n```\n***\nThe type of natural numbers, starting at zero. It is defined as an\ninductive type freely generated by \"zero is a natural number\" and\n\"the successor of a natural number is a natural number\".\n\nYou can prove a theorem `P n` about `n : Nat` by `induction n`, which will\nexpect a proof of the theorem for `P 0`, and a proof of `P (succ i)` assuming\na proof of `P i`. The same method also works to define functions by recursion\non natural numbers: induction and recursion are two expressions of the same\noperation from Lean's point of view.\n\n```\nopen Nat\nexample (n : Nat) : n < succ n := by\n  induction n with\n  | zero =>\n    show 0 < 1\n    decide\n  | succ i ih => -- ih : i < succ i\n    show succ i < succ (succ i)\n    exact Nat.succ_lt_succ ih\n```\n\nThis type is special-cased by both the kernel and the compiler:\n* The type of expressions contains \"`Nat` literals\" as a primitive constructor,\n  and the kernel knows how to reduce zero/succ expressions to nat literals.\n* If implemented naively, this type would represent a numeral `n` in unary as a\n  linked list with `n` links, which is horribly inefficient. Instead, the\n  runtime itself has a special representation for `Nat` which stores numbers up\n  to 2^63 directly and larger numbers use an arbitrary precision \"bignum\"\n  library (usually [GMP](https://gmplib.org/)).\n\n***\n*import Init.Prelude*",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "R",
+                                        "hover_information": "```lean\nR : Type u_1\n```",
+                                        "children": []
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "<SLOT> → <SLOT>",
+                                "hover_information": "```lean\nProp\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "∀ <SLOT> <SLOT> : <SLOT>, <SLOT>",
+                                        "hover_information": "```lean\nProp\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "i",
+                                                "hover_information": "```lean\ni : ℕ\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "j",
+                                                "hover_information": "```lean\nj : ℕ\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "ℕ",
+                                                "hover_information": "```lean\nNat : Type\n```\n***\nThe type of natural numbers, starting at zero. It is defined as an\ninductive type freely generated by \"zero is a natural number\" and\n\"the successor of a natural number is a natural number\".\n\nYou can prove a theorem `P n` about `n : Nat` by `induction n`, which will\nexpect a proof of the theorem for `P 0`, and a proof of `P (succ i)` assuming\na proof of `P i`. The same method also works to define functions by recursion\non natural numbers: induction and recursion are two expressions of the same\noperation from Lean's point of view.\n\n```\nopen Nat\nexample (n : Nat) : n < succ n := by\n  induction n with\n  | zero =>\n    show 0 < 1\n    decide\n  | succ i ih => -- ih : i < succ i\n    show succ i < succ (succ i)\n    exact Nat.succ_lt_succ ih\n```\n\nThis type is special-cased by both the kernel and the compiler:\n* The type of expressions contains \"`Nat` literals\" as a primitive constructor,\n  and the kernel knows how to reduce zero/succ expressions to nat literals.\n* If implemented naively, this type would represent a numeral `n` in unary as a\n  linked list with `n` links, which is horribly inefficient. Instead, the\n  runtime itself has a special representation for `Nat` which stores numbers up\n  to 2^63 directly and larger numbers use an arbitrary precision \"bignum\"\n  library (usually [GMP](https://gmplib.org/)).\n\n***\n*import Init.Prelude*",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "<SLOT> → <SLOT>",
+                                                "hover_information": "```lean\nProp\n```",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "<SLOT> < <SLOT>",
+                                                        "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` ",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "i",
+                                                                "hover_information": "```lean\ni : ℕ\n```",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "formal_content": "j",
+                                                                "hover_information": "```lean\nj : ℕ\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "formal_content": "<SLOT> ∣ <SLOT>",
+                                                        "hover_information": "```lean\nProp\n```\n***\nDivisibility. `a ∣ b` (typed as `\\|`) means that there is some `c` such that `b = a * c`. ",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "a <SLOT>",
+                                                                "hover_information": "```lean\na : ℕ → R\n``````lean\nR\n```",
+                                                                "children": [
+                                                                    {
+                                                                        "formal_content": "i",
+                                                                        "hover_information": "```lean\ni : ℕ\n```",
+                                                                        "children": []
+                                                                    }
+                                                                ]
+                                                            },
+                                                            {
+                                                                "formal_content": "a <SLOT>",
+                                                                "hover_information": "```lean\na : ℕ → R\n``````lean\nR\n```",
+                                                                "children": [
+                                                                    {
+                                                                        "formal_content": "j",
+                                                                        "hover_information": "```lean\nj : ℕ\n```",
+                                                                        "children": []
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "∃ <SLOT> : <SLOT>, <SLOT>",
+                                        "hover_information": "```lean\nProp\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "N",
+                                                "hover_information": "```lean\nN : ℕ\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "ℕ",
+                                                "hover_information": "```lean\nNat : Type\n```\n***\nThe type of natural numbers, starting at zero. It is defined as an\ninductive type freely generated by \"zero is a natural number\" and\n\"the successor of a natural number is a natural number\".\n\nYou can prove a theorem `P n` about `n : Nat` by `induction n`, which will\nexpect a proof of the theorem for `P 0`, and a proof of `P (succ i)` assuming\na proof of `P i`. The same method also works to define functions by recursion\non natural numbers: induction and recursion are two expressions of the same\noperation from Lean's point of view.\n\n```\nopen Nat\nexample (n : Nat) : n < succ n := by\n  induction n with\n  | zero =>\n    show 0 < 1\n    decide\n  | succ i ih => -- ih : i < succ i\n    show succ i < succ (succ i)\n    exact Nat.succ_lt_succ ih\n```\n\nThis type is special-cased by both the kernel and the compiler:\n* The type of expressions contains \"`Nat` literals\" as a primitive constructor,\n  and the kernel knows how to reduce zero/succ expressions to nat literals.\n* If implemented naively, this type would represent a numeral `n` in unary as a\n  linked list with `n` links, which is horribly inefficient. Instead, the\n  runtime itself has a special representation for `Nat` which stores numbers up\n  to 2^63 directly and larger numbers use an arbitrary precision \"bignum\"\n  library (usually [GMP](https://gmplib.org/)).\n\n***\n*import Init.Prelude*",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "∀ <SLOT> <SLOT>, <SLOT>",
+                                                "hover_information": "```lean\nProp\n```\n***\nThe notation `∀ x < 2, p x` is shorthand for `∀ x, x < 2 → p x`,\nand similarly for other binary operators.\n",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "n",
+                                                        "hover_information": "```lean\nn : ℕ\n```",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "≥ <SLOT>",
+                                                        "hover_information": "Declare `∃ x ≥ y, ...` as syntax for `∃ x, x ≥ y ∧ ...` ",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "N",
+                                                                "hover_information": "```lean\nN : ℕ\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "formal_content": "∃ <SLOT> : <SLOT>, <SLOT>",
+                                                        "hover_information": "```lean\nProp\n```",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "u",
+                                                                "hover_information": "```lean\nu : R\n```",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "formal_content": "R",
+                                                                "hover_information": "```lean\nR : Type u_1\n```",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "formal_content": "<SLOT> ∧ <SLOT>",
+                                                                "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n",
+                                                                "children": [
+                                                                    {
+                                                                        "formal_content": "IsUnit <SLOT>",
+                                                                        "hover_information": "```lean\nIsUnit.{u_1} {M : Type u_1} [Monoid M] (a : M) : Prop\n```\n***\nAn element `a : M` of a `Monoid` is a unit if it has a two-sided inverse.\nThe actual definition says that `a` is equal to some `u : Mˣ`, where\n`Mˣ` is a bundled version of `IsUnit`. \n***\n*import Mathlib.Algebra.Group.Units*```lean\nProp\n```",
+                                                                        "children": [
+                                                                            {
+                                                                                "formal_content": "u",
+                                                                                "hover_information": "```lean\nu : R\n```",
+                                                                                "children": []
+                                                                            }
+                                                                        ]
+                                                                    },
+                                                                    {
+                                                                        "formal_content": "<SLOT> = <SLOT>",
+                                                                        "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n",
+                                                                        "children": [
+                                                                            {
+                                                                                "formal_content": "a <SLOT>",
+                                                                                "hover_information": "```lean\na : ℕ → R\n``````lean\nR\n```",
+                                                                                "children": [
+                                                                                    {
+                                                                                        "formal_content": "n",
+                                                                                        "hover_information": "```lean\nn : ℕ\n```",
+                                                                                        "children": []
+                                                                                    }
+                                                                                ]
+                                                                            },
+                                                                            {
+                                                                                "formal_content": "<SLOT> * <SLOT>",
+                                                                                "hover_information": "```lean\nR\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                                                "children": [
+                                                                                    {
+                                                                                        "formal_content": "u",
+                                                                                        "hover_information": "```lean\nu : R\n```",
+                                                                                        "children": []
+                                                                                    },
+                                                                                    {
+                                                                                        "formal_content": "a <SLOT>",
+                                                                                        "hover_information": "```lean\na : ℕ → R\n``````lean\nR\n```",
+                                                                                        "children": [
+                                                                                            {
+                                                                                                "formal_content": "N",
+                                                                                                "hover_information": "```lean\nN : ℕ\n```",
+                                                                                                "children": []
+                                                                                            }
+                                                                                        ]
+                                                                                    }
+                                                                                ]
+                                                                            }
+                                                                        ]
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "IsPrincipalIdealRing <SLOT>",
+                "hover_information": "```lean\nIsPrincipalIdealRing.{u} (R : Type u) [Semiring R] : Prop\n```\n***\nA ring is a principal ideal ring if all (left) ideals are principal. \n***\n*import Mathlib.RingTheory.Ideal.Basic*```lean\nProp\n```",
+                "children": [
+                    {
+                        "formal_content": "R",
+                        "hover_information": "```lean\nR : Type u_1\n```",
+                        "children": []
+                    }
+                ]
+            }
+        ]
+    }
+]

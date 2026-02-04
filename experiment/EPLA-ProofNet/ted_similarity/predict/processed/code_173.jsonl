@@ -1,0 +1,52 @@
+{"{:}": [[2, 28], [2, 42]], "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n"}
+{":": [[2, 28], [2, 201]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"X": [[2, 29], [2, 30]], "hover_information": "```lean\nX : Type u_1\n```"}
+{"Y": [[2, 31], [2, 32]], "hover_information": "```lean\nY : Type u_2\n```"}
+{"Type _": [[2, 35], [2, 41]], "hover_information": "A type universe. `Type ≡ Type 0`, `Type u ≡ Sort (u + 1)`. "}
+{"[]": [[2, 43], [2, 58]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"MetricSpace ": [[2, 44], [2, 57]], "hover_information": "```lean\nMetricSpace.{u} (α : Type u) : Type u\n```\n***\nWe now define `MetricSpace`, extending `PseudoMetricSpace`. \n***\n*import Mathlib.Topology.MetricSpace.Basic*```lean\nType u_1\n```"}
+{"X": [[2, 56], [2, 57]], "hover_information": "```lean\nX : Type u_1\n```"}
+{"[]": [[2, 59], [2, 74]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"MetricSpace ": [[2, 60], [2, 73]], "hover_information": "```lean\nMetricSpace.{u} (α : Type u) : Type u\n```\n***\nWe now define `MetricSpace`, extending `PseudoMetricSpace`. \n***\n*import Mathlib.Topology.MetricSpace.Basic*```lean\nType u_2\n```"}
+{"Y": [[2, 72], [2, 73]], "hover_information": "```lean\nY : Type u_2\n```"}
+{":": [[2, 75], [2, 88]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"f": [[2, 76], [2, 77]], "hover_information": "```lean\nf : X → Y\n```"}
+{"g": [[2, 78], [2, 79]], "hover_information": "```lean\ng : X → Y\n```"}
+{"X": [[2, 82], [2, 83]], "hover_information": "```lean\nX : Type u_1\n```"}
+{" → ": [[2, 82], [2, 87]], "hover_information": "```lean\nType (max u_1 u_2)\n```"}
+{"Y": [[2, 86], [2, 87]], "hover_information": "```lean\nY : Type u_2\n```"}
+{":": [[2, 89], [2, 108]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hf": [[2, 90], [2, 92]], "hover_information": "```lean\nhf : Continuous f\n```"}
+{"Continuous ": [[2, 95], [2, 107]], "hover_information": "```lean\nContinuous.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] (f : X → Y) : Prop\n```\n***\nA function between topological spaces is continuous if the preimage\nof every open set is open. Registered as a structure to make sure it is not unfolded by Lean. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```"}
+{"f": [[2, 106], [2, 107]], "hover_information": "```lean\nf : X → Y\n```"}
+{":": [[2, 109], [2, 128]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hg": [[2, 110], [2, 112]], "hover_information": "```lean\nhg : Continuous g\n```"}
+{"Continuous ": [[2, 115], [2, 127]], "hover_information": "```lean\nContinuous.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] (f : X → Y) : Prop\n```\n***\nA function between topological spaces is continuous if the preimage\nof every open set is open. Registered as a structure to make sure it is not unfolded by Lean. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```"}
+{"g": [[2, 126], [2, 127]], "hover_information": "```lean\ng : X → Y\n```"}
+{":": [[2, 129], [2, 140]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"E": [[2, 130], [2, 131]], "hover_information": "```lean\nE : Set X\n```"}
+{"Set ": [[2, 134], [2, 139]], "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType u_1\n```"}
+{"X": [[2, 138], [2, 139]], "hover_information": "```lean\nX : Type u_1\n```"}
+{":": [[2, 141], [2, 155]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hE": [[2, 142], [2, 144]], "hover_information": "```lean\nhE : Dense E\n```"}
+{"Dense ": [[2, 147], [2, 154]], "hover_information": "```lean\nDense.{u} {X : Type u} [TopologicalSpace X] (s : Set X) : Prop\n```\n***\nA set is dense in a topological space if every point belongs to its closure. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```"}
+{"E": [[2, 153], [2, 154]], "hover_information": "```lean\nE : Set X\n```"}
+{":": [[2, 156], [2, 180]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"h": [[2, 157], [2, 158]], "hover_information": "```lean\nh : ∀ p ∈ E, g p = f p\n```"}
+{"∀   , ": [[2, 161], [2, 179]], "hover_information": "```lean\nProp\n```\n***\nThe notation `∀ x < 2, p x` is shorthand for `∀ x, x < 2 → p x`,\nand similarly for other binary operators.\n"}
+{"p": [[2, 163], [2, 164]], "hover_information": "```lean\np : X\n```"}
+{"∈": [[2, 165], [2, 168]], "hover_information": "Declare `∀ x ∈ y, ...` as syntax for `∀ x, x ∈ y → ...` and `∃ x ∈ y, ...` as syntax for\n`∃ x, x ∈ y ∧ ...` "}
+{"E": [[2, 167], [2, 168]], "hover_information": "```lean\nE : Set X\n```"}
+{"g ": [[2, 170], [2, 173]], "hover_information": "```lean\ng : X → Y\n``````lean\nY\n```"}
+{" = ": [[2, 170], [2, 179]], "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n"}
+{"p": [[2, 172], [2, 173]], "hover_information": "```lean\np : X\n```"}
+{"f ": [[2, 176], [2, 179]], "hover_information": "```lean\nf : X → Y\n``````lean\nY\n```"}
+{"p": [[2, 178], [2, 179]], "hover_information": "```lean\np : X\n```"}
+{"∀  : , ": [[2, 183], [2, 201]], "hover_information": "```lean\nProp\n```"}
+{"p": [[2, 185], [2, 186]], "hover_information": "```lean\np : X\n```"}
+{"X": [[2, 189], [2, 190]], "hover_information": "```lean\nX : Type u_1\n```"}
+{"g ": [[2, 192], [2, 195]], "hover_information": "```lean\ng : X → Y\n``````lean\nY\n```"}
+{" = ": [[2, 192], [2, 201]], "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n"}
+{"p": [[2, 194], [2, 195]], "hover_information": "```lean\np : X\n```"}
+{"f ": [[2, 198], [2, 201]], "hover_information": "```lean\nf : X → Y\n``````lean\nY\n```"}
+{"p": [[2, 200], [2, 201]], "hover_information": "```lean\np : X\n```"}

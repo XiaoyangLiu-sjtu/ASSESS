@@ -1,0 +1,74 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\nopen Filter Function TopologicalSpace Topology Set UniformSpace Uniformity\n",
+        "formal_statement": "theorem secondCountable_of_compact (K : Type*) [MetricSpace K] [CompactSpace K] : SecondCountableTopology K := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> <SLOT> <SLOT> : <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "K",
+                        "hover_information": "```lean\nK : Type u_1\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Type*",
+                        "hover_information": "The syntax `variable (X Y ... Z : Type*)` creates a new distinct implicit universe variable\n`> 0` for each variable in the sequence. ",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "MetricSpace <SLOT>",
+                        "hover_information": "```lean\nMetricSpace.{u} (α : Type u) : Type u\n```\n***\nWe now define `MetricSpace`, extending `PseudoMetricSpace`. \n***\n*import Mathlib.Topology.MetricSpace.Basic*```lean\nType u_1\n```",
+                        "children": [
+                            {
+                                "formal_content": "K",
+                                "hover_information": "```lean\nK : Type u_1\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "CompactSpace <SLOT>",
+                        "hover_information": "```lean\nCompactSpace.{u_1} (X : Type u_1) [TopologicalSpace X] : Prop\n```\n***\nType class for compact spaces. Separation is sometimes included in the definition, especially\nin the French literature, but we do not include it here. \n***\n*import Mathlib.Topology.Defs.Filter*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "K",
+                                "hover_information": "```lean\nK : Type u_1\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "SecondCountableTopology <SLOT>",
+                "hover_information": "```lean\nSecondCountableTopology.{u} (α : Type u) [t : TopologicalSpace α] : Prop\n```\n***\nA second-countable space is one with a countable basis. \n***\n*import Mathlib.Topology.Bases*```lean\nProp\n```",
+                "children": [
+                    {
+                        "formal_content": "K",
+                        "hover_information": "```lean\nK : Type u_1\n```",
+                        "children": []
+                    }
+                ]
+            }
+        ]
+    }
+]

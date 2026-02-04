@@ -1,0 +1,14 @@
+{":": [[2, 28], [2, 37]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{":": [[2, 28], [2, 57]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"x": [[2, 29], [2, 30]], "hover_information": "```lean\nx : ℤ\n```"}
+{"y": [[2, 31], [2, 32]], "hover_information": "```lean\ny : ℤ\n```"}
+{"ℤ": [[2, 35], [2, 36]], "hover_information": "```lean\nInt : Type\n```\n***\nThe type of integers. It is defined as an inductive type based on the\nnatural number type `Nat` featuring two constructors: \"a natural\nnumber is an integer\", and \"the negation of a successor of a natural\nnumber is an integer\". The former represents integers between `0`\n(inclusive) and `∞`, and the latter integers between `-∞` and `-1`\n(inclusive).\n\nThis type is special-cased by the compiler. The runtime has a special\nrepresentation for `Int` which stores \"small\" signed numbers directly,\nand larger numbers use an arbitrary precision \"bignum\" library\n(usually [GMP](https://gmplib.org/)). A \"small number\" is an integer\nthat can be encoded with 63 bits (31 bits on 32-bits architectures).\n\n***\n*import Init.Data.Int.Basic*"}
+{"x": [[2, 40], [2, 41]], "hover_information": "```lean\nx : ℤ\n```"}
+{" ^ ": [[2, 40], [2, 45]], "hover_information": "```lean\nℤ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{" ≠ ": [[2, 40], [2, 57]], "hover_information": "```lean\nProp\n```\n***\n`a ≠ b`, or `Ne a b` is defined as `¬ (a = b)` or `a = b → False`,\nand asserts that `a` and `b` are not equal.\n"}
+{"5": [[2, 44], [2, 45]], "hover_information": "```lean\n5 : ℕ\n```"}
+{"y": [[2, 48], [2, 49]], "hover_information": "```lean\ny : ℤ\n```"}
+{" ^ ": [[2, 48], [2, 53]], "hover_information": "```lean\nℤ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[2, 48], [2, 57]], "hover_information": "```lean\nℤ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"2": [[2, 52], [2, 53]], "hover_information": "```lean\n2 : ℕ\n```"}
+{"4": [[2, 56], [2, 57]], "hover_information": "```lean\n4 : ℤ\n```"}

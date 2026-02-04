@@ -1,0 +1,23 @@
+{"{:}": [[6, 23], [6, 34]], "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n"}
+{":": [[6, 23], [6, 91]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"α": [[6, 24], [6, 25]], "hover_information": "```lean\nα : Type u_1\n```"}
+{"Type*": [[6, 28], [6, 33]], "hover_information": "The syntax `variable (X Y ... Z : Type*)` creates a new distinct implicit universe variable\n`> 0` for each variable in the sequence. "}
+{":": [[6, 35], [6, 44]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"a": [[6, 36], [6, 37]], "hover_information": "```lean\na : ℝ\n```"}
+{"b": [[6, 38], [6, 39]], "hover_information": "```lean\nb : ℝ\n```"}
+{"ℝ": [[6, 42], [6, 43]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{":": [[6, 45], [6, 62]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"F": [[6, 46], [6, 47]], "hover_information": "```lean\nF : Set (ℝ → ℝ)\n```"}
+{"Set ": [[6, 50], [6, 61]], "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType\n```"}
+{"ℝ": [[6, 55], [6, 56]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{" → ": [[6, 55], [6, 60]], "hover_information": "```lean\nType\n```"}
+{"ℝ": [[6, 59], [6, 60]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{"∀  : , ": [[6, 66], [6, 91]], "hover_information": "```lean\nProp\n```"}
+{"x": [[6, 68], [6, 69]], "hover_information": "```lean\nx : ℝ\n```"}
+{"ℝ": [[6, 72], [6, 73]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{"∀   , ": [[6, 75], [6, 91]], "hover_information": "```lean\nProp\n```\n***\nThe notation `∀ x < 2, p x` is shorthand for `∀ x, x < 2 → p x`,\nand similarly for other binary operators.\n"}
+{"ε": [[6, 77], [6, 78]], "hover_information": "```lean\nε : ℕ\n```"}
+{">": [[6, 79], [6, 82]], "hover_information": "Declare `∃ x > y, ...` as syntax for `∃ x, x > y ∧ ...` "}
+{"0": [[6, 81], [6, 82]], "hover_information": "```lean\n0 : ℕ\n```"}
+{"∃   ": [[6, 84], [6, 91]], "hover_information": "```lean\nProp\n```\n***\nThe notation `∃ x < 2, p x` is shorthand for `∃ x, x < 2 ∧ p x`,\nand similarly for other binary operators.\n"}
+{"U": [[6, 86], [6, 87]], "hover_information": "```lean\nU : ?m.312 x ε\n```"}

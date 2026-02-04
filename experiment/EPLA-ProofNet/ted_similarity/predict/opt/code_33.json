@@ -1,0 +1,292 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\n",
+        "formal_statement": "theorem my_favorite_theorem {K V W : Type*} [Field K] [AddCommGroup V] [Module K V] [FiniteDimensional K V] [AddCommGroup W] [Module K W] (T : V →ₗ[K] W) : ∃ (U : Subspace K V), U ⊓ LinearMap.ker T = ⊥ ∧ LinearMap.range T = U.map T := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> <SLOT> <SLOT> <SLOT> <SLOT> <SLOT> <SLOT> <SLOT> : <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "{<SLOT> <SLOT> <SLOT> : <SLOT>}",
+                "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n",
+                "children": [
+                    {
+                        "formal_content": "K",
+                        "hover_information": "```lean\nK : Type u_1\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "V",
+                        "hover_information": "```lean\nV : Type u_2\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "W",
+                        "hover_information": "```lean\nW : Type u_3\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Type*",
+                        "hover_information": "The syntax `variable (X Y ... Z : Type*)` creates a new distinct implicit universe variable\n`> 0` for each variable in the sequence. ",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "Field <SLOT>",
+                        "hover_information": "```lean\nField.{u} (K : Type u) : Type u\n```\n***\nA `Field` is a `CommRing` with multiplicative inverses for nonzero elements.\n\nAn instance of `Field K` includes maps `ratCast : ℚ → K` and `qsmul : ℚ → K → K`.\nThose two fields are needed to implement the `DivisionRing K → Algebra ℚ K` instance since we need\nto control the specific definitions for some special cases of `K` (in particular `K = ℚ` itself).\nSee also note [forgetful inheritance].\n\nIf the field has positive characteristic `p`, our division by zero convention forces\n`ratCast (1 / p) = 1 / 0 = 0`. \n***\n*import Mathlib.Algebra.Field.Defs*```lean\nType u_1\n```",
+                        "children": [
+                            {
+                                "formal_content": "K",
+                                "hover_information": "```lean\nK : Type u_1\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "AddCommGroup <SLOT>",
+                        "hover_information": "```lean\nAddCommGroup.{u} (G : Type u) : Type u\n```\n***\nAn additive commutative group is an additive group with commutative `(+)`. \n***\n*import Mathlib.Algebra.Group.Defs*```lean\nType u_2\n```",
+                        "children": [
+                            {
+                                "formal_content": "V",
+                                "hover_information": "```lean\nV : Type u_2\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "Module <SLOT> <SLOT>",
+                        "hover_information": "```lean\nModule.{u, v} (R : Type u) (M : Type v) [Semiring R] [AddCommMonoid M] : Type (max u v)\n```\n***\nA module is a generalization of vector spaces to a scalar semiring.\nIt consists of a scalar semiring `R` and an additive monoid of \"vectors\" `M`,\nconnected by a \"scalar multiplication\" operation `r • x : M`\n(where `r : R` and `x : M`) with some natural associativity and\ndistributivity axioms similar to those on a ring. \n***\n*import Mathlib.Algebra.Module.Defs*```lean\nType (max u_1 u_2)\n```",
+                        "children": [
+                            {
+                                "formal_content": "K",
+                                "hover_information": "```lean\nK : Type u_1\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "V",
+                                "hover_information": "```lean\nV : Type u_2\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "FiniteDimensional <SLOT> <SLOT>",
+                        "hover_information": "```lean\nFiniteDimensional.{u_2, u_1} (K : Type u_1) (V : Type u_2) [DivisionRing K] [AddCommGroup V] [Module K V] : Prop\n```\n***\n`FiniteDimensional` vector spaces are defined to be finite modules.\nUse `FiniteDimensional.of_fintype_basis` to prove finite dimension from another definition. \n***\n*import Mathlib.LinearAlgebra.FiniteDimensional*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "K",
+                                "hover_information": "```lean\nK : Type u_1\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "V",
+                                "hover_information": "```lean\nV : Type u_2\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "AddCommGroup <SLOT>",
+                        "hover_information": "```lean\nAddCommGroup.{u} (G : Type u) : Type u\n```\n***\nAn additive commutative group is an additive group with commutative `(+)`. \n***\n*import Mathlib.Algebra.Group.Defs*```lean\nType u_3\n```",
+                        "children": [
+                            {
+                                "formal_content": "W",
+                                "hover_information": "```lean\nW : Type u_3\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "Module <SLOT> <SLOT>",
+                        "hover_information": "```lean\nModule.{u, v} (R : Type u) (M : Type v) [Semiring R] [AddCommMonoid M] : Type (max u v)\n```\n***\nA module is a generalization of vector spaces to a scalar semiring.\nIt consists of a scalar semiring `R` and an additive monoid of \"vectors\" `M`,\nconnected by a \"scalar multiplication\" operation `r • x : M`\n(where `r : R` and `x : M`) with some natural associativity and\ndistributivity axioms similar to those on a ring. \n***\n*import Mathlib.Algebra.Module.Defs*```lean\nType (max u_1 u_3)\n```",
+                        "children": [
+                            {
+                                "formal_content": "K",
+                                "hover_information": "```lean\nK : Type u_1\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "W",
+                                "hover_information": "```lean\nW : Type u_3\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "T",
+                        "hover_information": "```lean\nT : V →ₗ[K] W\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> →ₗ[<SLOT>] <SLOT>",
+                        "hover_information": "```lean\nType (max u_2 u_3)\n```\n***\n`M →ₗ[R] N` is the type of `R`-linear maps from `M` to `N`. ",
+                        "children": [
+                            {
+                                "formal_content": "V",
+                                "hover_information": "```lean\nV : Type u_2\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "K",
+                                "hover_information": "```lean\nK : Type u_1\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "W",
+                                "hover_information": "```lean\nW : Type u_3\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "∃ <SLOT> : <SLOT>, <SLOT>",
+                "hover_information": "```lean\nProp\n```",
+                "children": [
+                    {
+                        "formal_content": "U",
+                        "hover_information": "```lean\nU : Subspace K V\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Subspace <SLOT> <SLOT>",
+                        "hover_information": "```lean\nSubspace.{u, v} (R : Type u) (M : Type v) [DivisionRing R] [AddCommGroup M] [Module R M] : Type v\n```\n***\nSubspace of a vector space. Defined to equal `Submodule`. \n***\n*import Mathlib.Algebra.Module.Submodule.Basic*```lean\nType u_2\n```",
+                        "children": [
+                            {
+                                "formal_content": "K",
+                                "hover_information": "```lean\nK : Type u_1\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "V",
+                                "hover_information": "```lean\nV : Type u_2\n```",
+                                "children": []
+                            }
+                        ]
+                    },
+                    {
+                        "formal_content": "<SLOT> ∧ <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n",
+                        "children": [
+                            {
+                                "formal_content": "<SLOT> = <SLOT>",
+                                "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n",
+                                "children": [
+                                    {
+                                        "formal_content": "<SLOT> ⊓ <SLOT>",
+                                        "hover_information": "```lean\nSubspace K V\n```\n***\nGreatest lower bound (`\\glb` notation) ",
+                                        "children": [
+                                            {
+                                                "formal_content": "U",
+                                                "hover_information": "```lean\nU : Subspace K V\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "LinearMap.ker <SLOT>",
+                                                "hover_information": "```lean\nLinearMap.ker.{u_12, u_8, u_6, u_3, u_1} {R : Type u_1} {R₂ : Type u_3} {M : Type u_6} {M₂ : Type u_8} [Semiring R]\n  [Semiring R₂] [AddCommMonoid M] [AddCommMonoid M₂] [Module R M] [Module R₂ M₂] {τ₁₂ : R →+* R₂} {F : Type u_12}\n  [FunLike F M M₂] [SemilinearMapClass F τ₁₂ M M₂] (f : F) : Submodule R M\n```\n***\nThe kernel of a linear map `f : M → M₂` is defined to be `comap f ⊥`. This is equivalent to the\nset of `x : M` such that `f x = 0`. The kernel is a submodule of `M`. \n***\n*import Mathlib.Algebra.Module.Submodule.Ker*```lean\nSubmodule K V\n```",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "T",
+                                                        "hover_information": "```lean\nT : V →ₗ[K] W\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "⊥",
+                                        "hover_information": "```lean\n⊥ : Subspace K V\n```\n***\nThe bot (`⊥`, `\\bot`) element ",
+                                        "children": []
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "<SLOT> = <SLOT>",
+                                "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n",
+                                "children": [
+                                    {
+                                        "formal_content": "LinearMap.range <SLOT>",
+                                        "hover_information": "```lean\nLinearMap.range.{u_11, u_7, u_6, u_2, u_1} {R : Type u_1} {R₂ : Type u_2} {M : Type u_6} {M₂ : Type u_7} [Semiring R]\n  [Semiring R₂] [AddCommMonoid M] [AddCommMonoid M₂] [Module R M] [Module R₂ M₂] {τ₁₂ : R →+* R₂} {F : Type u_11}\n  [FunLike F M M₂] [SemilinearMapClass F τ₁₂ M M₂] [RingHomSurjective τ₁₂] (f : F) : Submodule R₂ M₂\n```\n***\nThe range of a linear map `f : M → M₂` is a submodule of `M₂`.\nSee Note [range copy pattern]. \n***\n*import Mathlib.Algebra.Module.Submodule.Range*```lean\nSubmodule K W\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "T",
+                                                "hover_information": "```lean\nT : V →ₗ[K] W\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "<SLOT>.<SLOT> <SLOT>",
+                                        "hover_information": "```lean\nSubmodule K W\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "U",
+                                                "hover_information": "```lean\nU : Subspace K V\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "map",
+                                                "hover_information": "```lean\nSubmodule.map.{u_9, u_7, u_5, u_3, u_1} {R : Type u_1} {R₂ : Type u_3} {M : Type u_5} {M₂ : Type u_7} [Semiring R]\n  [Semiring R₂] [AddCommMonoid M] [AddCommMonoid M₂] [Module R M] [Module R₂ M₂] {σ₁₂ : R →+* R₂}\n  [RingHomSurjective σ₁₂] {F : Type u_9} [FunLike F M M₂] [SemilinearMapClass F σ₁₂ M M₂] (f : F) (p : Submodule R M) :\n  Submodule R₂ M₂\n```\n***\nThe pushforward of a submodule `p ⊆ M` by `f : M → M₂` \n***\n*import Mathlib.Algebra.Module.Submodule.Map*",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "T",
+                                                "hover_information": "```lean\nT : V →ₗ[K] W\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

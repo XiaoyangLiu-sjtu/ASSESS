@@ -1,0 +1,20 @@
+{":": [[3, 26], [3, 33]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{":": [[3, 26], [3, 94]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"r": [[3, 27], [3, 28]], "hover_information": "```lean\nr : ℚ\n```"}
+{"ℚ": [[3, 31], [3, 32]], "hover_information": "```lean\nRat : Type\n```\n***\nRational numbers, implemented as a pair of integers `num / den` such that the\ndenominator is positive and the numerator and denominator are coprime.\n\n***\n*import Batteries.Data.Rat.Basic*"}
+{":": [[3, 34], [3, 41]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"x": [[3, 35], [3, 36]], "hover_information": "```lean\nx : ℝ\n```"}
+{"ℝ": [[3, 39], [3, 40]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{":": [[3, 42], [3, 60]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"h": [[3, 43], [3, 44]], "hover_information": "```lean\nh : Irrational x\n```"}
+{"Irrational ": [[3, 47], [3, 59]], "hover_information": "```lean\nIrrational (x : ℝ) : Prop\n```\n***\nA real number is irrational if it is not equal to any rational number. \n***\n*import Mathlib.Data.Real.Irrational*```lean\nProp\n```"}
+{"x": [[3, 58], [3, 59]], "hover_information": "```lean\nx : ℝ\n```"}
+{":": [[3, 61], [3, 73]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hr": [[3, 62], [3, 64]], "hover_information": "```lean\nhr : r ≠ 0\n```"}
+{"r": [[3, 67], [3, 68]], "hover_information": "```lean\nr : ℚ\n```"}
+{" ≠ ": [[3, 67], [3, 72]], "hover_information": "```lean\nProp\n```\n***\n`a ≠ b`, or `Ne a b` is defined as `¬ (a = b)` or `a = b → False`,\nand asserts that `a` and `b` are not equal.\n"}
+{"0": [[3, 71], [3, 72]], "hover_information": "```lean\n0 : ℚ\n```"}
+{"Irrational ": [[3, 76], [3, 94]], "hover_information": "```lean\nIrrational (x : ℝ) : Prop\n```\n***\nA real number is irrational if it is not equal to any rational number. \n***\n*import Mathlib.Data.Real.Irrational*```lean\nProp\n```"}
+{"r": [[3, 88], [3, 89]], "hover_information": "```lean\nr : ℚ\n```"}
+{" * ": [[3, 88], [3, 93]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"x": [[3, 92], [3, 93]], "hover_information": "```lean\nx : ℝ\n```"}

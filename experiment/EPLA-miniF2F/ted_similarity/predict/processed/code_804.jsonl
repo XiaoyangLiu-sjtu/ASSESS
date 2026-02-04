@@ -1,0 +1,124 @@
+{":": [[8, 21], [8, 51]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{":": [[8, 21], [8, 327]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"A": [[8, 22], [8, 23]], "hover_information": "```lean\nA : Matrix (Fin 3) (Fin 3) ℝ\n```"}
+{"Matrix   ": [[8, 26], [8, 50]], "hover_information": "```lean\nMatrix.{u, u', v} (m : Type u) (n : Type u') (α : Type v) : Type (max u u' v)\n```\n***\n`Matrix m n R` is the type of matrices with entries in `R`, whose rows are indexed by `m`\nand whose columns are indexed by `n`. \n***\n*import Mathlib.Data.Matrix.Basic*```lean\nType\n```"}
+{"Fin ": [[8, 34], [8, 39]], "hover_information": "```lean\nFin (n : ℕ) : Type\n```\n***\n`Fin n` is a natural number `i` with the constraint that `0 ≤ i < n`.\nIt is the \"canonical type with `n` elements\".\n\n***\n*import Init.Prelude*```lean\nType\n```"}
+{"3": [[8, 38], [8, 39]], "hover_information": "```lean\n3 : ℕ\n```"}
+{"Fin ": [[8, 42], [8, 47]], "hover_information": "```lean\nFin (n : ℕ) : Type\n```\n***\n`Fin n` is a natural number `i` with the constraint that `0 ≤ i < n`.\nIt is the \"canonical type with `n` elements\".\n\n***\n*import Init.Prelude*```lean\nType\n```"}
+{"3": [[8, 46], [8, 47]], "hover_information": "```lean\n3 : ℕ\n```"}
+{"ℝ": [[8, 49], [8, 50]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{":": [[8, 52], [8, 100]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"h_diag_pos": [[8, 53], [8, 63]], "hover_information": "```lean\nh_diag_pos : 0 < A 0 0 ∧ 0 < A 1 1 ∧ 0 < A 2 2\n```"}
+{"0": [[8, 66], [8, 67]], "hover_information": "```lean\n0 : ℝ\n```"}
+{" < ": [[8, 66], [8, 75]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{" ∧ ": [[8, 66], [8, 99]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"A  ": [[8, 70], [8, 75]], "hover_information": "```lean\nA : Matrix (Fin 3) (Fin 3) ℝ\n``````lean\nℝ\n```"}
+{"0": [[8, 72], [8, 73]], "hover_information": "```lean\n0 : Fin 3\n```"}
+{"0": [[8, 74], [8, 75]], "hover_information": "```lean\n0 : Fin 3\n```"}
+{"0": [[8, 78], [8, 79]], "hover_information": "```lean\n0 : ℝ\n```"}
+{" < ": [[8, 78], [8, 87]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{" ∧ ": [[8, 78], [8, 99]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"A  ": [[8, 82], [8, 87]], "hover_information": "```lean\nA : Matrix (Fin 3) (Fin 3) ℝ\n``````lean\nℝ\n```"}
+{"1": [[8, 84], [8, 85]], "hover_information": "```lean\n1 : Fin 3\n```"}
+{"1": [[8, 86], [8, 87]], "hover_information": "```lean\n1 : Fin 3\n```"}
+{"0": [[8, 90], [8, 91]], "hover_information": "```lean\n0 : ℝ\n```"}
+{" < ": [[8, 90], [8, 99]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{"A  ": [[8, 94], [8, 99]], "hover_information": "```lean\nA : Matrix (Fin 3) (Fin 3) ℝ\n``````lean\nℝ\n```"}
+{"2": [[8, 96], [8, 97]], "hover_information": "```lean\n2 : Fin 3\n```"}
+{"2": [[8, 98], [8, 99]], "hover_information": "```lean\n2 : Fin 3\n```"}
+{":": [[8, 101], [8, 189]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"h_off_diag_neg": [[8, 102], [8, 116]], "hover_information": "```lean\nh_off_diag_neg : A 0 1 < 0 ∧ A 0 2 < 0 ∧ A 1 0 < 0 ∧ A 1 2 < 0 ∧ A 2 0 < 0 ∧ A 2 1 < 0\n```"}
+{"A  ": [[8, 119], [8, 124]], "hover_information": "```lean\nA : Matrix (Fin 3) (Fin 3) ℝ\n``````lean\nℝ\n```"}
+{" < ": [[8, 119], [8, 128]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{" ∧ ": [[8, 119], [8, 188]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"0": [[8, 121], [8, 122]], "hover_information": "```lean\n0 : Fin 3\n```"}
+{"1": [[8, 123], [8, 124]], "hover_information": "```lean\n1 : Fin 3\n```"}
+{"0": [[8, 127], [8, 128]], "hover_information": "```lean\n0 : ℝ\n```"}
+{"A  ": [[8, 131], [8, 136]], "hover_information": "```lean\nA : Matrix (Fin 3) (Fin 3) ℝ\n``````lean\nℝ\n```"}
+{" < ": [[8, 131], [8, 140]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{" ∧ ": [[8, 131], [8, 188]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"0": [[8, 133], [8, 134]], "hover_information": "```lean\n0 : Fin 3\n```"}
+{"2": [[8, 135], [8, 136]], "hover_information": "```lean\n2 : Fin 3\n```"}
+{"0": [[8, 139], [8, 140]], "hover_information": "```lean\n0 : ℝ\n```"}
+{"A  ": [[8, 143], [8, 148]], "hover_information": "```lean\nA : Matrix (Fin 3) (Fin 3) ℝ\n``````lean\nℝ\n```"}
+{" < ": [[8, 143], [8, 152]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{" ∧ ": [[8, 143], [8, 188]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"1": [[8, 145], [8, 146]], "hover_information": "```lean\n1 : Fin 3\n```"}
+{"0": [[8, 147], [8, 148]], "hover_information": "```lean\n0 : Fin 3\n```"}
+{"0": [[8, 151], [8, 152]], "hover_information": "```lean\n0 : ℝ\n```"}
+{"A  ": [[8, 155], [8, 160]], "hover_information": "```lean\nA : Matrix (Fin 3) (Fin 3) ℝ\n``````lean\nℝ\n```"}
+{" < ": [[8, 155], [8, 164]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{" ∧ ": [[8, 155], [8, 188]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"1": [[8, 157], [8, 158]], "hover_information": "```lean\n1 : Fin 3\n```"}
+{"2": [[8, 159], [8, 160]], "hover_information": "```lean\n2 : Fin 3\n```"}
+{"0": [[8, 163], [8, 164]], "hover_information": "```lean\n0 : ℝ\n```"}
+{"A  ": [[8, 167], [8, 172]], "hover_information": "```lean\nA : Matrix (Fin 3) (Fin 3) ℝ\n``````lean\nℝ\n```"}
+{" < ": [[8, 167], [8, 176]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{" ∧ ": [[8, 167], [8, 188]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"2": [[8, 169], [8, 170]], "hover_information": "```lean\n2 : Fin 3\n```"}
+{"0": [[8, 171], [8, 172]], "hover_information": "```lean\n0 : Fin 3\n```"}
+{"0": [[8, 175], [8, 176]], "hover_information": "```lean\n0 : ℝ\n```"}
+{"A  ": [[8, 179], [8, 184]], "hover_information": "```lean\nA : Matrix (Fin 3) (Fin 3) ℝ\n``````lean\nℝ\n```"}
+{" < ": [[8, 179], [8, 188]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{"2": [[8, 181], [8, 182]], "hover_information": "```lean\n2 : Fin 3\n```"}
+{"1": [[8, 183], [8, 184]], "hover_information": "```lean\n1 : Fin 3\n```"}
+{"0": [[8, 187], [8, 188]], "hover_information": "```lean\n0 : ℝ\n```"}
+{":": [[8, 190], [8, 285]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"h_row_pos": [[8, 191], [8, 200]], "hover_information": "```lean\nh_row_pos : 0 < A 0 0 + A 0 1 + A 0 2 ∧ 0 < A 1 0 + A 1 1 + A 1 2 ∧ 0 < A 2 0 + A 2 1 + A 2 2\n```"}
+{"0": [[8, 203], [8, 204]], "hover_information": "```lean\n0 : ℝ\n```"}
+{" < ": [[8, 203], [8, 228]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{" ∧ ": [[8, 203], [8, 284]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"A  ": [[8, 207], [8, 212]], "hover_information": "```lean\nA : Matrix (Fin 3) (Fin 3) ℝ\n``````lean\nℝ\n```"}
+{" + ": [[8, 207], [8, 220]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[8, 207], [8, 228]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"0": [[8, 209], [8, 210]], "hover_information": "```lean\n0 : Fin 3\n```"}
+{"0": [[8, 211], [8, 212]], "hover_information": "```lean\n0 : Fin 3\n```"}
+{"A  ": [[8, 215], [8, 220]], "hover_information": "```lean\nA : Matrix (Fin 3) (Fin 3) ℝ\n``````lean\nℝ\n```"}
+{"0": [[8, 217], [8, 218]], "hover_information": "```lean\n0 : Fin 3\n```"}
+{"1": [[8, 219], [8, 220]], "hover_information": "```lean\n1 : Fin 3\n```"}
+{"A  ": [[8, 223], [8, 228]], "hover_information": "```lean\nA : Matrix (Fin 3) (Fin 3) ℝ\n``````lean\nℝ\n```"}
+{"0": [[8, 225], [8, 226]], "hover_information": "```lean\n0 : Fin 3\n```"}
+{"2": [[8, 227], [8, 228]], "hover_information": "```lean\n2 : Fin 3\n```"}
+{"0": [[8, 231], [8, 232]], "hover_information": "```lean\n0 : ℝ\n```"}
+{" < ": [[8, 231], [8, 256]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{" ∧ ": [[8, 231], [8, 284]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"A  ": [[8, 235], [8, 240]], "hover_information": "```lean\nA : Matrix (Fin 3) (Fin 3) ℝ\n``````lean\nℝ\n```"}
+{" + ": [[8, 235], [8, 248]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[8, 235], [8, 256]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"1": [[8, 237], [8, 238]], "hover_information": "```lean\n1 : Fin 3\n```"}
+{"0": [[8, 239], [8, 240]], "hover_information": "```lean\n0 : Fin 3\n```"}
+{"A  ": [[8, 243], [8, 248]], "hover_information": "```lean\nA : Matrix (Fin 3) (Fin 3) ℝ\n``````lean\nℝ\n```"}
+{"1": [[8, 245], [8, 246]], "hover_information": "```lean\n1 : Fin 3\n```"}
+{"1": [[8, 247], [8, 248]], "hover_information": "```lean\n1 : Fin 3\n```"}
+{"A  ": [[8, 251], [8, 256]], "hover_information": "```lean\nA : Matrix (Fin 3) (Fin 3) ℝ\n``````lean\nℝ\n```"}
+{"1": [[8, 253], [8, 254]], "hover_information": "```lean\n1 : Fin 3\n```"}
+{"2": [[8, 255], [8, 256]], "hover_information": "```lean\n2 : Fin 3\n```"}
+{"0": [[8, 259], [8, 260]], "hover_information": "```lean\n0 : ℝ\n```"}
+{" < ": [[8, 259], [8, 284]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{"A  ": [[8, 263], [8, 268]], "hover_information": "```lean\nA : Matrix (Fin 3) (Fin 3) ℝ\n``````lean\nℝ\n```"}
+{" + ": [[8, 263], [8, 276]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[8, 263], [8, 284]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"2": [[8, 265], [8, 266]], "hover_information": "```lean\n2 : Fin 3\n```"}
+{"0": [[8, 267], [8, 268]], "hover_information": "```lean\n0 : Fin 3\n```"}
+{"A  ": [[8, 271], [8, 276]], "hover_information": "```lean\nA : Matrix (Fin 3) (Fin 3) ℝ\n``````lean\nℝ\n```"}
+{"2": [[8, 273], [8, 274]], "hover_information": "```lean\n2 : Fin 3\n```"}
+{"1": [[8, 275], [8, 276]], "hover_information": "```lean\n1 : Fin 3\n```"}
+{"A  ": [[8, 279], [8, 284]], "hover_information": "```lean\nA : Matrix (Fin 3) (Fin 3) ℝ\n``````lean\nℝ\n```"}
+{"2": [[8, 281], [8, 282]], "hover_information": "```lean\n2 : Fin 3\n```"}
+{"2": [[8, 283], [8, 284]], "hover_information": "```lean\n2 : Fin 3\n```"}
+{"∀  : , ": [[8, 288], [8, 327]], "hover_information": "```lean\nProp\n```"}
+{"x": [[8, 290], [8, 291]], "hover_information": "```lean\nx : Fin 3 → ℝ\n```"}
+{"Fin ": [[8, 294], [8, 299]], "hover_information": "```lean\nFin (n : ℕ) : Type\n```\n***\n`Fin n` is a natural number `i` with the constraint that `0 ≤ i < n`.\nIt is the \"canonical type with `n` elements\".\n\n***\n*import Init.Prelude*```lean\nType\n```"}
+{" → ": [[8, 294], [8, 303]], "hover_information": "```lean\nType\n```"}
+{"3": [[8, 298], [8, 299]], "hover_information": "```lean\n3 : ℕ\n```"}
+{"ℝ": [[8, 302], [8, 303]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{"A": [[8, 305], [8, 306]], "hover_information": "```lean\nA : Matrix (Fin 3) (Fin 3) ℝ\n```"}
+{". ": [[8, 305], [8, 315]], "hover_information": "```lean\nFin 3 → ℝ\n```"}
+{" = ": [[8, 305], [8, 319]], "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n"}
+{" → ": [[8, 305], [8, 327]], "hover_information": "```lean\nProp\n```"}
+{"mulVec": [[8, 307], [8, 313]], "hover_information": "```lean\nMatrix.mulVec.{u_3, u_2, v} {m : Type u_2} {n : Type u_3} {α : Type v} [NonUnitalNonAssocSemiring α] [Fintype n]\n  (M : Matrix m n α) (v : n → α) : m → α\n```\n***\n`M *ᵥ v` (notation for `mulVec M v`) is the matrix-vector product of matrix `M` and vector `v`,\nwhere `v` is seen as a column vector.\nPut another way, `M *ᵥ v` is the vector whose entries are those of `M * col v` (see `col_mulVec`).\n\nThe notation has precedence 73, which comes immediately before ` ⬝ᵥ ` for `Matrix.dotProduct`,\nso that `A *ᵥ v ⬝ᵥ B *ᵥ w` is parsed as `(A *ᵥ v) ⬝ᵥ (B *ᵥ w)`.\n\n***\n*import Mathlib.Data.Matrix.Basic*"}
+{"x": [[8, 314], [8, 315]], "hover_information": "```lean\nx : Fin 3 → ℝ\n```"}
+{"0": [[8, 318], [8, 319]], "hover_information": "```lean\n0 : Fin 3 → ℝ\n```"}
+{"x": [[8, 322], [8, 323]], "hover_information": "```lean\nx : Fin 3 → ℝ\n```"}
+{" = ": [[8, 322], [8, 327]], "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n"}
+{"0": [[8, 326], [8, 327]], "hover_information": "```lean\n0 : Fin 3 → ℝ\n```"}

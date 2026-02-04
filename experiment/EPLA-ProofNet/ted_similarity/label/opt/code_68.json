@@ -1,0 +1,73 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\n\nopen Topology Filter Real Complex TopologicalSpace Finset\nopen scoped BigOperators\n\n",
+        "formal_statement": "theorem exercise_1_8 : ¬ ∃ (r : ℂ → ℂ → Prop), IsLinearOrder ℂ r := by sorry"
+    },
+    {
+        "formal_content": ": <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "¬ <SLOT>",
+                "hover_information": "```lean\nProp\n```\n***\n`Not p`, or `¬p`, is the negation of `p`. It is defined to be `p → False`,\nso if your goal is `¬p` you can use `intro h` to turn the goal into\n`h : p ⊢ False`, and if you have `hn : ¬p` and `h : p` then `hn h : False`\nand `(hn h).elim` will prove anything.\nFor more information: [Propositional Logic](https://lean-lang.org/theorem_proving_in_lean4/propositions_and_proofs.html#propositional-logic)\n",
+                "children": [
+                    {
+                        "formal_content": "∃ <SLOT> : <SLOT>, <SLOT>",
+                        "hover_information": "```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "r",
+                                "hover_information": "```lean\nr : ℂ → ℂ → Prop\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "<SLOT> → <SLOT>",
+                                "hover_information": "```lean\nType\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "ℂ",
+                                        "hover_information": "```lean\nComplex : Type\n```\n***\nComplex numbers consist of two `Real`s: a real part `re` and an imaginary part `im`. \n***\n*import Mathlib.Data.Complex.Basic*",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "<SLOT> → <SLOT>",
+                                        "hover_information": "```lean\nType\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "ℂ",
+                                                "hover_information": "```lean\nComplex : Type\n```\n***\nComplex numbers consist of two `Real`s: a real part `re` and an imaginary part `im`. \n***\n*import Mathlib.Data.Complex.Basic*",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "Prop",
+                                                "hover_information": "The universe of propositions. `Prop ≡ Sort 0`. ",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "IsLinearOrder <SLOT> <SLOT>",
+                                "hover_information": "```lean\nIsLinearOrder.{u} (α : Sort u) (r : α → α → Prop) : Prop\n```\n***\n`IsLinearOrder X r` means that the binary relation `r` on `X` is a linear order, that is,\n`IsPartialOrder X r` and `IsTotal X r`. \n***\n*import Mathlib.Init.Algebra.Classes*```lean\nProp\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "ℂ",
+                                        "hover_information": "```lean\nComplex : Type\n```\n***\nComplex numbers consist of two `Real`s: a real part `re` and an imaginary part `im`. \n***\n*import Mathlib.Data.Complex.Basic*",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "r",
+                                        "hover_information": "```lean\nr : ℂ → ℂ → Prop\n```",
+                                        "children": []
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

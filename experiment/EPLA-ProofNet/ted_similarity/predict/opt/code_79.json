@@ -1,0 +1,252 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\nopen Set Filter TopologicalSpace Bornology\nopen scoped ENNReal NNReal Uniformity Topology\nopen Lean Meta Qq Function\nopen Metric\n",
+        "formal_statement": "theorem funext_of_dense_extracted [PseudoMetricSpace X] [PseudoMetricSpace Y] {f g : X → Y} {E : Set X} : Dense E → Continuous f → Continuous g → (∀ p ∈ E, g p = f p) → ∀ (x : X), g x = f x := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> <SLOT> <SLOT> <SLOT> : <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "PseudoMetricSpace <SLOT>",
+                        "hover_information": "```lean\nPseudoMetricSpace.{u} (α : Type u) : Type u\n```\n***\nPseudo metric and Metric spaces\n\nA pseudo metric space is endowed with a distance for which the requirement `d(x,y)=0 → x = y` might\nnot hold. A metric space is a pseudo metric space such that `d(x,y)=0 → x = y`.\nEach pseudo metric space induces a canonical `UniformSpace` and hence a canonical\n`TopologicalSpace` This is enforced in the type class definition, by extending the `UniformSpace`\nstructure. When instantiating a `PseudoMetricSpace` structure, the uniformity fields are not\nnecessary, they will be filled in by default. In the same way, each (pseudo) metric space induces a\n(pseudo) emetric space structure. It is included in the structure, but filled in by default.\n\n***\n*import Mathlib.Topology.MetricSpace.PseudoMetric*```lean\nType u_1\n```",
+                        "children": [
+                            {
+                                "formal_content": "X",
+                                "hover_information": "```lean\nX : Type u_1\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "PseudoMetricSpace <SLOT>",
+                        "hover_information": "```lean\nPseudoMetricSpace.{u} (α : Type u) : Type u\n```\n***\nPseudo metric and Metric spaces\n\nA pseudo metric space is endowed with a distance for which the requirement `d(x,y)=0 → x = y` might\nnot hold. A metric space is a pseudo metric space such that `d(x,y)=0 → x = y`.\nEach pseudo metric space induces a canonical `UniformSpace` and hence a canonical\n`TopologicalSpace` This is enforced in the type class definition, by extending the `UniformSpace`\nstructure. When instantiating a `PseudoMetricSpace` structure, the uniformity fields are not\nnecessary, they will be filled in by default. In the same way, each (pseudo) metric space induces a\n(pseudo) emetric space structure. It is included in the structure, but filled in by default.\n\n***\n*import Mathlib.Topology.MetricSpace.PseudoMetric*```lean\nType u_2\n```",
+                        "children": [
+                            {
+                                "formal_content": "Y",
+                                "hover_information": "```lean\nY : Type u_2\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "{<SLOT> <SLOT> : <SLOT>}",
+                "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n",
+                "children": [
+                    {
+                        "formal_content": "f",
+                        "hover_information": "```lean\nf : X → Y\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "g",
+                        "hover_information": "```lean\ng : X → Y\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> → <SLOT>",
+                        "hover_information": "```lean\nType (max u_1 u_2)\n```",
+                        "children": [
+                            {
+                                "formal_content": "X",
+                                "hover_information": "```lean\nX : Type u_1\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "Y",
+                                "hover_information": "```lean\nY : Type u_2\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "{<SLOT> : <SLOT>}",
+                "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n",
+                "children": [
+                    {
+                        "formal_content": "E",
+                        "hover_information": "```lean\nE : Set X\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Set <SLOT>",
+                        "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType u_1\n```",
+                        "children": [
+                            {
+                                "formal_content": "X",
+                                "hover_information": "```lean\nX : Type u_1\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> → <SLOT>",
+                "hover_information": "```lean\nProp\n```",
+                "children": [
+                    {
+                        "formal_content": "Dense <SLOT>",
+                        "hover_information": "```lean\nDense.{u} {X : Type u} [TopologicalSpace X] (s : Set X) : Prop\n```\n***\nA set is dense in a topological space if every point belongs to its closure. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "E",
+                                "hover_information": "```lean\nE : Set X\n```",
+                                "children": []
+                            }
+                        ]
+                    },
+                    {
+                        "formal_content": "<SLOT> → <SLOT>",
+                        "hover_information": "```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "Continuous <SLOT>",
+                                "hover_information": "```lean\nContinuous.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] (f : X → Y) : Prop\n```\n***\nA function between topological spaces is continuous if the preimage\nof every open set is open. Registered as a structure to make sure it is not unfolded by Lean. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "f",
+                                        "hover_information": "```lean\nf : X → Y\n```",
+                                        "children": []
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "<SLOT> → <SLOT>",
+                                "hover_information": "```lean\nProp\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "Continuous <SLOT>",
+                                        "hover_information": "```lean\nContinuous.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] (f : X → Y) : Prop\n```\n***\nA function between topological spaces is continuous if the preimage\nof every open set is open. Registered as a structure to make sure it is not unfolded by Lean. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "g",
+                                                "hover_information": "```lean\ng : X → Y\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "<SLOT> → <SLOT>",
+                                        "hover_information": "```lean\nProp\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "∀ <SLOT> <SLOT>, <SLOT>",
+                                                "hover_information": "```lean\nProp\n```\n***\nThe notation `∀ x < 2, p x` is shorthand for `∀ x, x < 2 → p x`,\nand similarly for other binary operators.\n",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "p",
+                                                        "hover_information": "```lean\np : X\n```",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "∈ <SLOT>",
+                                                        "hover_information": "Declare `∀ x ∈ y, ...` as syntax for `∀ x, x ∈ y → ...` and `∃ x ∈ y, ...` as syntax for\n`∃ x, x ∈ y ∧ ...` ",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "E",
+                                                                "hover_information": "```lean\nE : Set X\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "formal_content": "<SLOT> = <SLOT>",
+                                                        "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "g <SLOT>",
+                                                                "hover_information": "```lean\ng : X → Y\n``````lean\nY\n```",
+                                                                "children": [
+                                                                    {
+                                                                        "formal_content": "p",
+                                                                        "hover_information": "```lean\np : X\n```",
+                                                                        "children": []
+                                                                    }
+                                                                ]
+                                                            },
+                                                            {
+                                                                "formal_content": "f <SLOT>",
+                                                                "hover_information": "```lean\nf : X → Y\n``````lean\nY\n```",
+                                                                "children": [
+                                                                    {
+                                                                        "formal_content": "p",
+                                                                        "hover_information": "```lean\np : X\n```",
+                                                                        "children": []
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "formal_content": "∀ (<SLOT> : <SLOT>), <SLOT>",
+                                                "hover_information": "```lean\nProp\n```",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "x",
+                                                        "hover_information": "```lean\nx : X\n```",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "X",
+                                                        "hover_information": "```lean\nX : Type u_1\n```",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "<SLOT> = <SLOT>",
+                                                        "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "g <SLOT>",
+                                                                "hover_information": "```lean\ng : X → Y\n``````lean\nY\n```",
+                                                                "children": [
+                                                                    {
+                                                                        "formal_content": "x",
+                                                                        "hover_information": "```lean\nx : X\n```",
+                                                                        "children": []
+                                                                    }
+                                                                ]
+                                                            },
+                                                            {
+                                                                "formal_content": "f <SLOT>",
+                                                                "hover_information": "```lean\nf : X → Y\n``````lean\nY\n```",
+                                                                "children": [
+                                                                    {
+                                                                        "formal_content": "x",
+                                                                        "hover_information": "```lean\nx : X\n```",
+                                                                        "children": []
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

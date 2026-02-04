@@ -1,0 +1,196 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib",
+        "formal_statement": "theorem my_favorite_theorem {ι : Type _} {X : ι → Type _} [∀ i, TopologicalSpace (X i)] (h : Nonempty (∀ i, X i)) (h_normal : NormalSpace (∀ i, X i)) : ∀ i, NormalSpace (X i) := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> <SLOT> <SLOT> <SLOT> <SLOT> : <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "{<SLOT> : <SLOT>}",
+                "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n",
+                "children": [
+                    {
+                        "formal_content": "ι",
+                        "hover_information": "```lean\nι : Type u_1\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Type _",
+                        "hover_information": "A type universe. `Type ≡ Type 0`, `Type u ≡ Sort (u + 1)`. ",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "formal_content": "{<SLOT> : <SLOT>}",
+                "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n",
+                "children": [
+                    {
+                        "formal_content": "X",
+                        "hover_information": "```lean\nX : ι → Type u_2\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> → <SLOT>",
+                        "hover_information": "```lean\nType (max (u_2 + 1) u_1)\n```",
+                        "children": [
+                            {
+                                "formal_content": "ι",
+                                "hover_information": "```lean\nι : Type u_1\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "Type _",
+                                "hover_information": "A type universe. `Type ≡ Type 0`, `Type u ≡ Sort (u + 1)`. ",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "∀ <SLOT>, <SLOT>",
+                        "hover_information": "```lean\nType (max u_2 u_1)\n```",
+                        "children": [
+                            {
+                                "formal_content": "i",
+                                "hover_information": "```lean\ni : ι\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "TopologicalSpace <SLOT>",
+                                "hover_information": "```lean\nTopologicalSpace.{u} (X : Type u) : Type u\n```\n***\nA topology on `X`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nType u_2\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "X <SLOT>",
+                                        "hover_information": "```lean\nX : ι → Type u_2\n``````lean\nType u_2\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "i",
+                                                "hover_information": "```lean\ni : ι\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "h",
+                        "hover_information": "```lean\nh : Nonempty ((i : ι) → X i)\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Nonempty <SLOT>",
+                        "hover_information": "```lean\nNonempty.{u} (α : Sort u) : Prop\n```\n***\n`Nonempty α` is a typeclass that says that `α` is not an empty type,\nthat is, there exists an element in the type. It differs from `Inhabited α`\nin that `Nonempty α` is a `Prop`, which means that it does not actually carry\nan element of `α`, only a proof that *there exists* such an element.\nGiven `Nonempty α`, you can construct an element of `α` *nonconstructively*\nusing `Classical.choice`.\n\n***\n*import Init.Prelude*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "∀ <SLOT>, <SLOT>",
+                                "hover_information": "```lean\nType (max u_1 u_2)\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "i",
+                                        "hover_information": "```lean\ni : ι\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "X <SLOT>",
+                                        "hover_information": "```lean\nX : ι → Type u_2\n``````lean\nType u_2\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "i",
+                                                "hover_information": "```lean\ni : ι\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "h_normal",
+                        "hover_information": "```lean\nh_normal : NormalSpace ((i : ι) → X i)\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "NormalSpace <SLOT>",
+                        "hover_information": "```lean\nNormalSpace.{u} (X : Type u) [TopologicalSpace X] : Prop\n```\n***\nA topological space is said to be a *normal space* if any two disjoint closed sets\nhave disjoint open neighborhoods. \n***\n*import Mathlib.Topology.Separation*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "∀ <SLOT>, <SLOT>",
+                                "hover_information": "```lean\nType (max u_1 u_2)\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "i",
+                                        "hover_information": "```lean\ni : ι\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "X <SLOT>",
+                                        "hover_information": "```lean\nX : ι → Type u_2\n``````lean\nType u_2\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "i",
+                                                "hover_information": "```lean\ni : ι\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "∀ <SLOT>, <SLOT>",
+                "hover_information": "```lean\nProp\n```",
+                "children": [
+                    {
+                        "formal_content": "i",
+                        "hover_information": "```lean\ni : ι\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "NormalSpace <SLOT>",
+                        "hover_information": "```lean\nNormalSpace.{u} (X : Type u) [TopologicalSpace X] : Prop\n```\n***\nA topological space is said to be a *normal space* if any two disjoint closed sets\nhave disjoint open neighborhoods. \n***\n*import Mathlib.Topology.Separation*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "X <SLOT>",
+                                "hover_information": "```lean\nX : ι → Type u_2\n``````lean\nType u_2\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "i",
+                                        "hover_information": "```lean\ni : ι\n```",
+                                        "children": []
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

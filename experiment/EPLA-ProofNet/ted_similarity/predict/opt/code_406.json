@@ -1,0 +1,116 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\nimport Aesop\n\nset_option maxHeartbeats 0\n\nopen BigOperators Real Nat Topology Rat\n\n",
+        "formal_statement": "theorem test_problem : Filter.Tendsto (fun N => ∑ n in (Finset.range (N + 1)).filter Squarefree, (1 : ℝ) / n) Filter.atTop Filter.atTop := by sorry"
+    },
+    {
+        "formal_content": ": <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "Filter.Tendsto <SLOT> <SLOT> <SLOT>",
+                "hover_information": "```lean\nFilter.Tendsto.{u, v} {α : Type u} {β : Type v} (f : α → β) (l₁ : Filter α) (l₂ : Filter β) : Prop\n```\n***\n`Filter.Tendsto` is the generic \"limit of a function\" predicate.\n`Tendsto f l₁ l₂` asserts that for every `l₂` neighborhood `a`,\nthe `f`-preimage of `a` is an `l₁` neighborhood. \n***\n*import Mathlib.Order.Filter.Basic*```lean\nProp\n```",
+                "children": [
+                    {
+                        "formal_content": "fun <SLOT> => <SLOT>",
+                        "hover_information": "```lean\nℕ → ℝ\n```",
+                        "children": [
+                            {
+                                "formal_content": "N",
+                                "hover_information": "```lean\nN : ℕ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "∑ <SLOT> in <SLOT>, <SLOT>",
+                                "hover_information": "```lean\nℝ\n```\n***\n(Deprecated, use `∑ x ∈ s, f x`)\n`∑ x in s, f x` is notation for `Finset.sum s f`. It is the sum of `f x`,\nwhere `x` ranges over the finite set `s`. ",
+                                "children": [
+                                    {
+                                        "formal_content": "n",
+                                        "hover_information": "```lean\nn : ℕ\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "<SLOT>.<SLOT> <SLOT>",
+                                        "hover_information": "The *extended field notation* `e.f` is roughly short for `T.f e` where `T` is the type of `e`.\nMore precisely,\n* if `e` is of a function type, `e.f` is translated to `Function.f (p := e)`\n  where `p` is the first explicit parameter of function type\n* if `e` is of a named type `T ...` and there is a declaration `T.f` (possibly from `export`),\n  `e.f` is translated to `T.f (p := e)` where `p` is the first explicit parameter of type `T ...`\n* otherwise, if `e` is of a structure type,\n  the above is repeated for every base type of the structure.\n\nThe field index notation `e.i`, where `i` is a positive number,\nis short for accessing the `i`-th field (1-indexed) of `e` if it is of a structure type. ```lean\nFinset ℕ\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "Finset.range <SLOT>",
+                                                "hover_information": "```lean\nFinset.range (n : ℕ) : Finset ℕ\n```\n***\n`range n` is the set of natural numbers less than `n`. \n***\n*import Mathlib.Data.Finset.Basic*```lean\nFinset ℕ\n```",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "<SLOT> + <SLOT>",
+                                                        "hover_information": "```lean\nℕ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "N",
+                                                                "hover_information": "```lean\nN : ℕ\n```",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "formal_content": "1",
+                                                                "hover_information": "```lean\n1 : ℕ\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "formal_content": "filter",
+                                                "hover_information": "```lean\nFinset.filter.{u_1} {α : Type u_1} (p : α → Prop) [DecidablePred p] (s : Finset α) : Finset α\n```\n***\n`Finset.filter p s` is the set of elements of `s` that satisfy `p`.\n\nFor example, one can use `s.filter (· ∈ t)` to get the intersection of `s` with `t : Set α`\nas a `Finset α` (when a `DecidablePred (· ∈ t)` instance is available). \n***\n*import Mathlib.Data.Finset.Basic*",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "Squarefree",
+                                                "hover_information": "```lean\nSquarefree.{u_1} {R : Type u_1} [Monoid R] (r : R) : Prop\n```\n***\nAn element of a monoid is squarefree if the only squares that\ndivide it are the squares of units. \n***\n*import Mathlib.Algebra.Squarefree.Basic*",
+                                                "children": []
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "<SLOT> / <SLOT>",
+                                        "hover_information": "```lean\nℝ\n```\n***\n`a / b` computes the result of dividing `a` by `b`.\nThe meaning of this notation is type-dependent.\n* For most types like `Nat`, `Int`, `Rat`, `Real`, `a / 0` is defined to be `0`.\n* For `Nat`, `a / b` rounds downwards.\n* For `Int`, `a / b` rounds downwards if `b` is positive or upwards if `b` is negative.\n  It is implemented as `Int.ediv`, the unique function satisfiying\n  `a % b + b * (a / b) = a` and `0 ≤ a % b < natAbs b` for `b ≠ 0`.\n  Other rounding conventions are available using the functions\n  `Int.fdiv` (floor rounding) and `Int.div` (truncation rounding).\n* For `Float`, `a / 0` follows the IEEE 754 semantics for division,\n  usually resulting in `inf` or `nan`. ",
+                                        "children": [
+                                            {
+                                                "formal_content": "<SLOT> : <SLOT>",
+                                                "hover_information": "```lean\n1 : ℝ\n```\n***\nType ascription notation: `(0 : Int)` instructs Lean to process `0` as a value of type `Int`.\nAn empty type ascription `(e :)` elaborates `e` without the expected type.\nThis is occasionally useful when Lean's heuristics for filling arguments from the expected type\ndo not yield the right result.\n",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "1",
+                                                        "hover_information": "```lean\n1 : ℝ\n```",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "ℝ",
+                                                        "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "formal_content": "n",
+                                                "hover_information": "```lean\nn : ℕ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "formal_content": "Filter.atTop",
+                        "hover_information": "```lean\nFilter.atTop.{u_3} {α : Type u_3} [Preorder α] : Filter α\n```\n***\n`atTop` is the filter representing the limit `→ ∞` on an ordered set.\nIt is generated by the collection of up-sets `{b | a ≤ b}`.\n(The preorder need not have a top element for this to be well defined,\nand indeed is trivial when a top element exists.) \n***\n*import Mathlib.Order.Filter.AtTopBot*",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Filter.atTop",
+                        "hover_information": "```lean\nFilter.atTop.{u_3} {α : Type u_3} [Preorder α] : Filter α\n```\n***\n`atTop` is the filter representing the limit `→ ∞` on an ordered set.\nIt is generated by the collection of up-sets `{b | a ≤ b}`.\n(The preorder need not have a top element for this to be well defined,\nand indeed is trivial when a top element exists.) \n***\n*import Mathlib.Order.Filter.AtTopBot*",
+                        "children": []
+                    }
+                ]
+            }
+        ]
+    }
+]

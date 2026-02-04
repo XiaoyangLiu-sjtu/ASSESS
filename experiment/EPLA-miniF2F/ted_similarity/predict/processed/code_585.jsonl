@@ -1,0 +1,41 @@
+{":": [[2, 28], [2, 35]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{":": [[2, 28], [2, 133]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"p": [[2, 29], [2, 30]], "hover_information": "```lean\np : ℝ\n```"}
+{"ℝ": [[2, 33], [2, 34]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{":": [[2, 36], [2, 57]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hp": [[2, 37], [2, 39]], "hover_information": "```lean\nhp : 0 < p ∧ p < 15\n```"}
+{"0": [[2, 42], [2, 43]], "hover_information": "```lean\n0 : ℝ\n```"}
+{" < ": [[2, 42], [2, 47]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{" ∧ ": [[2, 42], [2, 56]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"p": [[2, 46], [2, 47]], "hover_information": "```lean\np : ℝ\n```"}
+{"p": [[2, 50], [2, 51]], "hover_information": "```lean\np : ℝ\n```"}
+{" < ": [[2, 50], [2, 56]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{"15": [[2, 54], [2, 56]], "hover_information": "```lean\n15 : ℝ\n```"}
+{"∀   , ": [[2, 60], [2, 133]], "hover_information": "```lean\nProp\n```\n***\nThe notation `∀ x < 2, p x` is shorthand for `∀ x, x < 2 → p x`,\nand similarly for other binary operators.\n"}
+{"x": [[2, 62], [2, 63]], "hover_information": "```lean\nx : ℝ\n```"}
+{"∈": [[2, 64], [2, 78]], "hover_information": "Declare `∀ x ∈ y, ...` as syntax for `∀ x, x ∈ y → ...` and `∃ x ∈ y, ...` as syntax for\n`∃ x, x ∈ y ∧ ...` "}
+{"Set.Icc  ": [[2, 66], [2, 78]], "hover_information": "```lean\nSet.Icc.{u_1} {α : Type u_1} [Preorder α] (a b : α) : Set α\n```\n***\nLeft-closed right-closed interval \n***\n*import Mathlib.Order.Interval.Set.Basic*```lean\nSet ℝ\n```"}
+{"p": [[2, 74], [2, 75]], "hover_information": "```lean\np : ℝ\n```"}
+{"15": [[2, 76], [2, 78]], "hover_information": "```lean\n15 : ℝ\n```"}
+{" ": [[2, 80], [2, 128]], "hover_information": "```lean\nℝ → ℝ\n```\n***\nParentheses, used for grouping expressions (e.g., `a * (b + c)`).\nCan also be used for creating simple functions when combined with `·`. Here are some examples:\n  - `(· + 1)` is shorthand for `fun x => x + 1`\n  - `(· + ·)` is shorthand for `fun x y => x + y`\n  - `(f · a b)` is shorthand for `fun x => f x a b`\n  - `(h (· + 1) ·)` is shorthand for `fun x => h (fun y => y + 1) x`\n  - also applies to other parentheses-like notations such as `(·, 1)`\n```lean\nℝ\n```"}
+{" ≥ ": [[2, 80], [2, 133]], "hover_information": "```lean\nProp\n```\n***\n`a ≥ b` is an abbreviation for `b ≤ a`. "}
+{"fun  => ": [[2, 81], [2, 125]], "hover_information": "```lean\nℝ → ℝ\n```"}
+{"x": [[2, 85], [2, 86]], "hover_information": "```lean\nx : ℝ\n```"}
+{"||": [[2, 90], [2, 97]], "hover_information": "```lean\nℝ\n```\n***\n`abs a` is the absolute value of `a`"}
+{" + ": [[2, 90], [2, 108]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[2, 90], [2, 125]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"x": [[2, 91], [2, 92]], "hover_information": "```lean\nx : ℝ\n```"}
+{" - ": [[2, 91], [2, 96]], "hover_information": "```lean\nℝ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. "}
+{"p": [[2, 95], [2, 96]], "hover_information": "```lean\np : ℝ\n```"}
+{"||": [[2, 100], [2, 108]], "hover_information": "```lean\nℝ\n```\n***\n`abs a` is the absolute value of `a`"}
+{"x": [[2, 101], [2, 102]], "hover_information": "```lean\nx : ℝ\n```"}
+{" - ": [[2, 101], [2, 107]], "hover_information": "```lean\nℝ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. "}
+{"15": [[2, 105], [2, 107]], "hover_information": "```lean\n15 : ℝ\n```"}
+{"||": [[2, 111], [2, 125]], "hover_information": "```lean\nℝ\n```\n***\n`abs a` is the absolute value of `a`"}
+{"x": [[2, 112], [2, 113]], "hover_information": "```lean\nx : ℝ\n```"}
+{" - ": [[2, 112], [2, 124]], "hover_information": "```lean\nℝ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. "}
+{"p": [[2, 117], [2, 118]], "hover_information": "```lean\np : ℝ\n```"}
+{" + ": [[2, 117], [2, 123]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"15": [[2, 121], [2, 123]], "hover_information": "```lean\n15 : ℝ\n```"}
+{"x": [[2, 127], [2, 128]], "hover_information": "```lean\nx : ℝ\n```"}
+{"15": [[2, 131], [2, 133]], "hover_information": "```lean\n15 : ℝ\n```"}

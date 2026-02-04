@@ -1,0 +1,687 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\nimport Aesop\n\nset_option maxHeartbeats 0\n\nopen BigOperators Real Nat Topology Rat\n\n",
+        "formal_statement": "theorem test_problem (A : Matrix (Fin 3) (Fin 3) ℝ) (h_diag_pos : 0 < A 0 0 ∧ 0 < A 1 1 ∧ 0 < A 2 2) (h_off_diag_neg : A 0 1 < 0 ∧ A 0 2 < 0 ∧ A 1 0 < 0 ∧ A 1 2 < 0 ∧ A 2 0 < 0 ∧ A 2 1 < 0) (h_row_pos : 0 < A 0 0 + A 0 1 + A 0 2 ∧ 0 < A 1 0 + A 1 1 + A 1 2 ∧ 0 < A 2 0 + A 2 1 + A 2 2) : ∀ x : Fin 3 → ℝ, A.mulVec x = 0 → x = 0 := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> <SLOT> <SLOT> <SLOT> : <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "A",
+                        "hover_information": "```lean\nA : Matrix (Fin 3) (Fin 3) ℝ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Matrix <SLOT> <SLOT> <SLOT>",
+                        "hover_information": "```lean\nMatrix.{u, u', v} (m : Type u) (n : Type u') (α : Type v) : Type (max u u' v)\n```\n***\n`Matrix m n R` is the type of matrices with entries in `R`, whose rows are indexed by `m`\nand whose columns are indexed by `n`. \n***\n*import Mathlib.Data.Matrix.Basic*```lean\nType\n```",
+                        "children": [
+                            {
+                                "formal_content": "Fin <SLOT>",
+                                "hover_information": "```lean\nFin (n : ℕ) : Type\n```\n***\n`Fin n` is a natural number `i` with the constraint that `0 ≤ i < n`.\nIt is the \"canonical type with `n` elements\".\n\n***\n*import Init.Prelude*```lean\nType\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "3",
+                                        "hover_information": "```lean\n3 : ℕ\n```",
+                                        "children": []
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "Fin <SLOT>",
+                                "hover_information": "```lean\nFin (n : ℕ) : Type\n```\n***\n`Fin n` is a natural number `i` with the constraint that `0 ≤ i < n`.\nIt is the \"canonical type with `n` elements\".\n\n***\n*import Init.Prelude*```lean\nType\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "3",
+                                        "hover_information": "```lean\n3 : ℕ\n```",
+                                        "children": []
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "ℝ",
+                                "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "h_diag_pos",
+                        "hover_information": "```lean\nh_diag_pos : 0 < A 0 0 ∧ 0 < A 1 1 ∧ 0 < A 2 2\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> ∧ <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n",
+                        "children": [
+                            {
+                                "formal_content": "<SLOT> < <SLOT>",
+                                "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` ",
+                                "children": [
+                                    {
+                                        "formal_content": "0",
+                                        "hover_information": "```lean\n0 : ℝ\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "A <SLOT> <SLOT>",
+                                        "hover_information": "```lean\nA : Matrix (Fin 3) (Fin 3) ℝ\n``````lean\nℝ\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "0",
+                                                "hover_information": "```lean\n0 : Fin 3\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "0",
+                                                "hover_information": "```lean\n0 : Fin 3\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "<SLOT> ∧ <SLOT>",
+                                "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n",
+                                "children": [
+                                    {
+                                        "formal_content": "<SLOT> < <SLOT>",
+                                        "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` ",
+                                        "children": [
+                                            {
+                                                "formal_content": "0",
+                                                "hover_information": "```lean\n0 : ℝ\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "A <SLOT> <SLOT>",
+                                                "hover_information": "```lean\nA : Matrix (Fin 3) (Fin 3) ℝ\n``````lean\nℝ\n```",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "1",
+                                                        "hover_information": "```lean\n1 : Fin 3\n```",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "1",
+                                                        "hover_information": "```lean\n1 : Fin 3\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "<SLOT> < <SLOT>",
+                                        "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` ",
+                                        "children": [
+                                            {
+                                                "formal_content": "0",
+                                                "hover_information": "```lean\n0 : ℝ\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "A <SLOT> <SLOT>",
+                                                "hover_information": "```lean\nA : Matrix (Fin 3) (Fin 3) ℝ\n``````lean\nℝ\n```",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "2",
+                                                        "hover_information": "```lean\n2 : Fin 3\n```",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "2",
+                                                        "hover_information": "```lean\n2 : Fin 3\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "h_off_diag_neg",
+                        "hover_information": "```lean\nh_off_diag_neg : A 0 1 < 0 ∧ A 0 2 < 0 ∧ A 1 0 < 0 ∧ A 1 2 < 0 ∧ A 2 0 < 0 ∧ A 2 1 < 0\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> ∧ <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n",
+                        "children": [
+                            {
+                                "formal_content": "<SLOT> < <SLOT>",
+                                "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` ",
+                                "children": [
+                                    {
+                                        "formal_content": "A <SLOT> <SLOT>",
+                                        "hover_information": "```lean\nA : Matrix (Fin 3) (Fin 3) ℝ\n``````lean\nℝ\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "0",
+                                                "hover_information": "```lean\n0 : Fin 3\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "1",
+                                                "hover_information": "```lean\n1 : Fin 3\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "0",
+                                        "hover_information": "```lean\n0 : ℝ\n```",
+                                        "children": []
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "<SLOT> ∧ <SLOT>",
+                                "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n",
+                                "children": [
+                                    {
+                                        "formal_content": "<SLOT> < <SLOT>",
+                                        "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` ",
+                                        "children": [
+                                            {
+                                                "formal_content": "A <SLOT> <SLOT>",
+                                                "hover_information": "```lean\nA : Matrix (Fin 3) (Fin 3) ℝ\n``````lean\nℝ\n```",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "0",
+                                                        "hover_information": "```lean\n0 : Fin 3\n```",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "2",
+                                                        "hover_information": "```lean\n2 : Fin 3\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "formal_content": "0",
+                                                "hover_information": "```lean\n0 : ℝ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "<SLOT> ∧ <SLOT>",
+                                        "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n",
+                                        "children": [
+                                            {
+                                                "formal_content": "<SLOT> < <SLOT>",
+                                                "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` ",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "A <SLOT> <SLOT>",
+                                                        "hover_information": "```lean\nA : Matrix (Fin 3) (Fin 3) ℝ\n``````lean\nℝ\n```",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "1",
+                                                                "hover_information": "```lean\n1 : Fin 3\n```",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "formal_content": "0",
+                                                                "hover_information": "```lean\n0 : Fin 3\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "formal_content": "0",
+                                                        "hover_information": "```lean\n0 : ℝ\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "formal_content": "<SLOT> ∧ <SLOT>",
+                                                "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "<SLOT> < <SLOT>",
+                                                        "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` ",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "A <SLOT> <SLOT>",
+                                                                "hover_information": "```lean\nA : Matrix (Fin 3) (Fin 3) ℝ\n``````lean\nℝ\n```",
+                                                                "children": [
+                                                                    {
+                                                                        "formal_content": "1",
+                                                                        "hover_information": "```lean\n1 : Fin 3\n```",
+                                                                        "children": []
+                                                                    },
+                                                                    {
+                                                                        "formal_content": "2",
+                                                                        "hover_information": "```lean\n2 : Fin 3\n```",
+                                                                        "children": []
+                                                                    }
+                                                                ]
+                                                            },
+                                                            {
+                                                                "formal_content": "0",
+                                                                "hover_information": "```lean\n0 : ℝ\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "formal_content": "<SLOT> ∧ <SLOT>",
+                                                        "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "<SLOT> < <SLOT>",
+                                                                "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` ",
+                                                                "children": [
+                                                                    {
+                                                                        "formal_content": "A <SLOT> <SLOT>",
+                                                                        "hover_information": "```lean\nA : Matrix (Fin 3) (Fin 3) ℝ\n``````lean\nℝ\n```",
+                                                                        "children": [
+                                                                            {
+                                                                                "formal_content": "2",
+                                                                                "hover_information": "```lean\n2 : Fin 3\n```",
+                                                                                "children": []
+                                                                            },
+                                                                            {
+                                                                                "formal_content": "0",
+                                                                                "hover_information": "```lean\n0 : Fin 3\n```",
+                                                                                "children": []
+                                                                            }
+                                                                        ]
+                                                                    },
+                                                                    {
+                                                                        "formal_content": "0",
+                                                                        "hover_information": "```lean\n0 : ℝ\n```",
+                                                                        "children": []
+                                                                    }
+                                                                ]
+                                                            },
+                                                            {
+                                                                "formal_content": "<SLOT> < <SLOT>",
+                                                                "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` ",
+                                                                "children": [
+                                                                    {
+                                                                        "formal_content": "A <SLOT> <SLOT>",
+                                                                        "hover_information": "```lean\nA : Matrix (Fin 3) (Fin 3) ℝ\n``````lean\nℝ\n```",
+                                                                        "children": [
+                                                                            {
+                                                                                "formal_content": "2",
+                                                                                "hover_information": "```lean\n2 : Fin 3\n```",
+                                                                                "children": []
+                                                                            },
+                                                                            {
+                                                                                "formal_content": "1",
+                                                                                "hover_information": "```lean\n1 : Fin 3\n```",
+                                                                                "children": []
+                                                                            }
+                                                                        ]
+                                                                    },
+                                                                    {
+                                                                        "formal_content": "0",
+                                                                        "hover_information": "```lean\n0 : ℝ\n```",
+                                                                        "children": []
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "h_row_pos",
+                        "hover_information": "```lean\nh_row_pos : 0 < A 0 0 + A 0 1 + A 0 2 ∧ 0 < A 1 0 + A 1 1 + A 1 2 ∧ 0 < A 2 0 + A 2 1 + A 2 2\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> ∧ <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n",
+                        "children": [
+                            {
+                                "formal_content": "<SLOT> < <SLOT>",
+                                "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` ",
+                                "children": [
+                                    {
+                                        "formal_content": "0",
+                                        "hover_information": "```lean\n0 : ℝ\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "<SLOT> + <SLOT>",
+                                        "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                        "children": [
+                                            {
+                                                "formal_content": "<SLOT> + <SLOT>",
+                                                "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "A <SLOT> <SLOT>",
+                                                        "hover_information": "```lean\nA : Matrix (Fin 3) (Fin 3) ℝ\n``````lean\nℝ\n```",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "0",
+                                                                "hover_information": "```lean\n0 : Fin 3\n```",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "formal_content": "0",
+                                                                "hover_information": "```lean\n0 : Fin 3\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "formal_content": "A <SLOT> <SLOT>",
+                                                        "hover_information": "```lean\nA : Matrix (Fin 3) (Fin 3) ℝ\n``````lean\nℝ\n```",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "0",
+                                                                "hover_information": "```lean\n0 : Fin 3\n```",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "formal_content": "1",
+                                                                "hover_information": "```lean\n1 : Fin 3\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "formal_content": "A <SLOT> <SLOT>",
+                                                "hover_information": "```lean\nA : Matrix (Fin 3) (Fin 3) ℝ\n``````lean\nℝ\n```",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "0",
+                                                        "hover_information": "```lean\n0 : Fin 3\n```",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "2",
+                                                        "hover_information": "```lean\n2 : Fin 3\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "<SLOT> ∧ <SLOT>",
+                                "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n",
+                                "children": [
+                                    {
+                                        "formal_content": "<SLOT> < <SLOT>",
+                                        "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` ",
+                                        "children": [
+                                            {
+                                                "formal_content": "0",
+                                                "hover_information": "```lean\n0 : ℝ\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "<SLOT> + <SLOT>",
+                                                "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "<SLOT> + <SLOT>",
+                                                        "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "A <SLOT> <SLOT>",
+                                                                "hover_information": "```lean\nA : Matrix (Fin 3) (Fin 3) ℝ\n``````lean\nℝ\n```",
+                                                                "children": [
+                                                                    {
+                                                                        "formal_content": "1",
+                                                                        "hover_information": "```lean\n1 : Fin 3\n```",
+                                                                        "children": []
+                                                                    },
+                                                                    {
+                                                                        "formal_content": "0",
+                                                                        "hover_information": "```lean\n0 : Fin 3\n```",
+                                                                        "children": []
+                                                                    }
+                                                                ]
+                                                            },
+                                                            {
+                                                                "formal_content": "A <SLOT> <SLOT>",
+                                                                "hover_information": "```lean\nA : Matrix (Fin 3) (Fin 3) ℝ\n``````lean\nℝ\n```",
+                                                                "children": [
+                                                                    {
+                                                                        "formal_content": "1",
+                                                                        "hover_information": "```lean\n1 : Fin 3\n```",
+                                                                        "children": []
+                                                                    },
+                                                                    {
+                                                                        "formal_content": "1",
+                                                                        "hover_information": "```lean\n1 : Fin 3\n```",
+                                                                        "children": []
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "formal_content": "A <SLOT> <SLOT>",
+                                                        "hover_information": "```lean\nA : Matrix (Fin 3) (Fin 3) ℝ\n``````lean\nℝ\n```",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "1",
+                                                                "hover_information": "```lean\n1 : Fin 3\n```",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "formal_content": "2",
+                                                                "hover_information": "```lean\n2 : Fin 3\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "<SLOT> < <SLOT>",
+                                        "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` ",
+                                        "children": [
+                                            {
+                                                "formal_content": "0",
+                                                "hover_information": "```lean\n0 : ℝ\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "<SLOT> + <SLOT>",
+                                                "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "<SLOT> + <SLOT>",
+                                                        "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "A <SLOT> <SLOT>",
+                                                                "hover_information": "```lean\nA : Matrix (Fin 3) (Fin 3) ℝ\n``````lean\nℝ\n```",
+                                                                "children": [
+                                                                    {
+                                                                        "formal_content": "2",
+                                                                        "hover_information": "```lean\n2 : Fin 3\n```",
+                                                                        "children": []
+                                                                    },
+                                                                    {
+                                                                        "formal_content": "0",
+                                                                        "hover_information": "```lean\n0 : Fin 3\n```",
+                                                                        "children": []
+                                                                    }
+                                                                ]
+                                                            },
+                                                            {
+                                                                "formal_content": "A <SLOT> <SLOT>",
+                                                                "hover_information": "```lean\nA : Matrix (Fin 3) (Fin 3) ℝ\n``````lean\nℝ\n```",
+                                                                "children": [
+                                                                    {
+                                                                        "formal_content": "2",
+                                                                        "hover_information": "```lean\n2 : Fin 3\n```",
+                                                                        "children": []
+                                                                    },
+                                                                    {
+                                                                        "formal_content": "1",
+                                                                        "hover_information": "```lean\n1 : Fin 3\n```",
+                                                                        "children": []
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "formal_content": "A <SLOT> <SLOT>",
+                                                        "hover_information": "```lean\nA : Matrix (Fin 3) (Fin 3) ℝ\n``````lean\nℝ\n```",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "2",
+                                                                "hover_information": "```lean\n2 : Fin 3\n```",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "formal_content": "2",
+                                                                "hover_information": "```lean\n2 : Fin 3\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "∀ <SLOT> : <SLOT>, <SLOT>",
+                "hover_information": "```lean\nProp\n```",
+                "children": [
+                    {
+                        "formal_content": "x",
+                        "hover_information": "```lean\nx : Fin 3 → ℝ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> → <SLOT>",
+                        "hover_information": "```lean\nType\n```",
+                        "children": [
+                            {
+                                "formal_content": "Fin <SLOT>",
+                                "hover_information": "```lean\nFin (n : ℕ) : Type\n```\n***\n`Fin n` is a natural number `i` with the constraint that `0 ≤ i < n`.\nIt is the \"canonical type with `n` elements\".\n\n***\n*import Init.Prelude*```lean\nType\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "3",
+                                        "hover_information": "```lean\n3 : ℕ\n```",
+                                        "children": []
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "ℝ",
+                                "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                                "children": []
+                            }
+                        ]
+                    },
+                    {
+                        "formal_content": "<SLOT> → <SLOT>",
+                        "hover_information": "```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "<SLOT> = <SLOT>",
+                                "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n",
+                                "children": [
+                                    {
+                                        "formal_content": "<SLOT>.<SLOT> <SLOT>",
+                                        "hover_information": "```lean\nFin 3 → ℝ\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "A",
+                                                "hover_information": "```lean\nA : Matrix (Fin 3) (Fin 3) ℝ\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "mulVec",
+                                                "hover_information": "```lean\nMatrix.mulVec.{u_3, u_2, v} {m : Type u_2} {n : Type u_3} {α : Type v} [NonUnitalNonAssocSemiring α] [Fintype n]\n  (M : Matrix m n α) (v : n → α) : m → α\n```\n***\n`M *ᵥ v` (notation for `mulVec M v`) is the matrix-vector product of matrix `M` and vector `v`,\nwhere `v` is seen as a column vector.\nPut another way, `M *ᵥ v` is the vector whose entries are those of `M * col v` (see `col_mulVec`).\n\nThe notation has precedence 73, which comes immediately before ` ⬝ᵥ ` for `Matrix.dotProduct`,\nso that `A *ᵥ v ⬝ᵥ B *ᵥ w` is parsed as `(A *ᵥ v) ⬝ᵥ (B *ᵥ w)`.\n\n***\n*import Mathlib.Data.Matrix.Basic*",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "x",
+                                                "hover_information": "```lean\nx : Fin 3 → ℝ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "0",
+                                        "hover_information": "```lean\n0 : Fin 3 → ℝ\n```",
+                                        "children": []
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "<SLOT> = <SLOT>",
+                                "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n",
+                                "children": [
+                                    {
+                                        "formal_content": "x",
+                                        "hover_information": "```lean\nx : Fin 3 → ℝ\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "0",
+                                        "hover_information": "```lean\n0 : Fin 3 → ℝ\n```",
+                                        "children": []
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

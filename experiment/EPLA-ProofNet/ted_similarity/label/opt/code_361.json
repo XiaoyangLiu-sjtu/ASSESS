@@ -1,0 +1,244 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\n\nopen Fintype Complex Polynomial LinearMap FiniteDimensional Module Module.End\nopen scoped BigOperators\n\n",
+        "formal_statement": "theorem exercise_7_5 {V : Type*} [NormedAddCommGroup V] [InnerProductSpace ℂ V] [FiniteDimensional ℂ V] (hV : finrank V ≥ 2) : ∀ U : Submodule ℂ (End ℂ V), U.carrier ≠ {T | T * adjoint T = adjoint T * T} := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> <SLOT> <SLOT> <SLOT> <SLOT> : <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "{<SLOT> : <SLOT>}",
+                "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n",
+                "children": [
+                    {
+                        "formal_content": "V",
+                        "hover_information": "```lean\nV : Type u_1\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Type*",
+                        "hover_information": "The syntax `variable (X Y ... Z : Type*)` creates a new distinct implicit universe variable\n`> 0` for each variable in the sequence. ",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "NormedAddCommGroup <SLOT>",
+                        "hover_information": "```lean\nNormedAddCommGroup.{u_9} (E : Type u_9) : Type u_9\n```\n***\nA normed group is an additive group endowed with a norm for which `dist x y = ‖x - y‖` defines a\nmetric space structure. \n***\n*import Mathlib.Analysis.Normed.Group.Basic*```lean\nType u_1\n```",
+                        "children": [
+                            {
+                                "formal_content": "V",
+                                "hover_information": "```lean\nV : Type u_1\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "InnerProductSpace <SLOT> <SLOT>",
+                        "hover_information": "```lean\nInnerProductSpace.{u_5, u_4} (𝕜 : Type u_4) (E : Type u_5) [RCLike 𝕜] [NormedAddCommGroup E] : Type (max u_4 u_5)\n```\n***\nAn inner product space is a vector space with an additional operation called inner product.\nThe norm could be derived from the inner product, instead we require the existence of a norm and\nthe fact that `‖x‖^2 = re ⟪x, x⟫` to be able to put instances on `𝕂` or product\nspaces.\n\nTo construct a norm from an inner product, see `InnerProductSpace.ofCore`.\n\n***\n*import Mathlib.Analysis.InnerProductSpace.Basic*```lean\nType u_1\n```",
+                        "children": [
+                            {
+                                "formal_content": "ℂ",
+                                "hover_information": "```lean\nComplex : Type\n```\n***\nComplex numbers consist of two `Real`s: a real part `re` and an imaginary part `im`. \n***\n*import Mathlib.Data.Complex.Basic*",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "V",
+                                "hover_information": "```lean\nV : Type u_1\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "FiniteDimensional <SLOT> <SLOT>",
+                        "hover_information": "```lean\nFiniteDimensional.{u_2, u_1} (K : Type u_1) (V : Type u_2) [DivisionRing K] [AddCommGroup V] [Module K V] : Prop\n```\n***\n`FiniteDimensional` vector spaces are defined to be finite modules.\nUse `FiniteDimensional.of_fintype_basis` to prove finite dimension from another definition. \n***\n*import Mathlib.LinearAlgebra.FiniteDimensional*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "ℂ",
+                                "hover_information": "```lean\nComplex : Type\n```\n***\nComplex numbers consist of two `Real`s: a real part `re` and an imaginary part `im`. \n***\n*import Mathlib.Data.Complex.Basic*",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "V",
+                                "hover_information": "```lean\nV : Type u_1\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hV",
+                        "hover_information": "```lean\nhV : finrank V ≥ 2\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> ≥ <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\n`a ≥ b` is an abbreviation for `b ≤ a`. ",
+                        "children": [
+                            {
+                                "formal_content": "finrank <SLOT>",
+                                "hover_information": "```lean\nFiniteDimensional.finrank.{u_2, u_1} (R : Type u_1) (M : Type u_2) [Semiring R] [AddCommGroup M] [Module R M] : ℕ\n```\n***\nThe rank of a module as a natural number.\n\nDefined by convention to be `0` if the space has infinite rank.\n\nFor a vector space `M` over a field `R`, this is the same as the finite dimension\nof `M` over `R`.\n\n***\n*import Mathlib.LinearAlgebra.Dimension.Finrank*```lean\n(M : Type u_2) → [inst : Semiring V] → [inst_1 : AddCommGroup M] → [inst : Module V M] → ℕ\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "V",
+                                        "hover_information": "```lean\nV : Type u_1\n```",
+                                        "children": []
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "2",
+                                "hover_information": "```lean\n2 : (M : Type u_2) → [inst : Semiring V] → [inst_1 : AddCommGroup M] → [inst : Module V M] → ℕ\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "∀ <SLOT> : <SLOT>, <SLOT>",
+                "hover_information": "```lean\nProp\n```",
+                "children": [
+                    {
+                        "formal_content": "U",
+                        "hover_information": "```lean\nU : Submodule ℂ (End ℂ V)\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Submodule <SLOT> <SLOT>",
+                        "hover_information": "```lean\nSubmodule.{u, v} (R : Type u) (M : Type v) [Semiring R] [AddCommMonoid M] [Module R M] : Type v\n```\n***\nA submodule of a module is one which is closed under vector operations.\nThis is a sufficient condition for the subset of vectors in the submodule\nto themselves form a module. \n***\n*import Mathlib.Algebra.Module.Submodule.Basic*```lean\nType u_1\n```",
+                        "children": [
+                            {
+                                "formal_content": "ℂ",
+                                "hover_information": "```lean\nComplex : Type\n```\n***\nComplex numbers consist of two `Real`s: a real part `re` and an imaginary part `im`. \n***\n*import Mathlib.Data.Complex.Basic*",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "End <SLOT> <SLOT>",
+                                "hover_information": "```lean\nModule.End.{u, v} (R : Type u) (M : Type v) [Semiring R] [AddCommMonoid M] [Module R M] : Type v\n```\n***\nLinear endomorphisms of a module, with associated ring structure\n`Module.End.semiring` and algebra structure `Module.End.algebra`. \n***\n*import Mathlib.Algebra.Module.LinearMap.End*```lean\nType u_1\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "ℂ",
+                                        "hover_information": "```lean\nComplex : Type\n```\n***\nComplex numbers consist of two `Real`s: a real part `re` and an imaginary part `im`. \n***\n*import Mathlib.Data.Complex.Basic*",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "V",
+                                        "hover_information": "```lean\nV : Type u_1\n```",
+                                        "children": []
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "formal_content": "<SLOT> ≠ <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\n`a ≠ b`, or `Ne a b` is defined as `¬ (a = b)` or `a = b → False`,\nand asserts that `a` and `b` are not equal.\n",
+                        "children": [
+                            {
+                                "formal_content": "<SLOT>.<SLOT>",
+                                "hover_information": "```lean\nSet (End ℂ V)\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "U",
+                                        "hover_information": "```lean\nU : Submodule ℂ (End ℂ V)\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "carrier",
+                                        "hover_information": "```lean\nAddSubsemigroup.carrier.{u_4} {M : Type u_4} [Add M] (self : AddSubsemigroup M) : Set M\n```\n***\nThe carrier of an additive subsemigroup. \n***\n*import Mathlib.Algebra.Group.Subsemigroup.Basic*",
+                                        "children": []
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "{<SLOT> | <SLOT>}",
+                                "hover_information": "```lean\nSet (End ℂ V)\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "T",
+                                        "hover_information": "```lean\nT : End ℂ V\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "<SLOT> = <SLOT>",
+                                        "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n",
+                                        "children": [
+                                            {
+                                                "formal_content": "<SLOT> * <SLOT>",
+                                                "hover_information": "```lean\nEnd ℂ V\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "T",
+                                                        "hover_information": "```lean\nT : End ℂ V\n```",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "adjoint <SLOT>",
+                                                        "hover_information": "```lean\nLinearMap.adjoint.{u_3, u_2, u_1} {𝕜 : Type u_1} {E : Type u_2} {F : Type u_3} [RCLike 𝕜] [NormedAddCommGroup E]\n  [NormedAddCommGroup F] [InnerProductSpace 𝕜 E] [InnerProductSpace 𝕜 F] [FiniteDimensional 𝕜 E]\n  [FiniteDimensional 𝕜 F] : (E →ₗ[𝕜] F) ≃ₗ⋆[𝕜] F →ₗ[𝕜] E\n```\n***\nThe adjoint of an operator from the finite-dimensional inner product space `E` to the\nfinite-dimensional inner product space `F`. \n***\n*import Mathlib.Analysis.InnerProductSpace.Adjoint*```lean\nV →ₗ[ℂ] V\n```",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "T",
+                                                                "hover_information": "```lean\nT : End ℂ V\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "formal_content": "<SLOT> * <SLOT>",
+                                                "hover_information": "```lean\nV →ₗ[ℂ] V\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "adjoint <SLOT>",
+                                                        "hover_information": "```lean\nLinearMap.adjoint.{u_3, u_2, u_1} {𝕜 : Type u_1} {E : Type u_2} {F : Type u_3} [RCLike 𝕜] [NormedAddCommGroup E]\n  [NormedAddCommGroup F] [InnerProductSpace 𝕜 E] [InnerProductSpace 𝕜 F] [FiniteDimensional 𝕜 E]\n  [FiniteDimensional 𝕜 F] : (E →ₗ[𝕜] F) ≃ₗ⋆[𝕜] F →ₗ[𝕜] E\n```\n***\nThe adjoint of an operator from the finite-dimensional inner product space `E` to the\nfinite-dimensional inner product space `F`. \n***\n*import Mathlib.Analysis.InnerProductSpace.Adjoint*```lean\nV →ₗ[ℂ] V\n```",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "T",
+                                                                "hover_information": "```lean\nT : End ℂ V\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "formal_content": "T",
+                                                        "hover_information": "```lean\nT : End ℂ V\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

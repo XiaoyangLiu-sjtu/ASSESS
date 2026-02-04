@@ -1,0 +1,549 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\nimport Aesop\n\nset_option maxHeartbeats 0\n\nopen BigOperators Real Nat Topology Rat\n\n",
+        "formal_statement": "theorem test_problem (f : ℂ → ℂ) (hf_holo : ∀ z, Complex.abs z < 1 → DifferentiableAt ℂ f z) (hf_bounded : ∃ M, ∀ z, Complex.abs z < 1 → Complex.abs (f z) ≤ M) (hf_not_zero : ∃ z, Complex.abs z < 1 ∧ f z ≠ 0) (zeros : ℕ → ℂ) (hzeros_in_disc : ∀ n, Complex.abs (zeros n) < 1) (hzeros_zero : ∀ n, f (zeros n) = 0) (hzeros_complete : ∀ z, Complex.abs z < 1 ∧ f z = 0 → ∃ n, z = zeros n) : Summable (fun n => 1 - Complex.abs (zeros n)) := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> <SLOT> <SLOT> <SLOT> <SLOT> <SLOT> <SLOT> <SLOT> : <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "f",
+                        "hover_information": "```lean\nf : ℂ → ℂ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> → <SLOT>",
+                        "hover_information": "```lean\nType\n```",
+                        "children": [
+                            {
+                                "formal_content": "ℂ",
+                                "hover_information": "```lean\nComplex : Type\n```\n***\nComplex numbers consist of two `Real`s: a real part `re` and an imaginary part `im`. \n***\n*import Mathlib.Data.Complex.Basic*",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "ℂ",
+                                "hover_information": "```lean\nComplex : Type\n```\n***\nComplex numbers consist of two `Real`s: a real part `re` and an imaginary part `im`. \n***\n*import Mathlib.Data.Complex.Basic*",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hf_holo",
+                        "hover_information": "```lean\nhf_holo : ∀ (z : ℂ), Complex.abs z < 1 → DifferentiableAt ℂ f z\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "∀ <SLOT>, <SLOT>",
+                        "hover_information": "```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "z",
+                                "hover_information": "```lean\nz : ℂ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "<SLOT> → <SLOT>",
+                                "hover_information": "```lean\nProp\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "<SLOT> < <SLOT>",
+                                        "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` ",
+                                        "children": [
+                                            {
+                                                "formal_content": "Complex.abs <SLOT>",
+                                                "hover_information": "```lean\nComplex.abs : AbsoluteValue ℂ ℝ\n```\n***\nThe complex absolute value function, defined as the square root of the norm squared. \n***\n*import Mathlib.Data.Complex.Abs*```lean\nℝ\n```",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "z",
+                                                        "hover_information": "```lean\nz : ℂ\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "formal_content": "1",
+                                                "hover_information": "```lean\n1 : ℝ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "DifferentiableAt <SLOT> <SLOT> <SLOT>",
+                                        "hover_information": "```lean\nDifferentiableAt.{u_3, u_2, u_1} (𝕜 : Type u_1) [NontriviallyNormedField 𝕜] {E : Type u_2} [NormedAddCommGroup E]\n  [NormedSpace 𝕜 E] {F : Type u_3} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : E → F) (x : E) : Prop\n```\n***\nA function `f` is differentiable at a point `x` if it admits a derivative there (possibly\nnon-unique). \n***\n*import Mathlib.Analysis.Calculus.FDeriv.Basic*```lean\nProp\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "ℂ",
+                                                "hover_information": "```lean\nComplex : Type\n```\n***\nComplex numbers consist of two `Real`s: a real part `re` and an imaginary part `im`. \n***\n*import Mathlib.Data.Complex.Basic*",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "f",
+                                                "hover_information": "```lean\nf : ℂ → ℂ\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "z",
+                                                "hover_information": "```lean\nz : ℂ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hf_bounded",
+                        "hover_information": "```lean\nhf_bounded : ∃ M, ∀ (z : ℂ), Complex.abs z < 1 → Complex.abs (f z) ≤ M\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "∃ <SLOT>, <SLOT>",
+                        "hover_information": "```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "M",
+                                "hover_information": "```lean\nM : ℝ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "∀ <SLOT>, <SLOT>",
+                                "hover_information": "```lean\nProp\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "z",
+                                        "hover_information": "```lean\nz : ℂ\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "<SLOT> → <SLOT>",
+                                        "hover_information": "```lean\nProp\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "<SLOT> < <SLOT>",
+                                                "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` ",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "Complex.abs <SLOT>",
+                                                        "hover_information": "```lean\nComplex.abs : AbsoluteValue ℂ ℝ\n```\n***\nThe complex absolute value function, defined as the square root of the norm squared. \n***\n*import Mathlib.Data.Complex.Abs*```lean\nℝ\n```",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "z",
+                                                                "hover_information": "```lean\nz : ℂ\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "formal_content": "1",
+                                                        "hover_information": "```lean\n1 : ℝ\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "formal_content": "<SLOT> ≤ <SLOT>",
+                                                "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` ",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "Complex.abs <SLOT>",
+                                                        "hover_information": "```lean\nComplex.abs : AbsoluteValue ℂ ℝ\n```\n***\nThe complex absolute value function, defined as the square root of the norm squared. \n***\n*import Mathlib.Data.Complex.Abs*```lean\nℝ\n```",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "f <SLOT>",
+                                                                "hover_information": "```lean\nf : ℂ → ℂ\n``````lean\nℂ\n```",
+                                                                "children": [
+                                                                    {
+                                                                        "formal_content": "z",
+                                                                        "hover_information": "```lean\nz : ℂ\n```",
+                                                                        "children": []
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "formal_content": "M",
+                                                        "hover_information": "```lean\nM : ℝ\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hf_not_zero",
+                        "hover_information": "```lean\nhf_not_zero : ∃ z, Complex.abs z < 1 ∧ f z ≠ 0\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "∃ <SLOT>, <SLOT>",
+                        "hover_information": "```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "z",
+                                "hover_information": "```lean\nz : ℂ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "<SLOT> ∧ <SLOT>",
+                                "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n",
+                                "children": [
+                                    {
+                                        "formal_content": "<SLOT> < <SLOT>",
+                                        "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` ",
+                                        "children": [
+                                            {
+                                                "formal_content": "Complex.abs <SLOT>",
+                                                "hover_information": "```lean\nComplex.abs : AbsoluteValue ℂ ℝ\n```\n***\nThe complex absolute value function, defined as the square root of the norm squared. \n***\n*import Mathlib.Data.Complex.Abs*```lean\nℝ\n```",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "z",
+                                                        "hover_information": "```lean\nz : ℂ\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "formal_content": "1",
+                                                "hover_information": "```lean\n1 : ℝ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "<SLOT> ≠ <SLOT>",
+                                        "hover_information": "```lean\nProp\n```\n***\n`a ≠ b`, or `Ne a b` is defined as `¬ (a = b)` or `a = b → False`,\nand asserts that `a` and `b` are not equal.\n",
+                                        "children": [
+                                            {
+                                                "formal_content": "f <SLOT>",
+                                                "hover_information": "```lean\nf : ℂ → ℂ\n``````lean\nℂ\n```",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "z",
+                                                        "hover_information": "```lean\nz : ℂ\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "formal_content": "0",
+                                                "hover_information": "```lean\n0 : ℂ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "zeros",
+                        "hover_information": "```lean\nzeros : ℕ → ℂ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> → <SLOT>",
+                        "hover_information": "```lean\nType\n```",
+                        "children": [
+                            {
+                                "formal_content": "ℕ",
+                                "hover_information": "```lean\nNat : Type\n```\n***\nThe type of natural numbers, starting at zero. It is defined as an\ninductive type freely generated by \"zero is a natural number\" and\n\"the successor of a natural number is a natural number\".\n\nYou can prove a theorem `P n` about `n : Nat` by `induction n`, which will\nexpect a proof of the theorem for `P 0`, and a proof of `P (succ i)` assuming\na proof of `P i`. The same method also works to define functions by recursion\non natural numbers: induction and recursion are two expressions of the same\noperation from Lean's point of view.\n\n```\nopen Nat\nexample (n : Nat) : n < succ n := by\n  induction n with\n  | zero =>\n    show 0 < 1\n    decide\n  | succ i ih => -- ih : i < succ i\n    show succ i < succ (succ i)\n    exact Nat.succ_lt_succ ih\n```\n\nThis type is special-cased by both the kernel and the compiler:\n* The type of expressions contains \"`Nat` literals\" as a primitive constructor,\n  and the kernel knows how to reduce zero/succ expressions to nat literals.\n* If implemented naively, this type would represent a numeral `n` in unary as a\n  linked list with `n` links, which is horribly inefficient. Instead, the\n  runtime itself has a special representation for `Nat` which stores numbers up\n  to 2^63 directly and larger numbers use an arbitrary precision \"bignum\"\n  library (usually [GMP](https://gmplib.org/)).\n\n***\n*import Init.Prelude*",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "ℂ",
+                                "hover_information": "```lean\nComplex : Type\n```\n***\nComplex numbers consist of two `Real`s: a real part `re` and an imaginary part `im`. \n***\n*import Mathlib.Data.Complex.Basic*",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hzeros_in_disc",
+                        "hover_information": "```lean\nhzeros_in_disc : ∀ (n : ℕ), Complex.abs (zeros n) < 1\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "∀ <SLOT>, (<SLOT> < <SLOT>)",
+                        "hover_information": "```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "n",
+                                "hover_information": "```lean\nn : ℕ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "Complex.abs <SLOT>",
+                                "hover_information": "```lean\nComplex.abs : AbsoluteValue ℂ ℝ\n```\n***\nThe complex absolute value function, defined as the square root of the norm squared. \n***\n*import Mathlib.Data.Complex.Abs*```lean\nℝ\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "zeros <SLOT>",
+                                        "hover_information": "```lean\nzeros : ℕ → ℂ\n``````lean\nℂ\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "n",
+                                                "hover_information": "```lean\nn : ℕ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "1",
+                                "hover_information": "```lean\n1 : ℝ\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hzeros_zero",
+                        "hover_information": "```lean\nhzeros_zero : ∀ (n : ℕ), f (zeros n) = 0\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "∀ <SLOT>, <SLOT>",
+                        "hover_information": "```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "n",
+                                "hover_information": "```lean\nn : ℕ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "<SLOT> = <SLOT>",
+                                "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n",
+                                "children": [
+                                    {
+                                        "formal_content": "f <SLOT>",
+                                        "hover_information": "```lean\nf : ℂ → ℂ\n``````lean\nℂ\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "zeros <SLOT>",
+                                                "hover_information": "```lean\nzeros : ℕ → ℂ\n``````lean\nℂ\n```",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "n",
+                                                        "hover_information": "```lean\nn : ℕ\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "0",
+                                        "hover_information": "```lean\n0 : ℂ\n```",
+                                        "children": []
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hzeros_complete",
+                        "hover_information": "```lean\nhzeros_complete : ∀ (z : ℂ), Complex.abs z < 1 ∧ f z = 0 → ∃ n, z = zeros n\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "∀ <SLOT>, <SLOT>",
+                        "hover_information": "```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "z",
+                                "hover_information": "```lean\nz : ℂ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "<SLOT> → <SLOT>",
+                                "hover_information": "```lean\nProp\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "<SLOT> ∧ <SLOT>",
+                                        "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n",
+                                        "children": [
+                                            {
+                                                "formal_content": "<SLOT> < <SLOT>",
+                                                "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` ",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "Complex.abs <SLOT>",
+                                                        "hover_information": "```lean\nComplex.abs : AbsoluteValue ℂ ℝ\n```\n***\nThe complex absolute value function, defined as the square root of the norm squared. \n***\n*import Mathlib.Data.Complex.Abs*```lean\nℝ\n```",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "z",
+                                                                "hover_information": "```lean\nz : ℂ\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "formal_content": "1",
+                                                        "hover_information": "```lean\n1 : ℝ\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "formal_content": "<SLOT> = <SLOT>",
+                                                "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "f <SLOT>",
+                                                        "hover_information": "```lean\nf : ℂ → ℂ\n``````lean\nℂ\n```",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "z",
+                                                                "hover_information": "```lean\nz : ℂ\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "formal_content": "0",
+                                                        "hover_information": "```lean\n0 : ℂ\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "∃ <SLOT>, <SLOT>",
+                                        "hover_information": "```lean\nProp\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "n",
+                                                "hover_information": "```lean\nn : ℕ\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "<SLOT> = <SLOT>",
+                                                "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "z",
+                                                        "hover_information": "```lean\nz : ℂ\n```",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "zeros <SLOT>",
+                                                        "hover_information": "```lean\nzeros : ℕ → ℂ\n``````lean\nℂ\n```",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "n",
+                                                                "hover_information": "```lean\nn : ℕ\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "Summable <SLOT>",
+                "hover_information": "```lean\nSummable.{u_2, u_1} {α : Type u_1} {β : Type u_2} [AddCommMonoid α] [TopologicalSpace α] (f : β → α) : Prop\n```\n***\n`Summable f` means that `f` has some (infinite) sum. Use `tsum` to get the value.\n***\n*import Mathlib.Topology.Algebra.InfiniteSum.Defs*```lean\nProp\n```",
+                "children": [
+                    {
+                        "formal_content": "fun <SLOT> => <SLOT>",
+                        "hover_information": "```lean\nℕ → ℝ\n```",
+                        "children": [
+                            {
+                                "formal_content": "n",
+                                "hover_information": "```lean\nn : ℕ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "<SLOT> - <SLOT>",
+                                "hover_information": "```lean\nℝ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. ",
+                                "children": [
+                                    {
+                                        "formal_content": "1",
+                                        "hover_information": "```lean\n1 : ℝ\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "Complex.abs <SLOT>",
+                                        "hover_information": "```lean\nComplex.abs : AbsoluteValue ℂ ℝ\n```\n***\nThe complex absolute value function, defined as the square root of the norm squared. \n***\n*import Mathlib.Data.Complex.Abs*```lean\nℝ\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "zeros <SLOT>",
+                                                "hover_information": "```lean\nzeros : ℕ → ℂ\n``````lean\nℂ\n```",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "n",
+                                                        "hover_information": "```lean\nn : ℕ\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

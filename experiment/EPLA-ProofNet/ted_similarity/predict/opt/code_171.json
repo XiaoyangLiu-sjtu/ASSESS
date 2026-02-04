@@ -1,0 +1,228 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib",
+        "formal_statement": "theorem my_favorite_theorem : ∃ f : ℝ → ℝ, (∀ x : ℝ, ∀ ε > 0, ∃ δ > 0, ∀ h : ℝ, |h| < δ → |f (x + h) - f (x - h)| < ε) ∧ ¬ Continuous f := by sorry"
+    },
+    {
+        "formal_content": ": <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "∃ <SLOT> : <SLOT>, <SLOT>",
+                "hover_information": "```lean\nProp\n```",
+                "children": [
+                    {
+                        "formal_content": "f",
+                        "hover_information": "```lean\nf : ℝ → ℝ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> → <SLOT>",
+                        "hover_information": "```lean\nType\n```",
+                        "children": [
+                            {
+                                "formal_content": "ℝ",
+                                "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "ℝ",
+                                "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                                "children": []
+                            }
+                        ]
+                    },
+                    {
+                        "formal_content": "<SLOT> ∧ <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n",
+                        "children": [
+                            {
+                                "formal_content": "∀ <SLOT> : <SLOT>, <SLOT>",
+                                "hover_information": "```lean\nProp\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "x",
+                                        "hover_information": "```lean\nx : ℝ\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "ℝ",
+                                        "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "∀ <SLOT> (> <SLOT>), <SLOT>",
+                                        "hover_information": "```lean\nProp\n```\n***\nThe notation `∀ x < 2, p x` is shorthand for `∀ x, x < 2 → p x`,\nand similarly for other binary operators.\n",
+                                        "children": [
+                                            {
+                                                "formal_content": "ε",
+                                                "hover_information": "```lean\nε : ℝ\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "0",
+                                                "hover_information": "```lean\n0 : ℝ\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "∃ <SLOT> <SLOT>, <SLOT>",
+                                                "hover_information": "```lean\nProp\n```\n***\nThe notation `∃ x < 2, p x` is shorthand for `∃ x, x < 2 ∧ p x`,\nand similarly for other binary operators.\n",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "δ",
+                                                        "hover_information": "```lean\nδ : ℝ\n```",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "> <SLOT>",
+                                                        "hover_information": "Declare `∃ x > y, ...` as syntax for `∃ x, x > y ∧ ...` ",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "0",
+                                                                "hover_information": "```lean\n0 : ℝ\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "formal_content": "∀ <SLOT> : <SLOT>, <SLOT>",
+                                                        "hover_information": "```lean\nProp\n```",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "h",
+                                                                "hover_information": "```lean\nh : ℝ\n```",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "formal_content": "ℝ",
+                                                                "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "formal_content": "<SLOT> → <SLOT>",
+                                                                "hover_information": "```lean\nProp\n```",
+                                                                "children": [
+                                                                    {
+                                                                        "formal_content": "<SLOT> < <SLOT>",
+                                                                        "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` ",
+                                                                        "children": [
+                                                                            {
+                                                                                "formal_content": "|<SLOT>|",
+                                                                                "hover_information": "```lean\nℝ\n```\n***\n`abs a` is the absolute value of `a`",
+                                                                                "children": [
+                                                                                    {
+                                                                                        "formal_content": "h",
+                                                                                        "hover_information": "```lean\nh : ℝ\n```",
+                                                                                        "children": []
+                                                                                    }
+                                                                                ]
+                                                                            },
+                                                                            {
+                                                                                "formal_content": "δ",
+                                                                                "hover_information": "```lean\nδ : ℝ\n```",
+                                                                                "children": []
+                                                                            }
+                                                                        ]
+                                                                    },
+                                                                    {
+                                                                        "formal_content": "<SLOT> < <SLOT>",
+                                                                        "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` ",
+                                                                        "children": [
+                                                                            {
+                                                                                "formal_content": "|<SLOT>|",
+                                                                                "hover_information": "```lean\nℝ\n```\n***\n`abs a` is the absolute value of `a`",
+                                                                                "children": [
+                                                                                    {
+                                                                                        "formal_content": "<SLOT> - <SLOT>",
+                                                                                        "hover_information": "```lean\nℝ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. ",
+                                                                                        "children": [
+                                                                                            {
+                                                                                                "formal_content": "f <SLOT>",
+                                                                                                "hover_information": "```lean\nf : ℝ → ℝ\n``````lean\nℝ\n```",
+                                                                                                "children": [
+                                                                                                    {
+                                                                                                        "formal_content": "<SLOT> + <SLOT>",
+                                                                                                        "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                                                                        "children": [
+                                                                                                            {
+                                                                                                                "formal_content": "x",
+                                                                                                                "hover_information": "```lean\nx : ℝ\n```",
+                                                                                                                "children": []
+                                                                                                            },
+                                                                                                            {
+                                                                                                                "formal_content": "h",
+                                                                                                                "hover_information": "```lean\nh : ℝ\n```",
+                                                                                                                "children": []
+                                                                                                            }
+                                                                                                        ]
+                                                                                                    }
+                                                                                                ]
+                                                                                            },
+                                                                                            {
+                                                                                                "formal_content": "f <SLOT>",
+                                                                                                "hover_information": "```lean\nf : ℝ → ℝ\n``````lean\nℝ\n```",
+                                                                                                "children": [
+                                                                                                    {
+                                                                                                        "formal_content": "<SLOT> - <SLOT>",
+                                                                                                        "hover_information": "```lean\nℝ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. ",
+                                                                                                        "children": [
+                                                                                                            {
+                                                                                                                "formal_content": "x",
+                                                                                                                "hover_information": "```lean\nx : ℝ\n```",
+                                                                                                                "children": []
+                                                                                                            },
+                                                                                                            {
+                                                                                                                "formal_content": "h",
+                                                                                                                "hover_information": "```lean\nh : ℝ\n```",
+                                                                                                                "children": []
+                                                                                                            }
+                                                                                                        ]
+                                                                                                    }
+                                                                                                ]
+                                                                                            }
+                                                                                        ]
+                                                                                    }
+                                                                                ]
+                                                                            },
+                                                                            {
+                                                                                "formal_content": "ε",
+                                                                                "hover_information": "```lean\nε : ℝ\n```",
+                                                                                "children": []
+                                                                            }
+                                                                        ]
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "¬ <SLOT>",
+                                "hover_information": "```lean\nProp\n```\n***\n`Not p`, or `¬p`, is the negation of `p`. It is defined to be `p → False`,\nso if your goal is `¬p` you can use `intro h` to turn the goal into\n`h : p ⊢ False`, and if you have `hn : ¬p` and `h : p` then `hn h : False`\nand `(hn h).elim` will prove anything.\nFor more information: [Propositional Logic](https://lean-lang.org/theorem_proving_in_lean4/propositions_and_proofs.html#propositional-logic)\n",
+                                "children": [
+                                    {
+                                        "formal_content": "Continuous <SLOT>",
+                                        "hover_information": "```lean\nContinuous.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] (f : X → Y) : Prop\n```\n***\nA function between topological spaces is continuous if the preimage\nof every open set is open. Registered as a structure to make sure it is not unfolded by Lean. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "f",
+                                                "hover_information": "```lean\nf : ℝ → ℝ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

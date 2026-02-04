@@ -1,0 +1,10 @@
+{":": [[4, 28], [4, 60]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"let     ": [[4, 30], [4, 60]], "hover_information": "```lean\nSort u_1\n```\n***\n`let` is used to declare a local definition. Example:\n```\nlet x := 1\nlet y := x + 1\nx + y\n```\nSince functions are first class citizens in Lean, you can use `let` to declare\nlocal functions too.\n```\nlet double := fun x => 2*x\ndouble (double 3)\n```\nFor recursive definitions, you should use `let rec`.\nYou can also perform pattern matching using `let`. For example,\nassume `p` has type `Nat × Nat`, then you can write\n```\nlet (x, y) := p\nx + y\n```\n"}
+{"f": [[4, 34], [4, 35]], "hover_information": "```lean\nf : ℝ → ℝ\n```"}
+{"::=": [[4, 34], [4, 60]], "hover_information": "`letDecl` matches the body of a let declaration `let f x1 x2 := e`,\n`let pat := e` (where `pat` is an arbitrary term) or `let f | pat1 => e1 | pat2 => e2 ...`\n(a pattern matching declaration), except for the `let` keyword itself.\n`let rec` declarations are not handled here. "}
+{"ℝ": [[4, 38], [4, 39]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{" → ": [[4, 38], [4, 43]], "hover_information": "```lean\nType\n```"}
+{"ℝ": [[4, 42], [4, 43]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{"fun  ↦ ": [[4, 47], [4, 60]], "hover_information": "```lean\nℝ → ℝ\n```"}
+{"x": [[4, 51], [4, 52]], "hover_information": "```lean\nx : ℝ\n```"}
+{"x": [[4, 55], [4, 56]], "hover_information": "```lean\nx : ℝ\n```"}

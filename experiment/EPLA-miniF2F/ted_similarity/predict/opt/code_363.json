@@ -1,0 +1,52 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\nopen Nat Qq Lean Meta\n\n",
+        "formal_statement": "theorem not_prime_7_plus_30N_6 : ¬ Nat.Prime (7 + 30 * 6) := by sorry"
+    },
+    {
+        "formal_content": ": <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "¬ <SLOT>",
+                "hover_information": "```lean\nProp\n```\n***\n`Not p`, or `¬p`, is the negation of `p`. It is defined to be `p → False`,\nso if your goal is `¬p` you can use `intro h` to turn the goal into\n`h : p ⊢ False`, and if you have `hn : ¬p` and `h : p` then `hn h : False`\nand `(hn h).elim` will prove anything.\nFor more information: [Propositional Logic](https://lean-lang.org/theorem_proving_in_lean4/propositions_and_proofs.html#propositional-logic)\n",
+                "children": [
+                    {
+                        "formal_content": "Nat.Prime <SLOT>",
+                        "hover_information": "```lean\nNat.Prime (p : ℕ) : Prop\n```\n***\n`Nat.Prime p` means that `p` is a prime number, that is, a natural number\nat least 2 whose only divisors are `p` and `1`. \n***\n*import Mathlib.Data.Nat.Prime*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "<SLOT> + <SLOT>",
+                                "hover_information": "```lean\nℕ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                "children": [
+                                    {
+                                        "formal_content": "7",
+                                        "hover_information": "```lean\n7 : ℕ\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "<SLOT> * <SLOT>",
+                                        "hover_information": "```lean\nℕ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                        "children": [
+                                            {
+                                                "formal_content": "30",
+                                                "hover_information": "```lean\n30 : ℕ\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "6",
+                                                "hover_information": "```lean\n6 : ℕ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

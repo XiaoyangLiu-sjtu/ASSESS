@@ -1,0 +1,24 @@
+{"{:}": [[2, 28], [2, 40]], "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n"}
+{":": [[2, 28], [2, 115]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"M": [[2, 29], [2, 30]], "hover_information": "```lean\nM : Type u_1\n```"}
+{"Type _": [[2, 33], [2, 39]], "hover_information": "A type universe. `Type ≡ Type 0`, `Type u ≡ Sort (u + 1)`. "}
+{"[]": [[2, 41], [2, 61]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"TopologicalSpace ": [[2, 42], [2, 60]], "hover_information": "```lean\nTopologicalSpace.{u} (X : Type u) : Type u\n```\n***\nA topology on `X`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nType u_1\n```"}
+{"M": [[2, 59], [2, 60]], "hover_information": "```lean\nM : Type u_1\n```"}
+{":": [[2, 62], [2, 73]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"U": [[2, 63], [2, 64]], "hover_information": "```lean\nU : Set M\n```"}
+{"Set ": [[2, 67], [2, 72]], "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType u_1\n```"}
+{"M": [[2, 71], [2, 72]], "hover_information": "```lean\nM : Type u_1\n```"}
+{"IsOpen ": [[2, 76], [2, 84]], "hover_information": "```lean\nIsOpen.{u} {X : Type u} [TopologicalSpace X] : Set X → Prop\n```\n***\n`IsOpen s` means that `s` is open in the ambient topological space on `X` \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```"}
+{" ↔ ": [[2, 76], [2, 115]], "hover_information": "```lean\nProp\n```\n***\nIf and only if, or logical bi-implication. `a ↔ b` means that `a` implies `b` and vice versa.\nBy `propext`, this implies that `a` and `b` are equal and hence any expression involving `a`\nis equivalent to the corresponding expression with `b` instead.\n"}
+{"U": [[2, 83], [2, 84]], "hover_information": "```lean\nU : Set M\n```"}
+{"∀   , ": [[2, 87], [2, 115]], "hover_information": "```lean\nProp\n```\n***\nThe notation `∀ x < 2, p x` is shorthand for `∀ x, x < 2 → p x`,\nand similarly for other binary operators.\n"}
+{"x": [[2, 89], [2, 90]], "hover_information": "```lean\nx : M\n```"}
+{"∈": [[2, 91], [2, 94]], "hover_information": "Declare `∀ x ∈ y, ...` as syntax for `∀ x, x ∈ y → ...` and `∃ x ∈ y, ...` as syntax for\n`∃ x, x ∈ y ∧ ...` "}
+{"U": [[2, 93], [2, 94]], "hover_information": "```lean\nU : Set M\n```"}
+{"¬": [[2, 96], [2, 115]], "hover_information": "```lean\nProp\n```\n***\n`Not p`, or `¬p`, is the negation of `p`. It is defined to be `p → False`,\nso if your goal is `¬p` you can use `intro h` to turn the goal into\n`h : p ⊢ False`, and if you have `hn : ¬p` and `h : p` then `hn h : False`\nand `(hn h).elim` will prove anything.\nFor more information: [Propositional Logic](https://lean-lang.org/theorem_proving_in_lean4/propositions_and_proofs.html#propositional-logic)\n"}
+{"x": [[2, 98], [2, 99]], "hover_information": "```lean\nx : M\n```"}
+{" ∈ ": [[2, 98], [2, 114]], "hover_information": "```lean\nProp\n```\n***\nThe membership relation `a ∈ s : Prop` where `a : α`, `s : γ`. "}
+{"closure ": [[2, 102], [2, 114]], "hover_information": "```lean\nclosure.{u} {X : Type u} [TopologicalSpace X] (s : Set X) : Set X\n```\n***\nThe closure of `s` is the smallest closed set containing `s`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nSet M\n```"}
+{"U": [[2, 111], [2, 112]], "hover_information": "```lean\nU : Set M\n```"}
+{"ᶜ": [[2, 111], [2, 113]], "hover_information": "```lean\nSet M\n```\n***\nSet / lattice complement "}

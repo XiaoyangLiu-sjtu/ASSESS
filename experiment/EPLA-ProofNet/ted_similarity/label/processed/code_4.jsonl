@@ -1,0 +1,29 @@
+{":": [[6, 21], [6, 28]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{":": [[6, 21], [6, 115]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"a": [[6, 22], [6, 23]], "hover_information": "```lean\na : ℝ\n```"}
+{"ℝ": [[6, 26], [6, 27]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{":": [[6, 29], [6, 41]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"ha": [[6, 30], [6, 32]], "hover_information": "```lean\nha : 0 < a\n```"}
+{"0": [[6, 35], [6, 36]], "hover_information": "```lean\n0 : ℝ\n```"}
+{" < ": [[6, 35], [6, 40]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{"a": [[6, 39], [6, 40]], "hover_information": "```lean\na : ℝ\n```"}
+{"Tendsto   ": [[6, 44], [6, 115]], "hover_information": "```lean\nFilter.Tendsto.{u, v} {α : Type u} {β : Type v} (f : α → β) (l₁ : Filter α) (l₂ : Filter β) : Prop\n```\n***\n`Filter.Tendsto` is the generic \"limit of a function\" predicate.\n`Tendsto f l₁ l₂` asserts that for every `l₂` neighborhood `a`,\nthe `f`-preimage of `a` is an `l₁` neighborhood. \n***\n*import Mathlib.Order.Filter.Basic*```lean\nProp\n```"}
+{"λ  => ": [[6, 53], [6, 106]], "hover_information": "```lean\nℝ → ℝ\n```"}
+{"y": [[6, 55], [6, 56]], "hover_information": "```lean\ny : ℝ\n```"}
+{"∫  in .., ": [[6, 60], [6, 106]], "hover_information": "```lean\nℝ\n```"}
+{"x": [[6, 62], [6, 63]], "hover_information": "```lean\nx : ℝ\n```"}
+{"-": [[6, 67], [6, 69]], "hover_information": "```lean\nℝ\n```\n***\n`-a` computes the negative or opposite of `a`.\nThe meaning of this notation is type-dependent. "}
+{"y": [[6, 68], [6, 69]], "hover_information": "```lean\ny : ℝ\n```"}
+{"y": [[6, 71], [6, 72]], "hover_information": "```lean\ny : ℝ\n```"}
+{"x": [[6, 74], [6, 75]], "hover_information": "```lean\nx : ℝ\n```"}
+{" * ": [[6, 74], [6, 88]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" / ": [[6, 74], [6, 106]], "hover_information": "```lean\nℝ\n```\n***\n`a / b` computes the result of dividing `a` by `b`.\nThe meaning of this notation is type-dependent.\n* For most types like `Nat`, `Int`, `Rat`, `Real`, `a / 0` is defined to be `0`.\n* For `Nat`, `a / b` rounds downwards.\n* For `Int`, `a / b` rounds downwards if `b` is positive or upwards if `b` is negative.\n  It is implemented as `Int.ediv`, the unique function satisfiying\n  `a % b + b * (a / b) = a` and `0 ≤ a % b < natAbs b` for `b ≠ 0`.\n  Other rounding conventions are available using the functions\n  `Int.fdiv` (floor rounding) and `Int.div` (truncation rounding).\n* For `Float`, `a / 0` follows the IEEE 754 semantics for division,\n  usually resulting in `inf` or `nan`. "}
+{"Real.sin ": [[6, 78], [6, 88]], "hover_information": "```lean\nReal.sin (x : ℝ) : ℝ\n```\n***\nThe real sine function, defined as the real part of the complex sine \n***\n*import Mathlib.Data.Complex.Exponential*```lean\nℝ\n```"}
+{"x": [[6, 87], [6, 88]], "hover_information": "```lean\nx : ℝ\n```"}
+{"x": [[6, 92], [6, 93]], "hover_information": "```lean\nx : ℝ\n```"}
+{" ^ ": [[6, 92], [6, 97]], "hover_information": "```lean\nℝ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[6, 92], [6, 105]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"2": [[6, 96], [6, 97]], "hover_information": "```lean\n2 : ℕ\n```"}
+{"a": [[6, 100], [6, 101]], "hover_information": "```lean\na : ℝ\n```"}
+{" ^ ": [[6, 100], [6, 105]], "hover_information": "```lean\nℝ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{"2": [[6, 104], [6, 105]], "hover_information": "```lean\n2 : ℕ\n```"}

@@ -1,0 +1,39 @@
+{"{}": [[4, 33], [4, 36]], "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n"}
+{":": [[4, 33], [4, 152]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"α": [[4, 34], [4, 35]], "hover_information": "```lean\nα : Type u_1\n```"}
+{"{:}": [[4, 37], [4, 53]], "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n"}
+{"f": [[4, 38], [4, 39]], "hover_information": "```lean\nf : Filter α\n```"}
+{"g": [[4, 40], [4, 41]], "hover_information": "```lean\ng : Filter α\n```"}
+{"Filter ": [[4, 44], [4, 52]], "hover_information": "```lean\nFilter.{u_1} (α : Type u_1) : Type u_1\n```\n***\nA filter `F` on a type `α` is a collection of sets of `α` which contains the whole `α`,\nis upwards-closed, and is stable under intersection. We do not forbid this collection to be\nall sets of `α`. \n***\n*import Mathlib.Order.Filter.Basic*```lean\nType u_1\n```"}
+{"α": [[4, 51], [4, 52]], "hover_information": "```lean\nα : Type u_1\n```"}
+{"{:}": [[4, 54], [4, 67]], "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n"}
+{"a": [[4, 55], [4, 56]], "hover_information": "```lean\na : α → ℝ\n```"}
+{"b": [[4, 57], [4, 58]], "hover_information": "```lean\nb : α → ℝ\n```"}
+{"α": [[4, 61], [4, 62]], "hover_information": "```lean\nα : Type u_1\n```"}
+{" → ": [[4, 61], [4, 66]], "hover_information": "```lean\nType u_1\n```"}
+{"ℝ": [[4, 65], [4, 66]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{":": [[4, 68], [4, 94]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"h": [[4, 69], [4, 70]], "hover_information": "```lean\nh : ¬(IsBot f ∧ IsTop g)\n```"}
+{"¬": [[4, 73], [4, 93]], "hover_information": "```lean\nProp\n```\n***\n`Not p`, or `¬p`, is the negation of `p`. It is defined to be `p → False`,\nso if your goal is `¬p` you can use `intro h` to turn the goal into\n`h : p ⊢ False`, and if you have `hn : ¬p` and `h : p` then `hn h : False`\nand `(hn h).elim` will prove anything.\nFor more information: [Propositional Logic](https://lean-lang.org/theorem_proving_in_lean4/propositions_and_proofs.html#propositional-logic)\n"}
+{"IsBot ": [[4, 75], [4, 82]], "hover_information": "```lean\nIsBot.{u_1} {α : Type u_1} [LE α] (a : α) : Prop\n```\n***\n`a : α` is a bottom element of `α` if it is less than or equal to any other element of `α`.\nThis predicate is roughly an unbundled version of `OrderBot`, except that a preorder may have\nseveral bottom elements. When `α` is linear, this is useful to make a case disjunction on\n`NoMinOrder α` within a proof. \n***\n*import Mathlib.Order.Max*```lean\nProp\n```"}
+{" ∧ ": [[4, 75], [4, 92]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"f": [[4, 81], [4, 82]], "hover_information": "```lean\nf : Filter α\n```"}
+{"IsTop ": [[4, 85], [4, 92]], "hover_information": "```lean\nIsTop.{u_1} {α : Type u_1} [LE α] (a : α) : Prop\n```\n***\n`a : α` is a top element of `α` if it is greater than or equal to any other element of `α`.\nThis predicate is roughly an unbundled version of `OrderBot`, except that a preorder may have\nseveral top elements. When `α` is linear, this is useful to make a case disjunction on\n`NoMaxOrder α` within a proof. \n***\n*import Mathlib.Order.Max*```lean\nProp\n```"}
+{"g": [[4, 91], [4, 92]], "hover_information": "```lean\ng : Filter α\n```"}
+{"limsup  ": [[4, 97], [4, 126]], "hover_information": "```lean\nFilter.limsup.{u_2, u_1} {α : Type u_1} {β : Type u_2} [ConditionallyCompleteLattice α] (u : β → α) (f : Filter β) : α\n```\n***\nThe `limsup` of a function `u` along a filter `f` is the infimum of the `a` such that,\neventually for `f`, holds `u x ≤ a`. \n***\n*import Mathlib.Order.LiminfLimsup*```lean\nℝ\n```"}
+{" ≤ ": [[4, 97], [4, 152]], "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` "}
+{"fun  => ": [[4, 105], [4, 123]], "hover_information": "```lean\nα → ℝ\n```"}
+{"x": [[4, 109], [4, 110]], "hover_information": "```lean\nx : α\n```"}
+{"a ": [[4, 114], [4, 117]], "hover_information": "```lean\na : α → ℝ\n``````lean\nℝ\n```"}
+{" + ": [[4, 114], [4, 123]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"x": [[4, 116], [4, 117]], "hover_information": "```lean\nx : α\n```"}
+{"b ": [[4, 120], [4, 123]], "hover_information": "```lean\nb : α → ℝ\n``````lean\nℝ\n```"}
+{"x": [[4, 122], [4, 123]], "hover_information": "```lean\nx : α\n```"}
+{"f": [[4, 125], [4, 126]], "hover_information": "```lean\nf : Filter α\n```"}
+{"limsup  ": [[4, 129], [4, 139]], "hover_information": "```lean\nFilter.limsup.{u_2, u_1} {α : Type u_1} {β : Type u_2} [ConditionallyCompleteLattice α] (u : β → α) (f : Filter β) : α\n```\n***\nThe `limsup` of a function `u` along a filter `f` is the infimum of the `a` such that,\neventually for `f`, holds `u x ≤ a`. \n***\n*import Mathlib.Order.LiminfLimsup*```lean\nℝ\n```"}
+{" + ": [[4, 129], [4, 152]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"a": [[4, 136], [4, 137]], "hover_information": "```lean\na : α → ℝ\n```"}
+{"f": [[4, 138], [4, 139]], "hover_information": "```lean\nf : Filter α\n```"}
+{"limsup  ": [[4, 142], [4, 152]], "hover_information": "```lean\nFilter.limsup.{u_2, u_1} {α : Type u_1} {β : Type u_2} [ConditionallyCompleteLattice α] (u : β → α) (f : Filter β) : α\n```\n***\nThe `limsup` of a function `u` along a filter `f` is the infimum of the `a` such that,\neventually for `f`, holds `u x ≤ a`. \n***\n*import Mathlib.Order.LiminfLimsup*```lean\nℝ\n```"}
+{"b": [[4, 149], [4, 150]], "hover_information": "```lean\nb : α → ℝ\n```"}
+{"g": [[4, 151], [4, 152]], "hover_information": "```lean\ng : Filter α\n```"}

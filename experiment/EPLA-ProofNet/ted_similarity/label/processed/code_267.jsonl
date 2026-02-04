@@ -1,0 +1,41 @@
+{"{:}": [[6, 22], [6, 33]], "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n"}
+{":": [[6, 22], [6, 169]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"X": [[6, 23], [6, 24]], "hover_information": "```lean\nX : Type u_1\n```"}
+{"Type*": [[6, 27], [6, 32]], "hover_information": "The syntax `variable (X Y ... Z : Type*)` creates a new distinct implicit universe variable\n`> 0` for each variable in the sequence. "}
+{"[]": [[6, 34], [6, 54]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"TopologicalSpace ": [[6, 35], [6, 53]], "hover_information": "```lean\nTopologicalSpace.{u} (X : Type u) : Type u\n```\n***\nA topology on `X`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nType u_1\n```"}
+{"X": [[6, 52], [6, 53]], "hover_information": "```lean\nX : Type u_1\n```"}
+{":": [[6, 55], [6, 76]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hX": [[6, 56], [6, 58]], "hover_information": "```lean\nhX : RegularSpace X\n```"}
+{"RegularSpace ": [[6, 61], [6, 75]], "hover_information": "```lean\nRegularSpace.{u} (X : Type u) [TopologicalSpace X] : Prop\n```\n***\nA topological space is called a *regular space* if for any closed set `s` and `a ∉ s`, there\nexist disjoint open sets `U ⊇ s` and `V ∋ a`. We formulate this condition in terms of `Disjoint`ness\nof filters `𝓝ˢ s` and `𝓝 a`. \n***\n*import Mathlib.Topology.Separation*```lean\nProp\n```"}
+{"X": [[6, 74], [6, 75]], "hover_information": "```lean\nX : Type u_1\n```"}
+{":": [[6, 77], [6, 86]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"x": [[6, 78], [6, 79]], "hover_information": "```lean\nx : X\n```"}
+{"y": [[6, 80], [6, 81]], "hover_information": "```lean\ny : X\n```"}
+{"X": [[6, 84], [6, 85]], "hover_information": "```lean\nX : Type u_1\n```"}
+{"∃   : , ": [[6, 89], [6, 169]], "hover_information": "```lean\nProp\n```"}
+{"U": [[6, 92], [6, 93]], "hover_information": "```lean\nU : Set X\n```"}
+{"V": [[6, 94], [6, 95]], "hover_information": "```lean\nV : Set X\n```"}
+{"Set ": [[6, 98], [6, 103]], "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType u_1\n```"}
+{"X": [[6, 102], [6, 103]], "hover_information": "```lean\nX : Type u_1\n```"}
+{"IsOpen ": [[6, 106], [6, 114]], "hover_information": "```lean\nIsOpen.{u} {X : Type u} [TopologicalSpace X] : Set X → Prop\n```\n***\n`IsOpen s` means that `s` is open in the ambient topological space on `X` \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```"}
+{" ∧ ": [[6, 106], [6, 169]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"U": [[6, 113], [6, 114]], "hover_information": "```lean\nU : Set X\n```"}
+{"IsOpen ": [[6, 117], [6, 125]], "hover_information": "```lean\nIsOpen.{u} {X : Type u} [TopologicalSpace X] : Set X → Prop\n```\n***\n`IsOpen s` means that `s` is open in the ambient topological space on `X` \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```"}
+{" ∧ ": [[6, 117], [6, 169]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"V": [[6, 124], [6, 125]], "hover_information": "```lean\nV : Set X\n```"}
+{"x": [[6, 128], [6, 129]], "hover_information": "```lean\nx : X\n```"}
+{" ∈ ": [[6, 128], [6, 133]], "hover_information": "```lean\nProp\n```\n***\nThe membership relation `a ∈ s : Prop` where `a : α`, `s : γ`. "}
+{" ∧ ": [[6, 128], [6, 169]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"U": [[6, 132], [6, 133]], "hover_information": "```lean\nU : Set X\n```"}
+{"y": [[6, 136], [6, 137]], "hover_information": "```lean\ny : X\n```"}
+{" ∈ ": [[6, 136], [6, 141]], "hover_information": "```lean\nProp\n```\n***\nThe membership relation `a ∈ s : Prop` where `a : α`, `s : γ`. "}
+{" ∧ ": [[6, 136], [6, 169]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"V": [[6, 140], [6, 141]], "hover_information": "```lean\nV : Set X\n```"}
+{"closure ": [[6, 144], [6, 153]], "hover_information": "```lean\nclosure.{u} {X : Type u} [TopologicalSpace X] (s : Set X) : Set X\n```\n***\nThe closure of `s` is the smallest closed set containing `s`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nSet X\n```"}
+{" ∩ ": [[6, 144], [6, 165]], "hover_information": "```lean\nSet X\n```\n***\n`a ∩ b` is the intersection of`a` and `b`. "}
+{" = ": [[6, 144], [6, 169]], "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n"}
+{"U": [[6, 152], [6, 153]], "hover_information": "```lean\nU : Set X\n```"}
+{"closure ": [[6, 156], [6, 165]], "hover_information": "```lean\nclosure.{u} {X : Type u} [TopologicalSpace X] (s : Set X) : Set X\n```\n***\nThe closure of `s` is the smallest closed set containing `s`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nSet X\n```"}
+{"V": [[6, 164], [6, 165]], "hover_information": "```lean\nV : Set X\n```"}
+{"∅": [[6, 168], [6, 169]], "hover_information": "```lean\n∅ : Set X\n```\n***\n`∅` or `{}` is the empty set or empty collection.\nIt is supported by the `EmptyCollection` typeclass. "}

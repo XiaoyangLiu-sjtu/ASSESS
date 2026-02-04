@@ -1,0 +1,216 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\nimport Aesop\n\nset_option maxHeartbeats 0\n\nopen BigOperators Real Nat Topology Rat\n\n",
+        "formal_statement": "theorem test_problem (X : Type*) (α : Type*) (T : α → TopologicalSpace X) : ∃! S : TopologicalSpace X, (∀ α, S ≤ T α) ∧ (∀ Q : TopologicalSpace X, (∀ α, Q ≤ T α) → Q ≤ S) := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> <SLOT> <SLOT> : <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "X",
+                        "hover_information": "```lean\nX : Type u_1\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Type*",
+                        "hover_information": "The syntax `variable (X Y ... Z : Type*)` creates a new distinct implicit universe variable\n`> 0` for each variable in the sequence. ",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "α",
+                        "hover_information": "```lean\nα : Type u_2\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Type*",
+                        "hover_information": "The syntax `variable (X Y ... Z : Type*)` creates a new distinct implicit universe variable\n`> 0` for each variable in the sequence. ",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "T",
+                        "hover_information": "```lean\nT : α → TopologicalSpace X\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> → <SLOT>",
+                        "hover_information": "```lean\nType (max u_1 u_2)\n```",
+                        "children": [
+                            {
+                                "formal_content": "α",
+                                "hover_information": "```lean\nα : Type u_2\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "TopologicalSpace <SLOT>",
+                                "hover_information": "```lean\nTopologicalSpace.{u} (X : Type u) : Type u\n```\n***\nA topology on `X`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nType u_1\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "X",
+                                        "hover_information": "```lean\nX : Type u_1\n```",
+                                        "children": []
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "∃! <SLOT> : <SLOT>, <SLOT>",
+                "hover_information": "```lean\nProp\n```\n***\n`∃! x : α, p x` means that there exists a unique `x` in `α` such that `p x`.\nThis is notation for `ExistsUnique (fun (x : α) ↦ p x)`.\n\nThis notation does not allow multiple binders like `∃! (x : α) (y : β), p x y`\nas a shorthand for `∃! (x : α), ∃! (y : β), p x y` since it is liable to be misunderstood.\nOften, the intended meaning is instead `∃! q : α × β, p q.1 q.2`.\n",
+                "children": [
+                    {
+                        "formal_content": "S",
+                        "hover_information": "```lean\nS : TopologicalSpace X\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "TopologicalSpace <SLOT>",
+                        "hover_information": "```lean\nTopologicalSpace.{u} (X : Type u) : Type u\n```\n***\nA topology on `X`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nType u_1\n```",
+                        "children": [
+                            {
+                                "formal_content": "X",
+                                "hover_information": "```lean\nX : Type u_1\n```",
+                                "children": []
+                            }
+                        ]
+                    },
+                    {
+                        "formal_content": "<SLOT> ∧ <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n",
+                        "children": [
+                            {
+                                "formal_content": "∀ <SLOT>, <SLOT>",
+                                "hover_information": "```lean\nProp\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "α",
+                                        "hover_information": "```lean\nα : α✝\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "<SLOT> ≤ <SLOT>",
+                                        "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` ",
+                                        "children": [
+                                            {
+                                                "formal_content": "S",
+                                                "hover_information": "```lean\nS : TopologicalSpace X\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "T <SLOT>",
+                                                "hover_information": "```lean\nT : α✝ → TopologicalSpace X\n``````lean\nTopologicalSpace X\n```",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "α",
+                                                        "hover_information": "```lean\nα : α✝\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "∀ <SLOT> : <SLOT>, <SLOT>",
+                                "hover_information": "```lean\nProp\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "Q",
+                                        "hover_information": "```lean\nQ : TopologicalSpace X\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "TopologicalSpace <SLOT>",
+                                        "hover_information": "```lean\nTopologicalSpace.{u} (X : Type u) : Type u\n```\n***\nA topology on `X`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nType u_1\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "X",
+                                                "hover_information": "```lean\nX : Type u_1\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "<SLOT> → <SLOT>",
+                                        "hover_information": "```lean\nProp\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "∀ <SLOT>, <SLOT>",
+                                                "hover_information": "```lean\nProp\n```",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "α",
+                                                        "hover_information": "```lean\nα : α✝\n```",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "<SLOT> ≤ <SLOT>",
+                                                        "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` ",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "Q",
+                                                                "hover_information": "```lean\nQ : TopologicalSpace X\n```",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "formal_content": "T <SLOT>",
+                                                                "hover_information": "```lean\nT : α✝ → TopologicalSpace X\n``````lean\nTopologicalSpace X\n```",
+                                                                "children": [
+                                                                    {
+                                                                        "formal_content": "α",
+                                                                        "hover_information": "```lean\nα : α✝\n```",
+                                                                        "children": []
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "formal_content": "<SLOT> ≤ <SLOT>",
+                                                "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` ",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "Q",
+                                                        "hover_information": "```lean\nQ : TopologicalSpace X\n```",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "S",
+                                                        "hover_information": "```lean\nS : TopologicalSpace X\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

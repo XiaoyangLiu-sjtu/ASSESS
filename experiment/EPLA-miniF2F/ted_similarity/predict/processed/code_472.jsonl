@@ -1,0 +1,10 @@
+{":": [[2, 28], [2, 74]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"let   ": [[2, 30], [2, 74]], "hover_information": "```lean\nSort u_1\n```\n***\n`let` is used to declare a local definition. Example:\n```\nlet x := 1\nlet y := x + 1\nx + y\n```\nSince functions are first class citizens in Lean, you can use `let` to declare\nlocal functions too.\n```\nlet double := fun x => 2*x\ndouble (double 3)\n```\nFor recursive definitions, you should use `let rec`.\nYou can also perform pattern matching using `let`. For example,\nassume `p` has type `Nat × Nat`, then you can write\n```\nlet (x, y) := p\nx + y\n```\n"}
+{"volumes": [[2, 34], [2, 41]], "hover_information": "```lean\nvolumes : List ℕ\n```"}
+{":=": [[2, 34], [2, 74]], "hover_information": "`letDecl` matches the body of a let declaration `let f x1 x2 := e`,\n`let pat := e` (where `pat` is an arbitrary term) or `let f | pat1 => e1 | pat2 => e2 ...`\n(a pattern matching declaration), except for the `let` keyword itself.\n`let rec` declarations are not handled here. "}
+{"[, , , , , , ]": [[2, 45], [2, 74]], "hover_information": "```lean\nList ℕ\n```\n***\nThe syntax `[a, b, c]` is shorthand for `a :: b :: c :: []`, or\n`List.cons a (List.cons b (List.cons c List.nil))`. It allows conveniently constructing\nlist literals.\n\nFor lists of length at least 64, an alternative desugaring strategy is used\nwhich uses let bindings as intermediates as in\n`let left := [d, e, f]; a :: b :: c :: left` to avoid creating very deep expressions.\nNote that this changes the order of evaluation, although it should not be observable\nunless you use side effecting operations like `dbg_trace`.\n"}
+{"1": [[2, 46], [2, 47]], "hover_information": "```lean\n1 : ℕ\n```"}
+{"8": [[2, 49], [2, 50]], "hover_information": "```lean\n8 : ℕ\n```"}
+{"27": [[2, 52], [2, 54]], "hover_information": "```lean\n27 : ℕ\n```"}
+{"64": [[2, 56], [2, 58]], "hover_information": "```lean\n64 : ℕ\n```"}
+{"125": [[2, 60], [2, 63]], "hover_information": "```lean\n125 : ℕ\n```"}

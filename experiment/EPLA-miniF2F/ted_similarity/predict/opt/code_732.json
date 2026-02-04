@@ -1,0 +1,95 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\nimport Aesop\n\nset_option maxHeartbeats 0\n\nopen BigOperators Real Nat Topology Rat\n\n",
+        "formal_statement": "theorem test_problem : Set.Infinite {m : ℕ+ | ∃ n : ℕ+, m * n ≤ m + n} := by sorry"
+    },
+    {
+        "formal_content": ": <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "Set.Infinite <SLOT>",
+                "hover_information": "```lean\nSet.Infinite.{u} {α : Type u} (s : Set α) : Prop\n```\n***\nA set is infinite if it is not finite.\n\nThis is protected so that it does not conflict with global `Infinite`. \n***\n*import Mathlib.Data.Set.Finite*```lean\nProp\n```",
+                "children": [
+                    {
+                        "formal_content": "{<SLOT> | <SLOT>}",
+                        "hover_information": "```lean\nSet ℕ+\n```",
+                        "children": [
+                            {
+                                "formal_content": "<SLOT> : <SLOT>",
+                                "hover_information": "An extended binder has the form `x`, `x : ty`, or `x pred`\nwhere `pred` is a `binderPred` like `< 2`.\n",
+                                "children": [
+                                    {
+                                        "formal_content": "m",
+                                        "hover_information": "```lean\nm : ℕ+\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "ℕ+",
+                                        "hover_information": "```lean\nPNat : Type\n```\n***\n`ℕ+` is the type of positive natural numbers. It is defined as a subtype,\nand the VM representation of `ℕ+` is the same as `ℕ` because the proof\nis not stored. \n***\n*import Mathlib.Data.PNat.Defs*",
+                                        "children": []
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "∃ <SLOT> : <SLOT>, <SLOT>",
+                                "hover_information": "```lean\nProp\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "n",
+                                        "hover_information": "```lean\nn : ℕ+\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "ℕ+",
+                                        "hover_information": "```lean\nPNat : Type\n```\n***\n`ℕ+` is the type of positive natural numbers. It is defined as a subtype,\nand the VM representation of `ℕ+` is the same as `ℕ` because the proof\nis not stored. \n***\n*import Mathlib.Data.PNat.Defs*",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "<SLOT> ≤ <SLOT>",
+                                        "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` ",
+                                        "children": [
+                                            {
+                                                "formal_content": "<SLOT> * <SLOT>",
+                                                "hover_information": "```lean\nℕ+\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "m",
+                                                        "hover_information": "```lean\nm : ℕ+\n```",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "n",
+                                                        "hover_information": "```lean\nn : ℕ+\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "formal_content": "<SLOT> + <SLOT>",
+                                                "hover_information": "```lean\nℕ+\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "m",
+                                                        "hover_information": "```lean\nm : ℕ+\n```",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "n",
+                                                        "hover_information": "```lean\nn : ℕ+\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

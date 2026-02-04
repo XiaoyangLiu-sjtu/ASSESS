@@ -1,0 +1,91 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\nimport Aesop\n\nset_option maxHeartbeats 0\n\nopen BigOperators Real Nat Topology Rat\n\n",
+        "formal_statement": "theorem algebra_others_exirrpowirrrat : ∃ a b, Irrational a ∧ Irrational b ∧ ¬Irrational (a ^ b) := by sorry"
+    },
+    {
+        "formal_content": ": <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "∃ <SLOT> <SLOT>, <SLOT>",
+                "hover_information": "```lean\nProp\n```",
+                "children": [
+                    {
+                        "formal_content": "a",
+                        "hover_information": "```lean\na : ℝ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "b",
+                        "hover_information": "```lean\nb : ℝ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> ∧ <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n",
+                        "children": [
+                            {
+                                "formal_content": "Irrational <SLOT>",
+                                "hover_information": "```lean\nIrrational (x : ℝ) : Prop\n```\n***\nA real number is irrational if it is not equal to any rational number. \n***\n*import Mathlib.Data.Real.Irrational*```lean\nProp\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "a",
+                                        "hover_information": "```lean\na : ℝ\n```",
+                                        "children": []
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "<SLOT> ∧ <SLOT>",
+                                "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n",
+                                "children": [
+                                    {
+                                        "formal_content": "Irrational <SLOT>",
+                                        "hover_information": "```lean\nIrrational (x : ℝ) : Prop\n```\n***\nA real number is irrational if it is not equal to any rational number. \n***\n*import Mathlib.Data.Real.Irrational*```lean\nProp\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "b",
+                                                "hover_information": "```lean\nb : ℝ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "¬<SLOT>",
+                                        "hover_information": "```lean\nProp\n```\n***\n`Not p`, or `¬p`, is the negation of `p`. It is defined to be `p → False`,\nso if your goal is `¬p` you can use `intro h` to turn the goal into\n`h : p ⊢ False`, and if you have `hn : ¬p` and `h : p` then `hn h : False`\nand `(hn h).elim` will prove anything.\nFor more information: [Propositional Logic](https://lean-lang.org/theorem_proving_in_lean4/propositions_and_proofs.html#propositional-logic)\n",
+                                        "children": [
+                                            {
+                                                "formal_content": "Irrational <SLOT>",
+                                                "hover_information": "```lean\nIrrational (x : ℝ) : Prop\n```\n***\nA real number is irrational if it is not equal to any rational number. \n***\n*import Mathlib.Data.Real.Irrational*```lean\nProp\n```",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "<SLOT> ^ <SLOT>",
+                                                        "hover_information": "```lean\nℝ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. ",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "a",
+                                                                "hover_information": "```lean\na : ℝ\n```",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "formal_content": "b",
+                                                                "hover_information": "```lean\nb : ℝ\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

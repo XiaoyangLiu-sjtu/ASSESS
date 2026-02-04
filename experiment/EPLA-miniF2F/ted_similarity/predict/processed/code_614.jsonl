@@ -1,0 +1,26 @@
+{":": [[8, 21], [8, 34]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{":": [[8, 21], [8, 90]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"f": [[8, 22], [8, 23]], "hover_information": "```lean\nf : ℕ+ → ℕ+\n```"}
+{"ℕ+": [[8, 26], [8, 28]], "hover_information": "```lean\nPNat : Type\n```\n***\n`ℕ+` is the type of positive natural numbers. It is defined as a subtype,\nand the VM representation of `ℕ+` is the same as `ℕ` because the proof\nis not stored. \n***\n*import Mathlib.Data.PNat.Defs*"}
+{" → ": [[8, 26], [8, 33]], "hover_information": "```lean\nType\n```"}
+{"ℕ+": [[8, 31], [8, 33]], "hover_information": "```lean\nPNat : Type\n```\n***\n`ℕ+` is the type of positive natural numbers. It is defined as a subtype,\nand the VM representation of `ℕ+` is the same as `ℕ` because the proof\nis not stored. \n***\n*import Mathlib.Data.PNat.Defs*"}
+{":": [[8, 35], [8, 70]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"h": [[8, 36], [8, 37]], "hover_information": "```lean\nh : ∀ (n : ℕ+), f (n + 1) > f (f n)\n```"}
+{"∀  : , ": [[8, 40], [8, 69]], "hover_information": "```lean\nProp\n```"}
+{"n": [[8, 42], [8, 43]], "hover_information": "```lean\nn : ℕ+\n```"}
+{"ℕ+": [[8, 46], [8, 48]], "hover_information": "```lean\nPNat : Type\n```\n***\n`ℕ+` is the type of positive natural numbers. It is defined as a subtype,\nand the VM representation of `ℕ+` is the same as `ℕ` because the proof\nis not stored. \n***\n*import Mathlib.Data.PNat.Defs*"}
+{"f ": [[8, 50], [8, 59]], "hover_information": "```lean\nf : ℕ+ → ℕ+\n``````lean\nℕ+\n```"}
+{" > ": [[8, 50], [8, 69]], "hover_information": "```lean\nProp\n```\n***\n`a > b` is an abbreviation for `b < a`. "}
+{"n": [[8, 53], [8, 54]], "hover_information": "```lean\nn : ℕ+\n```"}
+{" + ": [[8, 53], [8, 58]], "hover_information": "```lean\nℕ+\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"1": [[8, 57], [8, 58]], "hover_information": "```lean\n1 : ℕ+\n```"}
+{"f ": [[8, 62], [8, 69]], "hover_information": "```lean\nf : ℕ+ → ℕ+\n``````lean\nℕ+\n```"}
+{"f ": [[8, 65], [8, 68]], "hover_information": "```lean\nf : ℕ+ → ℕ+\n``````lean\nℕ+\n```"}
+{"n": [[8, 67], [8, 68]], "hover_information": "```lean\nn : ℕ+\n```"}
+{"∀  : , ": [[8, 73], [8, 90]], "hover_information": "```lean\nProp\n```"}
+{"n": [[8, 75], [8, 76]], "hover_information": "```lean\nn : ℕ+\n```"}
+{"ℕ+": [[8, 79], [8, 81]], "hover_information": "```lean\nPNat : Type\n```\n***\n`ℕ+` is the type of positive natural numbers. It is defined as a subtype,\nand the VM representation of `ℕ+` is the same as `ℕ` because the proof\nis not stored. \n***\n*import Mathlib.Data.PNat.Defs*"}
+{"f ": [[8, 83], [8, 86]], "hover_information": "```lean\nf : ℕ+ → ℕ+\n``````lean\nℕ+\n```"}
+{" = ": [[8, 83], [8, 90]], "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n"}
+{"n": [[8, 85], [8, 86]], "hover_information": "```lean\nn : ℕ+\n```"}
+{"n": [[8, 89], [8, 90]], "hover_information": "```lean\nn : ℕ+\n```"}

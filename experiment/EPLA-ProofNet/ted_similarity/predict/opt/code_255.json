@@ -1,0 +1,442 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib",
+        "formal_statement": "theorem my_favorite_theorem {X Y : Type _} [TopologicalSpace X] [TopologicalSpace Y] [T2Space Y] {A : Set X} {f : A → Y} (hf : Continuous f) {g₁ g₂ : closure A → Y} (hg₁ : Continuous g₁) (hg₂ : Continuous g₂) (h₁ : ∀ x : A, g₁ ⟨x.1, subset_closure x.2⟩ = f x) (h₂ : ∀ x : A, g₂ ⟨x.1, subset_closure x.2⟩ = f x) : g₁ = g₂ := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> <SLOT> <SLOT> <SLOT> <SLOT> <SLOT> <SLOT> <SLOT> <SLOT> <SLOT> <SLOT> <SLOT> : <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "{<SLOT> <SLOT> : <SLOT>}",
+                "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n",
+                "children": [
+                    {
+                        "formal_content": "X",
+                        "hover_information": "```lean\nX : Type u_1\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Y",
+                        "hover_information": "```lean\nY : Type u_2\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Type _",
+                        "hover_information": "A type universe. `Type ≡ Type 0`, `Type u ≡ Sort (u + 1)`. ",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "TopologicalSpace <SLOT>",
+                        "hover_information": "```lean\nTopologicalSpace.{u} (X : Type u) : Type u\n```\n***\nA topology on `X`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nType u_1\n```",
+                        "children": [
+                            {
+                                "formal_content": "X",
+                                "hover_information": "```lean\nX : Type u_1\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "TopologicalSpace <SLOT>",
+                        "hover_information": "```lean\nTopologicalSpace.{u} (X : Type u) : Type u\n```\n***\nA topology on `X`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nType u_2\n```",
+                        "children": [
+                            {
+                                "formal_content": "Y",
+                                "hover_information": "```lean\nY : Type u_2\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "T2Space <SLOT>",
+                        "hover_information": "```lean\nT2Space.{u} (X : Type u) [TopologicalSpace X] : Prop\n```\n***\nA T₂ space, also known as a Hausdorff space, is one in which for every\n`x ≠ y` there exists disjoint open sets around `x` and `y`. This is\nthe most widely used of the separation axioms. \n***\n*import Mathlib.Topology.Separation*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "Y",
+                                "hover_information": "```lean\nY : Type u_2\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "{<SLOT> : <SLOT>}",
+                "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n",
+                "children": [
+                    {
+                        "formal_content": "A",
+                        "hover_information": "```lean\nA : Set X\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Set <SLOT>",
+                        "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType u_1\n```",
+                        "children": [
+                            {
+                                "formal_content": "X",
+                                "hover_information": "```lean\nX : Type u_1\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "{<SLOT> : <SLOT>}",
+                "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n",
+                "children": [
+                    {
+                        "formal_content": "f",
+                        "hover_information": "```lean\nf : ↑A → Y\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> → <SLOT>",
+                        "hover_information": "```lean\nType (max u_1 u_2)\n```",
+                        "children": [
+                            {
+                                "formal_content": "A",
+                                "hover_information": "```lean\nA : Set X\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "Y",
+                                "hover_information": "```lean\nY : Type u_2\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hf",
+                        "hover_information": "```lean\nhf : Continuous f\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Continuous <SLOT>",
+                        "hover_information": "```lean\nContinuous.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] (f : X → Y) : Prop\n```\n***\nA function between topological spaces is continuous if the preimage\nof every open set is open. Registered as a structure to make sure it is not unfolded by Lean. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "f",
+                                "hover_information": "```lean\nf : ↑A → Y\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "{<SLOT> <SLOT> : <SLOT>}",
+                "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n",
+                "children": [
+                    {
+                        "formal_content": "g₁",
+                        "hover_information": "```lean\ng₁ : ↑(closure A) → Y\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "g₂",
+                        "hover_information": "```lean\ng₂ : ↑(closure A) → Y\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> → <SLOT>",
+                        "hover_information": "```lean\nType (max u_1 u_2)\n```",
+                        "children": [
+                            {
+                                "formal_content": "closure <SLOT>",
+                                "hover_information": "```lean\nclosure.{u} {X : Type u} [TopologicalSpace X] (s : Set X) : Set X\n```\n***\nThe closure of `s` is the smallest closed set containing `s`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nSet X\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "A",
+                                        "hover_information": "```lean\nA : Set X\n```",
+                                        "children": []
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "Y",
+                                "hover_information": "```lean\nY : Type u_2\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hg₁",
+                        "hover_information": "```lean\nhg₁ : Continuous g₁\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Continuous <SLOT>",
+                        "hover_information": "```lean\nContinuous.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] (f : X → Y) : Prop\n```\n***\nA function between topological spaces is continuous if the preimage\nof every open set is open. Registered as a structure to make sure it is not unfolded by Lean. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "g₁",
+                                "hover_information": "```lean\ng₁ : ↑(closure A) → Y\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hg₂",
+                        "hover_information": "```lean\nhg₂ : Continuous g₂\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Continuous <SLOT>",
+                        "hover_information": "```lean\nContinuous.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] (f : X → Y) : Prop\n```\n***\nA function between topological spaces is continuous if the preimage\nof every open set is open. Registered as a structure to make sure it is not unfolded by Lean. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "g₂",
+                                "hover_information": "```lean\ng₂ : ↑(closure A) → Y\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "h₁",
+                        "hover_information": "```lean\nh₁ : ∀ (x : ↑A), g₁ ⟨↑x, ⋯⟩ = f x\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "∀ <SLOT> : <SLOT>, <SLOT>",
+                        "hover_information": "```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "x",
+                                "hover_information": "```lean\nx : ↑A\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "A",
+                                "hover_information": "```lean\nA : Set X\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "<SLOT> = <SLOT>",
+                                "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n",
+                                "children": [
+                                    {
+                                        "formal_content": "g₁ <SLOT>",
+                                        "hover_information": "```lean\ng₁ : ↑(closure A) → Y\n``````lean\nY\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "⟨<SLOT>, <SLOT>⟩",
+                                                "hover_information": "```lean\nSubtype.mk.{u} {α : Sort u} {p : α → Prop} (val : α) (property : p val) : Subtype p\n```\n***\n*import Init.Prelude*",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "<SLOT>.<SLOT>",
+                                                        "hover_information": "```lean\nX\n```\n***\nThe *extended field notation* `e.f` is roughly short for `T.f e` where `T` is the type of `e`.\nMore precisely,\n* if `e` is of a function type, `e.f` is translated to `Function.f (p := e)`\n  where `p` is the first explicit parameter of function type\n* if `e` is of a named type `T ...` and there is a declaration `T.f` (possibly from `export`),\n  `e.f` is translated to `T.f (p := e)` where `p` is the first explicit parameter of type `T ...`\n* otherwise, if `e` is of a structure type,\n  the above is repeated for every base type of the structure.\n\nThe field index notation `e.i`, where `i` is a positive number,\nis short for accessing the `i`-th field (1-indexed) of `e` if it is of a structure type. ",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "x",
+                                                                "hover_information": "```lean\nx : ↑A\n```",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "formal_content": "1",
+                                                                "hover_information": "```lean\nSubtype.val.{u} {α : Sort u} {p : α → Prop} (self : Subtype p) : α\n```\n***\nIf `s : {x // p x}` then `s.val : α` is the underlying element in the base\ntype. You can also write this as `s.1`, or simply as `s` when the type is\nknown from context. \n***\n*import Init.Prelude*",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "formal_content": "subset_closure <SLOT>",
+                                                        "hover_information": "```lean\nsubset_closure.{u} {X : Type u} {s : Set X} [TopologicalSpace X] : s ⊆ closure s\n```\n***\n*import Mathlib.Topology.Basic*```lean\n↑x ∈ closure A\n```",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "<SLOT>.<SLOT>",
+                                                                "hover_information": "```lean\n↑x ∈ A\n```\n***\nThe *extended field notation* `e.f` is roughly short for `T.f e` where `T` is the type of `e`.\nMore precisely,\n* if `e` is of a function type, `e.f` is translated to `Function.f (p := e)`\n  where `p` is the first explicit parameter of function type\n* if `e` is of a named type `T ...` and there is a declaration `T.f` (possibly from `export`),\n  `e.f` is translated to `T.f (p := e)` where `p` is the first explicit parameter of type `T ...`\n* otherwise, if `e` is of a structure type,\n  the above is repeated for every base type of the structure.\n\nThe field index notation `e.i`, where `i` is a positive number,\nis short for accessing the `i`-th field (1-indexed) of `e` if it is of a structure type. ",
+                                                                "children": [
+                                                                    {
+                                                                        "formal_content": "x",
+                                                                        "hover_information": "```lean\nx : ↑A\n```",
+                                                                        "children": []
+                                                                    },
+                                                                    {
+                                                                        "formal_content": "2",
+                                                                        "hover_information": "```lean\nSubtype.property.{u} {α : Sort u} {p : α → Prop} (self : Subtype p) : p ↑self\n```\n***\nIf `s : {x // p x}` then `s.2` or `s.property` is the assertion that\n`p s.1`, that is, that `s` is in fact an element for which `p` holds. \n***\n*import Init.Prelude*",
+                                                                        "children": []
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "f <SLOT>",
+                                        "hover_information": "```lean\nf : ↑A → Y\n``````lean\nY\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "x",
+                                                "hover_information": "```lean\nx : ↑A\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "h₂",
+                        "hover_information": "```lean\nh₂ : ∀ (x : ↑A), g₂ ⟨↑x, ⋯⟩ = f x\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "∀ <SLOT> : <SLOT>, <SLOT>",
+                        "hover_information": "```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "x",
+                                "hover_information": "```lean\nx : ↑A\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "A",
+                                "hover_information": "```lean\nA : Set X\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "<SLOT> = <SLOT>",
+                                "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n",
+                                "children": [
+                                    {
+                                        "formal_content": "g₂ <SLOT>",
+                                        "hover_information": "```lean\ng₂ : ↑(closure A) → Y\n``````lean\nY\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "⟨<SLOT>, <SLOT>⟩",
+                                                "hover_information": "```lean\nSubtype.mk.{u} {α : Sort u} {p : α → Prop} (val : α) (property : p val) : Subtype p\n```\n***\n*import Init.Prelude*",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "<SLOT>.<SLOT>",
+                                                        "hover_information": "```lean\nX\n```\n***\nThe *extended field notation* `e.f` is roughly short for `T.f e` where `T` is the type of `e`.\nMore precisely,\n* if `e` is of a function type, `e.f` is translated to `Function.f (p := e)`\n  where `p` is the first explicit parameter of function type\n* if `e` is of a named type `T ...` and there is a declaration `T.f` (possibly from `export`),\n  `e.f` is translated to `T.f (p := e)` where `p` is the first explicit parameter of type `T ...`\n* otherwise, if `e` is of a structure type,\n  the above is repeated for every base type of the structure.\n\nThe field index notation `e.i`, where `i` is a positive number,\nis short for accessing the `i`-th field (1-indexed) of `e` if it is of a structure type. ",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "x",
+                                                                "hover_information": "```lean\nx : ↑A\n```",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "formal_content": "1",
+                                                                "hover_information": "```lean\nSubtype.val.{u} {α : Sort u} {p : α → Prop} (self : Subtype p) : α\n```\n***\nIf `s : {x // p x}` then `s.val : α` is the underlying element in the base\ntype. You can also write this as `s.1`, or simply as `s` when the type is\nknown from context. \n***\n*import Init.Prelude*",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "formal_content": "subset_closure <SLOT>",
+                                                        "hover_information": "```lean\nsubset_closure.{u} {X : Type u} {s : Set X} [TopologicalSpace X] : s ⊆ closure s\n```\n***\n*import Mathlib.Topology.Basic*```lean\n↑x ∈ closure A\n```",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "<SLOT>.<SLOT>",
+                                                                "hover_information": "```lean\n↑x ∈ A\n```\n***\nThe *extended field notation* `e.f` is roughly short for `T.f e` where `T` is the type of `e`.\nMore precisely,\n* if `e` is of a function type, `e.f` is translated to `Function.f (p := e)`\n  where `p` is the first explicit parameter of function type\n* if `e` is of a named type `T ...` and there is a declaration `T.f` (possibly from `export`),\n  `e.f` is translated to `T.f (p := e)` where `p` is the first explicit parameter of type `T ...`\n* otherwise, if `e` is of a structure type,\n  the above is repeated for every base type of the structure.\n\nThe field index notation `e.i`, where `i` is a positive number,\nis short for accessing the `i`-th field (1-indexed) of `e` if it is of a structure type. ",
+                                                                "children": [
+                                                                    {
+                                                                        "formal_content": "x",
+                                                                        "hover_information": "```lean\nx : ↑A\n```",
+                                                                        "children": []
+                                                                    },
+                                                                    {
+                                                                        "formal_content": "2",
+                                                                        "hover_information": "```lean\nSubtype.property.{u} {α : Sort u} {p : α → Prop} (self : Subtype p) : p ↑self\n```\n***\nIf `s : {x // p x}` then `s.2` or `s.property` is the assertion that\n`p s.1`, that is, that `s` is in fact an element for which `p` holds. \n***\n*import Init.Prelude*",
+                                                                        "children": []
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "f <SLOT>",
+                                        "hover_information": "```lean\nf : ↑A → Y\n``````lean\nY\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "x",
+                                                "hover_information": "```lean\nx : ↑A\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> = <SLOT>",
+                "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n",
+                "children": [
+                    {
+                        "formal_content": "g₁",
+                        "hover_information": "```lean\ng₁ : ↑(closure A) → Y\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "g₂",
+                        "hover_information": "```lean\ng₂ : ↑(closure A) → Y\n```",
+                        "children": []
+                    }
+                ]
+            }
+        ]
+    }
+]

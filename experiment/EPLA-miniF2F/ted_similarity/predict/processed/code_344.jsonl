@@ -1,0 +1,25 @@
+{"{:}": [[4, 37], [4, 44]], "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n"}
+{":": [[4, 37], [4, 108]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"a": [[4, 38], [4, 39]], "hover_information": "```lean\na : ℤ\n```"}
+{"ℤ": [[4, 42], [4, 43]], "hover_information": "```lean\nInt : Type\n```\n***\nThe type of integers. It is defined as an inductive type based on the\nnatural number type `Nat` featuring two constructors: \"a natural\nnumber is an integer\", and \"the negation of a successor of a natural\nnumber is an integer\". The former represents integers between `0`\n(inclusive) and `∞`, and the latter integers between `-∞` and `-1`\n(inclusive).\n\nThis type is special-cased by the compiler. The runtime has a special\nrepresentation for `Int` which stores \"small\" signed numbers directly,\nand larger numbers use an arbitrary precision \"bignum\" library\n(usually [GMP](https://gmplib.org/)). A \"small number\" is an integer\nthat can be encoded with 63 bits (31 bits on 32-bits architectures).\n\n***\n*import Init.Data.Int.Basic*"}
+{":": [[4, 45], [4, 57]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"ha": [[4, 46], [4, 48]], "hover_information": "```lean\nha : Odd a\n```"}
+{"Odd ": [[4, 51], [4, 56]], "hover_information": "```lean\nOdd.{u_2} {α : Type u_2} [Semiring α] (a : α) : Prop\n```\n***\nAn element `a` of a semiring is odd if there exists `k` such `a = 2*k + 1`. \n***\n*import Mathlib.Algebra.Ring.Parity*```lean\nProp\n```"}
+{"a": [[4, 55], [4, 56]], "hover_information": "```lean\na : ℤ\n```"}
+{"{:}": [[4, 58], [4, 65]], "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n"}
+{"b": [[4, 59], [4, 60]], "hover_information": "```lean\nb : ℤ\n```"}
+{"ℤ": [[4, 63], [4, 64]], "hover_information": "```lean\nInt : Type\n```\n***\nThe type of integers. It is defined as an inductive type based on the\nnatural number type `Nat` featuring two constructors: \"a natural\nnumber is an integer\", and \"the negation of a successor of a natural\nnumber is an integer\". The former represents integers between `0`\n(inclusive) and `∞`, and the latter integers between `-∞` and `-1`\n(inclusive).\n\nThis type is special-cased by the compiler. The runtime has a special\nrepresentation for `Int` which stores \"small\" signed numbers directly,\nand larger numbers use an arbitrary precision \"bignum\" library\n(usually [GMP](https://gmplib.org/)). A \"small number\" is an integer\nthat can be encoded with 63 bits (31 bits on 32-bits architectures).\n\n***\n*import Init.Data.Int.Basic*"}
+{":": [[4, 66], [4, 79]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hb": [[4, 67], [4, 69]], "hover_information": "```lean\nhb : Even b\n```"}
+{"Even ": [[4, 72], [4, 78]], "hover_information": "```lean\nEven.{u_2} {α : Type u_2} [Add α] (a : α) : Prop\n```\n***\nAn element `a` of a type `α` with addition satisfies `Even a` if `a = r + r`,\nfor some `r : α`.\n***\n*import Mathlib.Algebra.Group.Even*```lean\nProp\n```"}
+{"b": [[4, 77], [4, 78]], "hover_information": "```lean\nb : ℤ\n```"}
+{"a": [[4, 82], [4, 83]], "hover_information": "```lean\na : ℤ\n```"}
+{" ^ ": [[4, 82], [4, 87]], "hover_information": "```lean\nℤ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[4, 82], [4, 95]], "hover_information": "```lean\nℤ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" ≡  [ZMOD ]": [[4, 82], [4, 108]], "hover_information": "```lean\nProp\n```\n***\n`a ≡ b [ZMOD n]` when `a % n = b % n`. "}
+{"2": [[4, 86], [4, 87]], "hover_information": "```lean\n2 : ℕ\n```"}
+{"b": [[4, 90], [4, 91]], "hover_information": "```lean\nb : ℤ\n```"}
+{" ^ ": [[4, 90], [4, 95]], "hover_information": "```lean\nℤ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{"2": [[4, 94], [4, 95]], "hover_information": "```lean\n2 : ℕ\n```"}
+{"1": [[4, 98], [4, 99]], "hover_information": "```lean\n1 : ℤ\n```"}
+{"8": [[4, 106], [4, 107]], "hover_information": "```lean\n8 : ℤ\n```"}

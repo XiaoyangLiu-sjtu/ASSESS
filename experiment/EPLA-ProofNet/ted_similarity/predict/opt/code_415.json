@@ -1,0 +1,373 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\nimport Aesop\n\nset_option maxHeartbeats 0\n\nopen BigOperators Real Nat Topology Rat\n\n",
+        "formal_statement": "theorem test_problem (f : ℝ → ℝ) (hcont : ContDiff ℝ 3 f) (hpos_f : ∀ x, 0 < f x) (hpos_f' : ∀ x, 0 < deriv f x) (hpos_f'' : ∀ x, 0 < deriv (deriv f) x) (hpos_f''' : ∀ x, 0 < deriv (deriv (deriv f)) x) (hineq : ∀ x, deriv (deriv (deriv f)) x ≤ f x) : ∀ x, deriv f x < 2 * f x := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> <SLOT> <SLOT> <SLOT> <SLOT> <SLOT> <SLOT> : <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "f",
+                        "hover_information": "```lean\nf : ℝ → ℝ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> → <SLOT>",
+                        "hover_information": "```lean\nType\n```",
+                        "children": [
+                            {
+                                "formal_content": "ℝ",
+                                "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "ℝ",
+                                "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hcont",
+                        "hover_information": "```lean\nhcont : ContDiff ℝ 3 f\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "ContDiff <SLOT> <SLOT> <SLOT>",
+                        "hover_information": "```lean\nContDiff.{u, uE, uF} (𝕜 : Type u) [NontriviallyNormedField 𝕜] {E : Type uE} [NormedAddCommGroup E] [NormedSpace 𝕜 E]\n  {F : Type uF} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (n : ℕ∞) (f : E → F) : Prop\n```\n***\nA function is continuously differentiable up to `n` if it admits derivatives up to\norder `n`, which are continuous. Contrary to the case of definitions in domains (where derivatives\nmight not be unique) we do not need to localize the definition in space or time.\n\n***\n*import Mathlib.Analysis.Calculus.ContDiff.Defs*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "ℝ",
+                                "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "3",
+                                "hover_information": "```lean\n3 : ℕ∞\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "f",
+                                "hover_information": "```lean\nf : ℝ → ℝ\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hpos_f",
+                        "hover_information": "```lean\nhpos_f : ∀ (x : ℝ), 0 < f x\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "∀ <SLOT>, (<SLOT> < <SLOT>)",
+                        "hover_information": "```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "x",
+                                "hover_information": "```lean\nx : ℝ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "0",
+                                "hover_information": "```lean\n0 : ℝ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "f <SLOT>",
+                                "hover_information": "```lean\nf : ℝ → ℝ\n``````lean\nℝ\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "x",
+                                        "hover_information": "```lean\nx : ℝ\n```",
+                                        "children": []
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hpos_f'",
+                        "hover_information": "```lean\nhpos_f' : ∀ (x : ℝ), 0 < deriv f x\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "∀ <SLOT>, (<SLOT> < <SLOT>)",
+                        "hover_information": "```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "x",
+                                "hover_information": "```lean\nx : ℝ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "0",
+                                "hover_information": "```lean\n0 : ℝ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "deriv <SLOT> <SLOT>",
+                                "hover_information": "```lean\nderiv.{u, v} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {F : Type v} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : 𝕜 → F)\n  (x : 𝕜) : F\n```\n***\nDerivative of `f` at the point `x`, if it exists.  Zero otherwise.\n\nIf the derivative exists (i.e., `∃ f', HasDerivAt f f' x`), then\n`f x' = f x + (x' - x) • deriv f x + o(x' - x)` where `x'` converges to `x`.\n\n***\n*import Mathlib.Analysis.Calculus.Deriv.Basic*```lean\nℝ\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "f",
+                                        "hover_information": "```lean\nf : ℝ → ℝ\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "x",
+                                        "hover_information": "```lean\nx : ℝ\n```",
+                                        "children": []
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hpos_f''",
+                        "hover_information": "```lean\nhpos_f'' : ∀ (x : ℝ), 0 < deriv (deriv f) x\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "∀ <SLOT>, (<SLOT> < <SLOT>)",
+                        "hover_information": "```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "x",
+                                "hover_information": "```lean\nx : ℝ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "0",
+                                "hover_information": "```lean\n0 : ℝ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "deriv <SLOT> <SLOT>",
+                                "hover_information": "```lean\nderiv.{u, v} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {F : Type v} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : 𝕜 → F)\n  (x : 𝕜) : F\n```\n***\nDerivative of `f` at the point `x`, if it exists.  Zero otherwise.\n\nIf the derivative exists (i.e., `∃ f', HasDerivAt f f' x`), then\n`f x' = f x + (x' - x) • deriv f x + o(x' - x)` where `x'` converges to `x`.\n\n***\n*import Mathlib.Analysis.Calculus.Deriv.Basic*```lean\nℝ\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "deriv <SLOT>",
+                                        "hover_information": "```lean\nderiv.{u, v} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {F : Type v} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : 𝕜 → F)\n  (x : 𝕜) : F\n```\n***\nDerivative of `f` at the point `x`, if it exists.  Zero otherwise.\n\nIf the derivative exists (i.e., `∃ f', HasDerivAt f f' x`), then\n`f x' = f x + (x' - x) • deriv f x + o(x' - x)` where `x'` converges to `x`.\n\n***\n*import Mathlib.Analysis.Calculus.Deriv.Basic*```lean\nℝ → ℝ\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "f",
+                                                "hover_information": "```lean\nf : ℝ → ℝ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "x",
+                                        "hover_information": "```lean\nx : ℝ\n```",
+                                        "children": []
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hpos_f'''",
+                        "hover_information": "```lean\nhpos_f''' : ∀ (x : ℝ), 0 < deriv (deriv (deriv f)) x\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "∀ <SLOT>, (<SLOT> < <SLOT>)",
+                        "hover_information": "```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "x",
+                                "hover_information": "```lean\nx : ℝ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "0",
+                                "hover_information": "```lean\n0 : ℝ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "deriv <SLOT> <SLOT>",
+                                "hover_information": "```lean\nderiv.{u, v} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {F : Type v} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : 𝕜 → F)\n  (x : 𝕜) : F\n```\n***\nDerivative of `f` at the point `x`, if it exists.  Zero otherwise.\n\nIf the derivative exists (i.e., `∃ f', HasDerivAt f f' x`), then\n`f x' = f x + (x' - x) • deriv f x + o(x' - x)` where `x'` converges to `x`.\n\n***\n*import Mathlib.Analysis.Calculus.Deriv.Basic*```lean\nℝ\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "deriv <SLOT>",
+                                        "hover_information": "```lean\nderiv.{u, v} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {F : Type v} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : 𝕜 → F)\n  (x : 𝕜) : F\n```\n***\nDerivative of `f` at the point `x`, if it exists.  Zero otherwise.\n\nIf the derivative exists (i.e., `∃ f', HasDerivAt f f' x`), then\n`f x' = f x + (x' - x) • deriv f x + o(x' - x)` where `x'` converges to `x`.\n\n***\n*import Mathlib.Analysis.Calculus.Deriv.Basic*```lean\nℝ → ℝ\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "deriv <SLOT>",
+                                                "hover_information": "```lean\nderiv.{u, v} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {F : Type v} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : 𝕜 → F)\n  (x : 𝕜) : F\n```\n***\nDerivative of `f` at the point `x`, if it exists.  Zero otherwise.\n\nIf the derivative exists (i.e., `∃ f', HasDerivAt f f' x`), then\n`f x' = f x + (x' - x) • deriv f x + o(x' - x)` where `x'` converges to `x`.\n\n***\n*import Mathlib.Analysis.Calculus.Deriv.Basic*```lean\nℝ → ℝ\n```",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "f",
+                                                        "hover_information": "```lean\nf : ℝ → ℝ\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "x",
+                                        "hover_information": "```lean\nx : ℝ\n```",
+                                        "children": []
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hineq",
+                        "hover_information": "```lean\nhineq : ∀ (x : ℝ), deriv (deriv (deriv f)) x ≤ f x\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "∀ <SLOT>, <SLOT>",
+                        "hover_information": "```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "x",
+                                "hover_information": "```lean\nx : ℝ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "<SLOT> ≤ <SLOT>",
+                                "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` ",
+                                "children": [
+                                    {
+                                        "formal_content": "deriv <SLOT> <SLOT>",
+                                        "hover_information": "```lean\nderiv.{u, v} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {F : Type v} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : 𝕜 → F)\n  (x : 𝕜) : F\n```\n***\nDerivative of `f` at the point `x`, if it exists.  Zero otherwise.\n\nIf the derivative exists (i.e., `∃ f', HasDerivAt f f' x`), then\n`f x' = f x + (x' - x) • deriv f x + o(x' - x)` where `x'` converges to `x`.\n\n***\n*import Mathlib.Analysis.Calculus.Deriv.Basic*```lean\nℝ\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "deriv <SLOT>",
+                                                "hover_information": "```lean\nderiv.{u, v} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {F : Type v} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : 𝕜 → F)\n  (x : 𝕜) : F\n```\n***\nDerivative of `f` at the point `x`, if it exists.  Zero otherwise.\n\nIf the derivative exists (i.e., `∃ f', HasDerivAt f f' x`), then\n`f x' = f x + (x' - x) • deriv f x + o(x' - x)` where `x'` converges to `x`.\n\n***\n*import Mathlib.Analysis.Calculus.Deriv.Basic*```lean\nℝ → ℝ\n```",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "deriv <SLOT>",
+                                                        "hover_information": "```lean\nderiv.{u, v} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {F : Type v} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : 𝕜 → F)\n  (x : 𝕜) : F\n```\n***\nDerivative of `f` at the point `x`, if it exists.  Zero otherwise.\n\nIf the derivative exists (i.e., `∃ f', HasDerivAt f f' x`), then\n`f x' = f x + (x' - x) • deriv f x + o(x' - x)` where `x'` converges to `x`.\n\n***\n*import Mathlib.Analysis.Calculus.Deriv.Basic*```lean\nℝ → ℝ\n```",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "f",
+                                                                "hover_information": "```lean\nf : ℝ → ℝ\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "formal_content": "x",
+                                                "hover_information": "```lean\nx : ℝ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "f <SLOT>",
+                                        "hover_information": "```lean\nf : ℝ → ℝ\n``````lean\nℝ\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "x",
+                                                "hover_information": "```lean\nx : ℝ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "∀ <SLOT>, (<SLOT> < <SLOT>)",
+                "hover_information": "```lean\nProp\n```",
+                "children": [
+                    {
+                        "formal_content": "x",
+                        "hover_information": "```lean\nx : ℝ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "deriv <SLOT> <SLOT>",
+                        "hover_information": "```lean\nderiv.{u, v} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {F : Type v} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : 𝕜 → F)\n  (x : 𝕜) : F\n```\n***\nDerivative of `f` at the point `x`, if it exists.  Zero otherwise.\n\nIf the derivative exists (i.e., `∃ f', HasDerivAt f f' x`), then\n`f x' = f x + (x' - x) • deriv f x + o(x' - x)` where `x'` converges to `x`.\n\n***\n*import Mathlib.Analysis.Calculus.Deriv.Basic*```lean\nℝ\n```",
+                        "children": [
+                            {
+                                "formal_content": "f",
+                                "hover_information": "```lean\nf : ℝ → ℝ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "x",
+                                "hover_information": "```lean\nx : ℝ\n```",
+                                "children": []
+                            }
+                        ]
+                    },
+                    {
+                        "formal_content": "<SLOT> * <SLOT>",
+                        "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                        "children": [
+                            {
+                                "formal_content": "2",
+                                "hover_information": "```lean\n2 : ℝ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "f <SLOT>",
+                                "hover_information": "```lean\nf : ℝ → ℝ\n``````lean\nℝ\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "x",
+                                        "hover_information": "```lean\nx : ℝ\n```",
+                                        "children": []
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

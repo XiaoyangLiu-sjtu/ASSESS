@@ -1,0 +1,30 @@
+{"{:}": [[6, 24], [6, 35]], "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n"}
+{":": [[6, 24], [6, 121]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"R": [[6, 25], [6, 26]], "hover_information": "```lean\nR : Type u_1\n```"}
+{"Type*": [[6, 29], [6, 34]], "hover_information": "The syntax `variable (X Y ... Z : Type*)` creates a new distinct implicit universe variable\n`> 0` for each variable in the sequence. "}
+{"[]": [[6, 36], [6, 48]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"CommRing ": [[6, 37], [6, 47]], "hover_information": "```lean\nCommRing.{u} (α : Type u) : Type u\n```\n***\nA commutative ring is a ring with commutative multiplication. \n***\n*import Mathlib.Algebra.Ring.Defs*```lean\nType u_1\n```"}
+{"R": [[6, 46], [6, 47]], "hover_information": "```lean\nR : Type u_1\n```"}
+{":": [[6, 49], [6, 67]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hR": [[6, 50], [6, 52]], "hover_information": "```lean\nhR : 0 ≠ 1\n```"}
+{" : ": [[6, 55], [6, 62]], "hover_information": "```lean\n0 : R\n```\n***\nType ascription notation: `(0 : Int)` instructs Lean to process `0` as a value of type `Int`.\nAn empty type ascription `(e :)` elaborates `e` without the expected type.\nThis is occasionally useful when Lean's heuristics for filling arguments from the expected type\ndo not yield the right result.\n"}
+{" ≠ ": [[6, 55], [6, 66]], "hover_information": "```lean\nProp\n```\n***\n`a ≠ b`, or `Ne a b` is defined as `¬ (a = b)` or `a = b → False`,\nand asserts that `a` and `b` are not equal.\n"}
+{"0": [[6, 56], [6, 57]], "hover_information": "```lean\n0 : R\n```"}
+{"R": [[6, 60], [6, 61]], "hover_information": "```lean\nR : Type u_1\n```"}
+{"1": [[6, 65], [6, 66]], "hover_information": "```lean\n1 : R\n```"}
+{"{:}": [[6, 68], [6, 75]], "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n"}
+{"a": [[6, 69], [6, 70]], "hover_information": "```lean\na : R\n```"}
+{"R": [[6, 73], [6, 74]], "hover_information": "```lean\nR : Type u_1\n```"}
+{":": [[6, 76], [6, 96]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"ha": [[6, 77], [6, 79]], "hover_information": "```lean\nha : IsNilpotent a\n```"}
+{"IsNilpotent ": [[6, 82], [6, 95]], "hover_information": "```lean\nIsNilpotent.{u_1} {R : Type u_1} [Zero R] [Pow R ℕ] (x : R) : Prop\n```\n***\nAn element is said to be nilpotent if some natural-number-power of it equals zero.\n\nNote that we require only the bare minimum assumptions for the definition to make sense. Even\n`MonoidWithZero` is too strong since nilpotency is important in the study of rings that are only\npower-associative. \n***\n*import Mathlib.RingTheory.Nilpotent.Defs*```lean\nProp\n```"}
+{"a": [[6, 94], [6, 95]], "hover_information": "```lean\na : R\n```"}
+{":": [[6, 97], [6, 104]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"b": [[6, 98], [6, 99]], "hover_information": "```lean\nb : R\n```"}
+{"R": [[6, 102], [6, 103]], "hover_information": "```lean\nR : Type u_1\n```"}
+{"IsUnit ": [[6, 107], [6, 121]], "hover_information": "```lean\nIsUnit.{u_1} {M : Type u_1} [Monoid M] (a : M) : Prop\n```\n***\nAn element `a : M` of a `Monoid` is a unit if it has a two-sided inverse.\nThe actual definition says that `a` is equal to some `u : Mˣ`, where\n`Mˣ` is a bundled version of `IsUnit`. \n***\n*import Mathlib.Algebra.Group.Units*```lean\nProp\n```"}
+{"1": [[6, 115], [6, 116]], "hover_information": "```lean\n1 : R\n```"}
+{"-": [[6, 115], [6, 120]], "hover_information": "```lean\nR\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. "}
+{"a": [[6, 117], [6, 118]], "hover_information": "```lean\na : R\n```"}
+{"*": [[6, 117], [6, 120]], "hover_information": "```lean\nR\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"b": [[6, 119], [6, 120]], "hover_information": "```lean\nb : R\n```"}

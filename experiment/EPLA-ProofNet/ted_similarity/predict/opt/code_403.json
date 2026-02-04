@@ -1,0 +1,262 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\nimport Aesop\n\nset_option maxHeartbeats 0\n\nopen BigOperators Real Nat Topology Rat\n\n",
+        "formal_statement": "theorem test_problem (α : Type*) [Countable α] (Y : α → Type*) [∀ i, TopologicalSpace (Y i)] (h : ∀ i, ∃ (S : Set (Y i)), S.Countable ∧ Dense S) : ∃ (T : Set (Π i, Y i)), T.Countable ∧ Dense T := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> <SLOT> <SLOT> <SLOT> <SLOT> : <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "α",
+                        "hover_information": "```lean\nα : Type u_1\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Type*",
+                        "hover_information": "The syntax `variable (X Y ... Z : Type*)` creates a new distinct implicit universe variable\n`> 0` for each variable in the sequence. ",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "Countable <SLOT>",
+                        "hover_information": "```lean\nCountable.{u} (α : Sort u) : Prop\n```\n***\nA type `α` is countable if there exists an injective map `α → ℕ`. \n***\n*import Mathlib.Data.Countable.Defs*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "α",
+                                "hover_information": "```lean\nα : Type u_1\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "Y",
+                        "hover_information": "```lean\nY : α → Type u_2\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> → <SLOT>",
+                        "hover_information": "```lean\nType (max u_1 (u_2 + 1))\n```",
+                        "children": [
+                            {
+                                "formal_content": "α",
+                                "hover_information": "```lean\nα : Type u_1\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "Type*",
+                                "hover_information": "The syntax `variable (X Y ... Z : Type*)` creates a new distinct implicit universe variable\n`> 0` for each variable in the sequence. ",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "∀ <SLOT>, <SLOT>",
+                        "hover_information": "```lean\nType (max u_1 u_2)\n```",
+                        "children": [
+                            {
+                                "formal_content": "i",
+                                "hover_information": "```lean\ni : α\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "TopologicalSpace <SLOT>",
+                                "hover_information": "```lean\nTopologicalSpace.{u} (X : Type u) : Type u\n```\n***\nA topology on `X`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nType u_2\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "Y <SLOT>",
+                                        "hover_information": "```lean\nY : α → Type u_2\n``````lean\nType u_2\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "i",
+                                                "hover_information": "```lean\ni : α\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "h",
+                        "hover_information": "```lean\nh : ∀ (i : α), ∃ S, S.Countable ∧ Dense S\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "∀ <SLOT>, <SLOT>",
+                        "hover_information": "```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "i",
+                                "hover_information": "```lean\ni : α\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "∃ <SLOT> : <SLOT>, <SLOT>",
+                                "hover_information": "```lean\nProp\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "S",
+                                        "hover_information": "```lean\nS : Set (Y i)\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "Set <SLOT>",
+                                        "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType u_2\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "Y <SLOT>",
+                                                "hover_information": "```lean\nY : α → Type u_2\n``````lean\nType u_2\n```",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "i",
+                                                        "hover_information": "```lean\ni : α\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "<SLOT> ∧ <SLOT>",
+                                        "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n",
+                                        "children": [
+                                            {
+                                                "formal_content": "<SLOT>.<SLOT>",
+                                                "hover_information": "```lean\nProp\n```",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "S",
+                                                        "hover_information": "```lean\nS : Set (Y i)\n```",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "Countable",
+                                                        "hover_information": "```lean\nSet.Countable.{u} {α : Type u} (s : Set α) : Prop\n```\n***\nA set `s` is countable if the corresponding subtype is countable,\ni.e., there exists an injective map `f : s → ℕ`.\n\nNote that this is an abbreviation, so `hs : Set.Countable s` in the proof context\nis the same as an instance `Countable s`.\nFor a constructive version, see `Encodable`.\n\n***\n*import Mathlib.Data.Set.Countable*",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "formal_content": "Dense <SLOT>",
+                                                "hover_information": "```lean\nDense.{u} {X : Type u} [TopologicalSpace X] (s : Set X) : Prop\n```\n***\nA set is dense in a topological space if every point belongs to its closure. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "S",
+                                                        "hover_information": "```lean\nS : Set (Y i)\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "∃ <SLOT> : <SLOT>, <SLOT>",
+                "hover_information": "```lean\nProp\n```",
+                "children": [
+                    {
+                        "formal_content": "T",
+                        "hover_information": "```lean\nT : Set ((i : α) → Y i)\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Set <SLOT>",
+                        "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType (max u_1 u_2)\n```",
+                        "children": [
+                            {
+                                "formal_content": "Π <SLOT>, <SLOT>",
+                                "hover_information": "```lean\nType (max u_1 u_2)\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "i",
+                                        "hover_information": "```lean\ni : α\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "Y <SLOT>",
+                                        "hover_information": "```lean\nY : α → Type u_2\n``````lean\nType u_2\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "i",
+                                                "hover_information": "```lean\ni : α\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "formal_content": "<SLOT> ∧ <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n",
+                        "children": [
+                            {
+                                "formal_content": "<SLOT>.<SLOT>",
+                                "hover_information": "```lean\nProp\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "T",
+                                        "hover_information": "```lean\nT : Set ((i : α) → Y i)\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "Countable",
+                                        "hover_information": "```lean\nSet.Countable.{u} {α : Type u} (s : Set α) : Prop\n```\n***\nA set `s` is countable if the corresponding subtype is countable,\ni.e., there exists an injective map `f : s → ℕ`.\n\nNote that this is an abbreviation, so `hs : Set.Countable s` in the proof context\nis the same as an instance `Countable s`.\nFor a constructive version, see `Encodable`.\n\n***\n*import Mathlib.Data.Set.Countable*",
+                                        "children": []
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "Dense <SLOT>",
+                                "hover_information": "```lean\nDense.{u} {X : Type u} [TopologicalSpace X] (s : Set X) : Prop\n```\n***\nA set is dense in a topological space if every point belongs to its closure. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "T",
+                                        "hover_information": "```lean\nT : Set ((i : α) → Y i)\n```",
+                                        "children": []
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

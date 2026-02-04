@@ -1,0 +1,30 @@
+{":": [[2, 28], [2, 129]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"∃  : , ": [[2, 30], [2, 129]], "hover_information": "```lean\nProp\n```"}
+{"E": [[2, 33], [2, 34]], "hover_information": "```lean\nE : Set ℝ\n```"}
+{"Set ": [[2, 37], [2, 42]], "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType\n```"}
+{"ℝ": [[2, 41], [2, 42]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{"∃  : , ": [[2, 45], [2, 129]], "hover_information": "```lean\nProp\n```"}
+{"f": [[2, 48], [2, 49]], "hover_information": "```lean\nf : ↑E → ℝ\n```"}
+{"E": [[2, 52], [2, 53]], "hover_information": "```lean\nE : Set ℝ\n```"}
+{" → ": [[2, 52], [2, 57]], "hover_information": "```lean\nType\n```"}
+{"ℝ": [[2, 56], [2, 57]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{"Continuous ": [[2, 60], [2, 72]], "hover_information": "```lean\nContinuous.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] (f : X → Y) : Prop\n```\n***\nA function between topological spaces is continuous if the preimage\nof every open set is open. Registered as a structure to make sure it is not unfolded by Lean. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```"}
+{" ∧ ": [[2, 60], [2, 129]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"f": [[2, 71], [2, 72]], "hover_information": "```lean\nf : ↑E → ℝ\n```"}
+{"¬ ": [[2, 75], [2, 129]], "hover_information": "```lean\nProp\n```\n***\n`Not p`, or `¬p`, is the negation of `p`. It is defined to be `p → False`,\nso if your goal is `¬p` you can use `intro h` to turn the goal into\n`h : p ⊢ False`, and if you have `hn : ¬p` and `h : p` then `hn h : False`\nand `(hn h).elim` will prove anything.\nFor more information: [Propositional Logic](https://lean-lang.org/theorem_proving_in_lean4/propositions_and_proofs.html#propositional-logic)\n"}
+{"∃  : , ": [[2, 78], [2, 128]], "hover_information": "```lean\nProp\n```"}
+{"g": [[2, 81], [2, 82]], "hover_information": "```lean\ng : ℝ → ℝ\n```"}
+{"ℝ": [[2, 85], [2, 86]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{" → ": [[2, 85], [2, 90]], "hover_information": "```lean\nType\n```"}
+{"ℝ": [[2, 89], [2, 90]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{"Continuous ": [[2, 93], [2, 105]], "hover_information": "```lean\nContinuous.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] (f : X → Y) : Prop\n```\n***\nA function between topological spaces is continuous if the preimage\nof every open set is open. Registered as a structure to make sure it is not unfolded by Lean. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```"}
+{" ∧ ": [[2, 93], [2, 128]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"g": [[2, 104], [2, 105]], "hover_information": "```lean\ng : ℝ → ℝ\n```"}
+{"∀  : , ": [[2, 109], [2, 127]], "hover_information": "```lean\nProp\n```"}
+{"x": [[2, 111], [2, 112]], "hover_information": "```lean\nx : ↑E\n```"}
+{"E": [[2, 115], [2, 116]], "hover_information": "```lean\nE : Set ℝ\n```"}
+{"g ": [[2, 118], [2, 121]], "hover_information": "```lean\ng : ℝ → ℝ\n``````lean\nℝ\n```"}
+{" = ": [[2, 118], [2, 127]], "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n"}
+{"x": [[2, 120], [2, 121]], "hover_information": "```lean\nx : ↑E\n```"}
+{"f ": [[2, 124], [2, 127]], "hover_information": "```lean\nf : ↑E → ℝ\n``````lean\nℝ\n```"}
+{"x": [[2, 126], [2, 127]], "hover_information": "```lean\nx : ↑E\n```"}

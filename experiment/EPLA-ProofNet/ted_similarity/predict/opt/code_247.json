@@ -1,0 +1,156 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib",
+        "formal_statement": "theorem my_favorite_theorem {R S : Type _} [Ring R] [Ring S] (φ : R →+* S) (hφ : Function.Surjective φ) : φ '' Set.center R ⊆ Set.center S := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> <SLOT> <SLOT> <SLOT> <SLOT> : <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "{<SLOT> <SLOT> : <SLOT>}",
+                "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n",
+                "children": [
+                    {
+                        "formal_content": "R",
+                        "hover_information": "```lean\nR : Type u_1\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "S",
+                        "hover_information": "```lean\nS : Type u_2\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Type _",
+                        "hover_information": "A type universe. `Type ≡ Type 0`, `Type u ≡ Sort (u + 1)`. ",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "Ring <SLOT>",
+                        "hover_information": "```lean\nRing.{u} (R : Type u) : Type u\n```\n***\nA `Ring` is a `Semiring` with negation making it an additive group. \n***\n*import Mathlib.Algebra.Ring.Defs*```lean\nType u_1\n```",
+                        "children": [
+                            {
+                                "formal_content": "R",
+                                "hover_information": "```lean\nR : Type u_1\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "Ring <SLOT>",
+                        "hover_information": "```lean\nRing.{u} (R : Type u) : Type u\n```\n***\nA `Ring` is a `Semiring` with negation making it an additive group. \n***\n*import Mathlib.Algebra.Ring.Defs*```lean\nType u_2\n```",
+                        "children": [
+                            {
+                                "formal_content": "S",
+                                "hover_information": "```lean\nS : Type u_2\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "φ",
+                        "hover_information": "```lean\nφ : R →+* S\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> →+* <SLOT>",
+                        "hover_information": "```lean\nType (max u_1 u_2)\n```\n***\n`α →+* β` denotes the type of ring homomorphisms from `α` to `β`. ",
+                        "children": [
+                            {
+                                "formal_content": "R",
+                                "hover_information": "```lean\nR : Type u_1\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "S",
+                                "hover_information": "```lean\nS : Type u_2\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hφ",
+                        "hover_information": "```lean\nhφ : Function.Surjective ⇑φ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Function.Surjective <SLOT>",
+                        "hover_information": "```lean\nFunction.Surjective.{u₁, u₂} {α : Sort u₁} {β : Sort u₂} (f : α → β) : Prop\n```\n***\nA function `f : α → β` is called surjective if every `b : β` is equal to `f a`\nfor some `a : α`. \n***\n*import Mathlib.Init.Function*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "φ",
+                                "hover_information": "```lean\nφ : R →+* S\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> ⊆ <SLOT>",
+                "hover_information": "```lean\nProp\n```\n***\nSubset relation: `a ⊆ b`  ",
+                "children": [
+                    {
+                        "formal_content": "<SLOT> '' <SLOT>",
+                        "hover_information": "```lean\nSet S\n```\n***\n`f '' s` denotes the image of `s : Set α` under the function `f : α → β`. ",
+                        "children": [
+                            {
+                                "formal_content": "φ",
+                                "hover_information": "```lean\nφ : R →+* S\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "Set.center <SLOT>",
+                                "hover_information": "```lean\nSet.center.{u_1} (M : Type u_1) [Mul M] : Set M\n```\n***\nThe center of a magma. \n***\n*import Mathlib.Algebra.Group.Center*```lean\nSet R\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "R",
+                                        "hover_information": "```lean\nR : Type u_1\n```",
+                                        "children": []
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "formal_content": "Set.center <SLOT>",
+                        "hover_information": "```lean\nSet.center.{u_1} (M : Type u_1) [Mul M] : Set M\n```\n***\nThe center of a magma. \n***\n*import Mathlib.Algebra.Group.Center*```lean\nSet S\n```",
+                        "children": [
+                            {
+                                "formal_content": "S",
+                                "hover_information": "```lean\nS : Type u_2\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

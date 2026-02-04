@@ -1,0 +1,18 @@
+{":": [[8, 21], [8, 97]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"∃  :   :   : , ": [[8, 23], [8, 97]], "hover_information": "```lean\nProp\n```"}
+{"G": [[8, 26], [8, 27]], "hover_information": "```lean\nG : Type u_1\n```"}
+{"Type*": [[8, 30], [8, 35]], "hover_information": "The syntax `variable (X Y ... Z : Type*)` creates a new distinct implicit universe variable\n`> 0` for each variable in the sequence. "}
+{"_": [[8, 38], [8, 39]], "hover_information": "A placeholder term, to be synthesized by unification. "}
+{"Group ": [[8, 42], [8, 49]], "hover_information": "```lean\nGroup.{u} (G : Type u) : Type u\n```\n***\nA `Group` is a `Monoid` with an operation `⁻¹` satisfying `a⁻¹ * a = 1`.\n\nThere is also a division operation `/` such that `a / b = a * b⁻¹`,\nwith a default so that `a / b = a * b⁻¹` holds by definition.\n\nUse `Group.ofLeftAxioms` or `Group.ofRightAxioms` to define a group structure\non a type with the minumum proof obligations.\n\n***\n*import Mathlib.Algebra.Group.Defs*```lean\nType u_1\n```"}
+{"G": [[8, 48], [8, 49]], "hover_information": "```lean\nG : Type u_1\n```"}
+{"H": [[8, 52], [8, 53]], "hover_information": "```lean\nH : Subgroup G\n```"}
+{"Subgroup ": [[8, 56], [8, 66]], "hover_information": "```lean\nSubgroup.{u_5} (G : Type u_5) [Group G] : Type u_5\n```\n***\nA subgroup of a group `G` is a subset containing 1, closed under multiplication\nand closed under multiplicative inverse. \n***\n*import Mathlib.Algebra.Group.Subgroup.Basic*```lean\nType u_1\n```"}
+{"G": [[8, 65], [8, 66]], "hover_information": "```lean\nG : Type u_1\n```"}
+{"H": [[8, 69], [8, 70]], "hover_information": "```lean\nH : Subgroup G\n```"}
+{".": [[8, 69], [8, 77]], "hover_information": "```lean\nProp\n```"}
+{" ∧ ": [[8, 69], [8, 97]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"Normal": [[8, 71], [8, 77]], "hover_information": "```lean\nSubgroup.Normal.{u_1} {G : Type u_1} [Group G] (H : Subgroup G) : Prop\n```\n***\nA subgroup is normal if whenever `n ∈ H`, then `g * n * g⁻¹ ∈ H` for every `g : G` \n***\n*import Mathlib.Algebra.Group.Subgroup.Basic*"}
+{"¬": [[8, 80], [8, 97]], "hover_information": "```lean\nProp\n```\n***\n`Not p`, or `¬p`, is the negation of `p`. It is defined to be `p → False`,\nso if your goal is `¬p` you can use `intro h` to turn the goal into\n`h : p ⊢ False`, and if you have `hn : ¬p` and `h : p` then `hn h : False`\nand `(hn h).elim` will prove anything.\nFor more information: [Propositional Logic](https://lean-lang.org/theorem_proving_in_lean4/propositions_and_proofs.html#propositional-logic)\n"}
+{"H": [[8, 81], [8, 82]], "hover_information": "```lean\nH : Subgroup G\n```"}
+{".": [[8, 81], [8, 97]], "hover_information": "```lean\nProp\n```"}
+{"Characteristic": [[8, 83], [8, 97]], "hover_information": "```lean\nSubgroup.Characteristic.{u_1} {G : Type u_1} [Group G] (H : Subgroup G) : Prop\n```\n***\nA subgroup is characteristic if it is fixed by all automorphisms.\nSeveral equivalent conditions are provided by lemmas of the form `Characteristic.iff...` \n***\n*import Mathlib.Algebra.Group.Subgroup.Basic*"}

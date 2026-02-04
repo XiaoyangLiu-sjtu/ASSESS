@@ -1,0 +1,13 @@
+{
+    "beq": {
+        "true_positive": 281,
+        "true_negative": 213,
+        "false_positive": 4,
+        "false_negative": 333,
+        "total": 831,
+        "precision": 0.9859649122807017,
+        "recall": 0.4576547231270358,
+        "accuracy": 0.5944645006016848,
+        "kappa": 0.29475004344114303
+    }
+}

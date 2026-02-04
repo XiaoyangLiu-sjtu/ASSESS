@@ -1,0 +1,20 @@
+{":": [[4, 49], [4, 60]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"f": [[4, 50], [4, 51]], "hover_information": "```lean\nf : ℝ → ℝ\n```"}
+{"ℝ": [[4, 54], [4, 55]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{" → ": [[4, 54], [4, 59]], "hover_information": "```lean\nType\n```"}
+{"ℝ": [[4, 58], [4, 59]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{":": [[4, 61], [4, 99]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hf": [[4, 62], [4, 64]], "hover_information": "```lean\nhf : ∀ x > 0, DifferentiableAt ℝ f x\n```"}
+{"∀   , ": [[4, 67], [4, 98]], "hover_information": "```lean\nProp\n```\n***\nThe notation `∀ x < 2, p x` is shorthand for `∀ x, x < 2 → p x`,\nand similarly for other binary operators.\n"}
+{"x": [[4, 69], [4, 70]], "hover_information": "```lean\nx : ℝ\n```"}
+{">": [[4, 71], [4, 74]], "hover_information": "Declare `∃ x > y, ...` as syntax for `∃ x, x > y ∧ ...` "}
+{"0": [[4, 73], [4, 74]], "hover_information": "```lean\n0 : ℝ\n```"}
+{"DifferentiableAt   ": [[4, 76], [4, 98]], "hover_information": "```lean\nDifferentiableAt.{u_3, u_2, u_1} (𝕜 : Type u_1) [NontriviallyNormedField 𝕜] {E : Type u_2} [NormedAddCommGroup E]\n  [NormedSpace 𝕜 E] {F : Type u_3} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : E → F) (x : E) : Prop\n```\n***\nA function `f` is differentiable at a point `x` if it admits a derivative there (possibly\nnon-unique). \n***\n*import Mathlib.Analysis.Calculus.FDeriv.Basic*```lean\nProp\n```"}
+{"ℝ": [[4, 93], [4, 94]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{"f": [[4, 95], [4, 96]], "hover_information": "```lean\nf : ℝ → ℝ\n```"}
+{"x": [[4, 97], [4, 98]], "hover_information": "```lean\nx : ℝ\n```"}
+{":": [[4, 100], [4, 132]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hf'": [[4, 101], [4, 104]], "hover_information": "```lean\nhf' : Tendsto (deriv f) atTop (sorryAx (Filter ℝ) true)\n```"}
+{"Tendsto   ": [[4, 107], [4, 132]], "hover_information": "```lean\nFilter.Tendsto.{u, v} {α : Type u} {β : Type v} (f : α → β) (l₁ : Filter α) (l₂ : Filter β) : Prop\n```\n***\n`Filter.Tendsto` is the generic \"limit of a function\" predicate.\n`Tendsto f l₁ l₂` asserts that for every `l₂` neighborhood `a`,\nthe `f`-preimage of `a` is an `l₁` neighborhood. \n***\n*import Mathlib.Order.Filter.Basic*```lean\nProp\n```"}
+{"deriv ": [[4, 116], [4, 123]], "hover_information": "```lean\nderiv.{u, v} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {F : Type v} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : 𝕜 → F)\n  (x : 𝕜) : F\n```\n***\nDerivative of `f` at the point `x`, if it exists.  Zero otherwise.\n\nIf the derivative exists (i.e., `∃ f', HasDerivAt f f' x`), then\n`f x' = f x + (x' - x) • deriv f x + o(x' - x)` where `x'` converges to `x`.\n\n***\n*import Mathlib.Analysis.Calculus.Deriv.Basic*```lean\nℝ → ℝ\n```"}
+{"f": [[4, 122], [4, 123]], "hover_information": "```lean\nf : ℝ → ℝ\n```"}

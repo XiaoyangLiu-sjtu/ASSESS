@@ -1,0 +1,220 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\n\nopen Complex Filter Function Metric Finset\nopen scoped BigOperators Topology\n\n",
+        "formal_statement": "theorem exercise_1_19c (z : ℂ) (hz : abs z = 1) (hz2 : z ≠ 1) (s : ℕ → ℂ) (h : s = (λ n => ∑ i in (range n), i * z / i)) : ∃ z, Tendsto s atTop (𝓝 z) := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> <SLOT> <SLOT> <SLOT> <SLOT> : <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "z",
+                        "hover_information": "```lean\nz : ℂ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "ℂ",
+                        "hover_information": "```lean\nComplex : Type\n```\n***\nComplex numbers consist of two `Real`s: a real part `re` and an imaginary part `im`. \n***\n*import Mathlib.Data.Complex.Basic*",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hz",
+                        "hover_information": "```lean\nhz : Complex.abs z = 1\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> = <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n",
+                        "children": [
+                            {
+                                "formal_content": "abs <SLOT>",
+                                "hover_information": "```lean\nComplex.abs : AbsoluteValue ℂ ℝ\n```\n***\nThe complex absolute value function, defined as the square root of the norm squared. \n***\n*import Mathlib.Data.Complex.Abs*```lean\nℝ\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "z",
+                                        "hover_information": "```lean\nz : ℂ\n```",
+                                        "children": []
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "1",
+                                "hover_information": "```lean\n1 : ℝ\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hz2",
+                        "hover_information": "```lean\nhz2 : z ≠ 1\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> ≠ <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\n`a ≠ b`, or `Ne a b` is defined as `¬ (a = b)` or `a = b → False`,\nand asserts that `a` and `b` are not equal.\n",
+                        "children": [
+                            {
+                                "formal_content": "z",
+                                "hover_information": "```lean\nz : ℂ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "1",
+                                "hover_information": "```lean\n1 : ℂ\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "s",
+                        "hover_information": "```lean\ns : ℕ → ℂ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> → <SLOT>",
+                        "hover_information": "```lean\nType\n```",
+                        "children": [
+                            {
+                                "formal_content": "ℕ",
+                                "hover_information": "```lean\nNat : Type\n```\n***\nThe type of natural numbers, starting at zero. It is defined as an\ninductive type freely generated by \"zero is a natural number\" and\n\"the successor of a natural number is a natural number\".\n\nYou can prove a theorem `P n` about `n : Nat` by `induction n`, which will\nexpect a proof of the theorem for `P 0`, and a proof of `P (succ i)` assuming\na proof of `P i`. The same method also works to define functions by recursion\non natural numbers: induction and recursion are two expressions of the same\noperation from Lean's point of view.\n\n```\nopen Nat\nexample (n : Nat) : n < succ n := by\n  induction n with\n  | zero =>\n    show 0 < 1\n    decide\n  | succ i ih => -- ih : i < succ i\n    show succ i < succ (succ i)\n    exact Nat.succ_lt_succ ih\n```\n\nThis type is special-cased by both the kernel and the compiler:\n* The type of expressions contains \"`Nat` literals\" as a primitive constructor,\n  and the kernel knows how to reduce zero/succ expressions to nat literals.\n* If implemented naively, this type would represent a numeral `n` in unary as a\n  linked list with `n` links, which is horribly inefficient. Instead, the\n  runtime itself has a special representation for `Nat` which stores numbers up\n  to 2^63 directly and larger numbers use an arbitrary precision \"bignum\"\n  library (usually [GMP](https://gmplib.org/)).\n\n***\n*import Init.Prelude*",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "ℂ",
+                                "hover_information": "```lean\nComplex : Type\n```\n***\nComplex numbers consist of two `Real`s: a real part `re` and an imaginary part `im`. \n***\n*import Mathlib.Data.Complex.Basic*",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "h",
+                        "hover_information": "```lean\nh : s = fun n => ∑ i ∈ range n, ↑i * z / ↑i\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> = <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n",
+                        "children": [
+                            {
+                                "formal_content": "s",
+                                "hover_information": "```lean\ns : ℕ → ℂ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "λ <SLOT> => <SLOT>",
+                                "hover_information": "```lean\nℕ → ℂ\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "n",
+                                        "hover_information": "```lean\nn : ℕ\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "∑ <SLOT> in <SLOT>, <SLOT>",
+                                        "hover_information": "```lean\nℂ\n```\n***\n(Deprecated, use `∑ x ∈ s, f x`)\n`∑ x in s, f x` is notation for `Finset.sum s f`. It is the sum of `f x`,\nwhere `x` ranges over the finite set `s`. ",
+                                        "children": [
+                                            {
+                                                "formal_content": "i",
+                                                "hover_information": "```lean\ni : ℕ\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "range <SLOT>",
+                                                "hover_information": "```lean\nFinset.range (n : ℕ) : Finset ℕ\n```\n***\n`range n` is the set of natural numbers less than `n`. \n***\n*import Mathlib.Data.Finset.Basic*```lean\nFinset ℕ\n```",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "n",
+                                                        "hover_information": "```lean\nn : ℕ\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "formal_content": "<SLOT> / <SLOT>",
+                                                "hover_information": "```lean\nℂ\n```\n***\n`a / b` computes the result of dividing `a` by `b`.\nThe meaning of this notation is type-dependent.\n* For most types like `Nat`, `Int`, `Rat`, `Real`, `a / 0` is defined to be `0`.\n* For `Nat`, `a / b` rounds downwards.\n* For `Int`, `a / b` rounds downwards if `b` is positive or upwards if `b` is negative.\n  It is implemented as `Int.ediv`, the unique function satisfiying\n  `a % b + b * (a / b) = a` and `0 ≤ a % b < natAbs b` for `b ≠ 0`.\n  Other rounding conventions are available using the functions\n  `Int.fdiv` (floor rounding) and `Int.div` (truncation rounding).\n* For `Float`, `a / 0` follows the IEEE 754 semantics for division,\n  usually resulting in `inf` or `nan`. ",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "<SLOT> * <SLOT>",
+                                                        "hover_information": "```lean\nℂ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "i",
+                                                                "hover_information": "```lean\ni : ℕ\n```",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "formal_content": "z",
+                                                                "hover_information": "```lean\nz : ℂ\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "formal_content": "i",
+                                                        "hover_information": "```lean\ni : ℕ\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "∃ <SLOT>, <SLOT>",
+                "hover_information": "```lean\nProp\n```",
+                "children": [
+                    {
+                        "formal_content": "z",
+                        "hover_information": "```lean\nz : ?m.2264 z✝ hz hz2 s h\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Tendsto <SLOT> atTop ",
+                        "hover_information": "```lean\nFilter.Tendsto.{u, v} {α : Type u} {β : Type v} (f : α → β) (l₁ : Filter α) (l₂ : Filter β) : Prop\n```\n***\n`Filter.Tendsto` is the generic \"limit of a function\" predicate.\n`Tendsto f l₁ l₂` asserts that for every `l₂` neighborhood `a`,\nthe `f`-preimage of `a` is an `l₁` neighborhood. \n***\n*import Mathlib.Order.Filter.Basic*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "s",
+                                "hover_information": "```lean\ns : ℕ → ℂ\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

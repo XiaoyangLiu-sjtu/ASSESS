@@ -1,0 +1,205 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\n\nopen Filter Set TopologicalSpace\nopen scoped Topology\n\n",
+        "formal_statement": "theorem exercise_23_11 {X Y : Type*} [TopologicalSpace X] [TopologicalSpace Y] (p : X → Y) (hq : QuotientMap p) (hY : ConnectedSpace Y) (hX : ∀ y : Y, IsConnected (p ⁻¹' {y})) : ConnectedSpace X := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> <SLOT> <SLOT> <SLOT> <SLOT> <SLOT> <SLOT> : <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "{<SLOT> <SLOT> : <SLOT>}",
+                "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n",
+                "children": [
+                    {
+                        "formal_content": "X",
+                        "hover_information": "```lean\nX : Type u_1\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Y",
+                        "hover_information": "```lean\nY : Type u_2\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Type*",
+                        "hover_information": "The syntax `variable (X Y ... Z : Type*)` creates a new distinct implicit universe variable\n`> 0` for each variable in the sequence. ",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "TopologicalSpace <SLOT>",
+                        "hover_information": "```lean\nTopologicalSpace.{u} (X : Type u) : Type u\n```\n***\nA topology on `X`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nType u_1\n```",
+                        "children": [
+                            {
+                                "formal_content": "X",
+                                "hover_information": "```lean\nX : Type u_1\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "TopologicalSpace <SLOT>",
+                        "hover_information": "```lean\nTopologicalSpace.{u} (X : Type u) : Type u\n```\n***\nA topology on `X`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nType u_2\n```",
+                        "children": [
+                            {
+                                "formal_content": "Y",
+                                "hover_information": "```lean\nY : Type u_2\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "p",
+                        "hover_information": "```lean\np : X → Y\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> → <SLOT>",
+                        "hover_information": "```lean\nType (max u_1 u_2)\n```",
+                        "children": [
+                            {
+                                "formal_content": "X",
+                                "hover_information": "```lean\nX : Type u_1\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "Y",
+                                "hover_information": "```lean\nY : Type u_2\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hq",
+                        "hover_information": "```lean\nhq : QuotientMap p\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "QuotientMap <SLOT>",
+                        "hover_information": "```lean\nQuotientMap.{u_4, u_3} {X : Type u_3} {Y : Type u_4} [tX : TopologicalSpace X] [tY : TopologicalSpace Y] (f : X → Y) :\n  Prop\n```\n***\nA function between topological spaces is a quotient map if it is surjective,\nand for all `s : Set Y`, `s` is open iff its preimage is an open set. \n***\n*import Mathlib.Topology.Defs.Induced*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "p",
+                                "hover_information": "```lean\np : X → Y\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hY",
+                        "hover_information": "```lean\nhY : ConnectedSpace Y\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "ConnectedSpace <SLOT>",
+                        "hover_information": "```lean\nConnectedSpace.{u} (α : Type u) [TopologicalSpace α] : Prop\n```\n***\nA connected space is a nonempty one where there is no non-trivial open partition. \n***\n*import Mathlib.Topology.Connected.Basic*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "Y",
+                                "hover_information": "```lean\nY : Type u_2\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hX",
+                        "hover_information": "```lean\nhX : ∀ (y : Y), IsConnected (p ⁻¹' {y})\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "∀ <SLOT> : <SLOT>, <SLOT>",
+                        "hover_information": "```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "y",
+                                "hover_information": "```lean\ny : Y\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "Y",
+                                "hover_information": "```lean\nY : Type u_2\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "IsConnected <SLOT>",
+                                "hover_information": "```lean\nIsConnected.{u} {α : Type u} [TopologicalSpace α] (s : Set α) : Prop\n```\n***\nA connected set is one that is nonempty and where there is no non-trivial open partition. \n***\n*import Mathlib.Topology.Connected.Basic*```lean\nProp\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "<SLOT> ⁻¹' <SLOT>",
+                                        "hover_information": "```lean\nSet X\n```\n***\n`f ⁻¹' t` denotes the preimage of `t : Set β` under the function `f : α → β`. ",
+                                        "children": [
+                                            {
+                                                "formal_content": "p",
+                                                "hover_information": "```lean\np : X → Y\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "{<SLOT>}",
+                                                "hover_information": "```lean\nSet Y\n```",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "y",
+                                                        "hover_information": "```lean\ny : Y\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "ConnectedSpace <SLOT>",
+                "hover_information": "```lean\nConnectedSpace.{u} (α : Type u) [TopologicalSpace α] : Prop\n```\n***\nA connected space is a nonempty one where there is no non-trivial open partition. \n***\n*import Mathlib.Topology.Connected.Basic*```lean\nProp\n```",
+                "children": [
+                    {
+                        "formal_content": "X",
+                        "hover_information": "```lean\nX : Type u_1\n```",
+                        "children": []
+                    }
+                ]
+            }
+        ]
+    }
+]

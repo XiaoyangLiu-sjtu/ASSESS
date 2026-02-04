@@ -1,0 +1,18 @@
+{":": [[3, 28], [3, 65]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"∀   : , ": [[3, 30], [3, 65]], "hover_information": "```lean\nProp\n```"}
+{"x": [[3, 32], [3, 33]], "hover_information": "```lean\nx : ℤ\n```"}
+{"y": [[3, 34], [3, 35]], "hover_information": "```lean\ny : ℤ\n```"}
+{"ℤ": [[3, 38], [3, 39]], "hover_information": "```lean\nInt : Type\n```\n***\nThe type of integers. It is defined as an inductive type based on the\nnatural number type `Nat` featuring two constructors: \"a natural\nnumber is an integer\", and \"the negation of a successor of a natural\nnumber is an integer\". The former represents integers between `0`\n(inclusive) and `∞`, and the latter integers between `-∞` and `-1`\n(inclusive).\n\nThis type is special-cased by the compiler. The runtime has a special\nrepresentation for `Int` which stores \"small\" signed numbers directly,\nand larger numbers use an arbitrary precision \"bignum\" library\n(usually [GMP](https://gmplib.org/)). A \"small number\" is an integer\nthat can be encoded with 63 bits (31 bits on 32-bits architectures).\n\n***\n*import Init.Data.Int.Basic*"}
+{"4": [[3, 41], [3, 42]], "hover_information": "```lean\n4 : ℤ\n```"}
+{" * ": [[3, 41], [3, 48]], "hover_information": "```lean\nℤ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" - ": [[3, 41], [3, 58]], "hover_information": "```lean\nℤ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. "}
+{" ≠ ": [[3, 41], [3, 65]], "hover_information": "```lean\nProp\n```\n***\n`a ≠ b`, or `Ne a b` is defined as `¬ (a = b)` or `a = b → False`,\nand asserts that `a` and `b` are not equal.\n"}
+{"x": [[3, 45], [3, 46]], "hover_information": "```lean\nx : ℤ\n```"}
+{"^": [[3, 45], [3, 48]], "hover_information": "```lean\nℤ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{"3": [[3, 47], [3, 48]], "hover_information": "```lean\n3 : ℕ\n```"}
+{"7": [[3, 51], [3, 52]], "hover_information": "```lean\n7 : ℤ\n```"}
+{" * ": [[3, 51], [3, 58]], "hover_information": "```lean\nℤ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"y": [[3, 55], [3, 56]], "hover_information": "```lean\ny : ℤ\n```"}
+{"^": [[3, 55], [3, 58]], "hover_information": "```lean\nℤ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{"3": [[3, 57], [3, 58]], "hover_information": "```lean\n3 : ℕ\n```"}
+{"2003": [[3, 61], [3, 65]], "hover_information": "```lean\n2003 : ℤ\n```"}

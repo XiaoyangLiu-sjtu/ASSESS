@@ -1,0 +1,46 @@
+{":": [[3, 28], [3, 39]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{":": [[3, 28], [3, 184]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"g": [[3, 29], [3, 30]], "hover_information": "```lean\ng : ℝ → ℝ\n```"}
+{"ℝ": [[3, 33], [3, 34]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{" → ": [[3, 33], [3, 38]], "hover_information": "```lean\nType\n```"}
+{"ℝ": [[3, 37], [3, 38]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{":": [[3, 40], [3, 70]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hg_diff": [[3, 41], [3, 48]], "hover_information": "```lean\nhg_diff : Differentiable ℝ g\n```"}
+{"Differentiable  ": [[3, 51], [3, 69]], "hover_information": "```lean\nDifferentiable.{u_3, u_2, u_1} (𝕜 : Type u_1) [NontriviallyNormedField 𝕜] {E : Type u_2} [NormedAddCommGroup E]\n  [NormedSpace 𝕜 E] {F : Type u_3} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : E → F) : Prop\n```\n***\n`Differentiable 𝕜 f` means that `f` is differentiable at any point. \n***\n*import Mathlib.Analysis.Calculus.FDeriv.Basic*```lean\nProp\n```"}
+{"ℝ": [[3, 66], [3, 67]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{"g": [[3, 68], [3, 69]], "hover_information": "```lean\ng : ℝ → ℝ\n```"}
+{":": [[3, 71], [3, 109]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hg_bound": [[3, 72], [3, 80]], "hover_information": "```lean\nhg_bound : ∃ M, ∀ (x : ℝ), ‖deriv g x‖ ≤ M\n```"}
+{"∃ , ": [[3, 83], [3, 108]], "hover_information": "```lean\nProp\n```"}
+{"M": [[3, 85], [3, 86]], "hover_information": "```lean\nM : ℝ\n```"}
+{"∀ , ": [[3, 88], [3, 108]], "hover_information": "```lean\nProp\n```"}
+{"x": [[3, 90], [3, 91]], "hover_information": "```lean\nx : ℝ\n```"}
+{"‖‖": [[3, 93], [3, 104]], "hover_information": "```lean\nℝ\n```\n***\nthe `ℝ`-valued norm function. "}
+{" ≤ ": [[3, 93], [3, 108]], "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` "}
+{"deriv  ": [[3, 94], [3, 103]], "hover_information": "```lean\nderiv.{u, v} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {F : Type v} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : 𝕜 → F)\n  (x : 𝕜) : F\n```\n***\nDerivative of `f` at the point `x`, if it exists.  Zero otherwise.\n\nIf the derivative exists (i.e., `∃ f', HasDerivAt f f' x`), then\n`f x' = f x + (x' - x) • deriv f x + o(x' - x)` where `x'` converges to `x`.\n\n***\n*import Mathlib.Analysis.Calculus.Deriv.Basic*```lean\nℝ\n```"}
+{"g": [[3, 100], [3, 101]], "hover_information": "```lean\ng : ℝ → ℝ\n```"}
+{"x": [[3, 102], [3, 103]], "hover_information": "```lean\nx : ℝ\n```"}
+{"M": [[3, 107], [3, 108]], "hover_information": "```lean\nM : ℝ\n```"}
+{"∃   , ": [[3, 112], [3, 184]], "hover_information": "```lean\nProp\n```\n***\nThe notation `∃ x < 2, p x` is shorthand for `∃ x, x < 2 ∧ p x`,\nand similarly for other binary operators.\n"}
+{"ε₀": [[3, 114], [3, 116]], "hover_information": "```lean\nε₀ : ℝ\n```"}
+{">": [[3, 117], [3, 120]], "hover_information": "Declare `∃ x > y, ...` as syntax for `∃ x, x > y ∧ ...` "}
+{"0": [[3, 119], [3, 120]], "hover_information": "```lean\n0 : ℝ\n```"}
+{"∀ , ": [[3, 122], [3, 184]], "hover_information": "```lean\nProp\n```"}
+{"ε": [[3, 124], [3, 125]], "hover_information": "```lean\nε : ℝ\n```"}
+{"0": [[3, 127], [3, 128]], "hover_information": "```lean\n0 : ℝ\n```"}
+{" < ": [[3, 127], [3, 132]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{" ∧ ": [[3, 127], [3, 141]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{" → ": [[3, 127], [3, 184]], "hover_information": "```lean\nProp\n```"}
+{"ε": [[3, 131], [3, 132]], "hover_information": "```lean\nε : ℝ\n```"}
+{"ε": [[3, 135], [3, 136]], "hover_information": "```lean\nε : ℝ\n```"}
+{" < ": [[3, 135], [3, 141]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{"ε₀": [[3, 139], [3, 141]], "hover_information": "```lean\nε₀ : ℝ\n```"}
+{"Function.Injective ": [[3, 144], [3, 184]], "hover_information": "```lean\nFunction.Injective.{u₁, u₂} {α : Sort u₁} {β : Sort u₂} (f : α → β) : Prop\n```\n***\nA function `f : α → β` is called injective if `f x = f y` implies `x = y`. \n***\n*import Mathlib.Init.Function*```lean\nProp\n```"}
+{"fun  ↦ ": [[3, 164], [3, 183]], "hover_information": "```lean\nℝ → ℝ\n```"}
+{"x": [[3, 168], [3, 169]], "hover_information": "```lean\nx : ℝ\n```"}
+{"x": [[3, 172], [3, 173]], "hover_information": "```lean\nx : ℝ\n```"}
+{" + ": [[3, 172], [3, 183]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"ε": [[3, 176], [3, 177]], "hover_information": "```lean\nε : ℝ\n```"}
+{" * ": [[3, 176], [3, 183]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"g ": [[3, 180], [3, 183]], "hover_information": "```lean\ng : ℝ → ℝ\n``````lean\nℝ\n```"}
+{"x": [[3, 182], [3, 183]], "hover_information": "```lean\nx : ℝ\n```"}

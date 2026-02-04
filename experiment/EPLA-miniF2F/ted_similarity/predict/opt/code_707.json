@@ -1,0 +1,63 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\nimport Aesop\n\nset_option maxHeartbeats 0\n\nopen BigOperators Real Nat Topology Rat\n\n",
+        "formal_statement": "theorem test_problem : (Finset.filter (fun n => 1000 ≤ n ∧ n ≤ 9999 ∧ -- 4-digit positive integer (∀ d ∈ Nat.digits 10 n, d % 2 = 0) ∧ -- only even digits n % 5 = 0 -- divisible by 5 ) (Finset.range 10000)).card = 100 := by sorry"
+    },
+    {
+        "formal_content": ": <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "Finset.filter <SLOT>",
+                "hover_information": "```lean\nFinset.filter.{u_1} {α : Type u_1} (p : α → Prop) [DecidablePred p] (s : Finset α) : Finset α\n```\n***\n`Finset.filter p s` is the set of elements of `s` that satisfy `p`.\n\nFor example, one can use `s.filter (· ∈ t)` to get the intersection of `s` with `t : Set α`\nas a `Finset α` (when a `DecidablePred (· ∈ t)` instance is available). \n***\n*import Mathlib.Data.Finset.Basic*```lean\nFinset ?m.298 → Finset ?m.298\n```",
+                "children": [
+                    {
+                        "formal_content": "fun <SLOT> => <SLOT>",
+                        "hover_information": "```lean\n?m.298 → Prop\n```",
+                        "children": [
+                            {
+                                "formal_content": "n",
+                                "hover_information": "```lean\nn : ?m.298\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "<SLOT> ∧ <SLOT> ∧",
+                                "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n",
+                                "children": [
+                                    {
+                                        "formal_content": "<SLOT> ≤ <SLOT>",
+                                        "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` ",
+                                        "children": [
+                                            {
+                                                "formal_content": "1000",
+                                                "hover_information": "```lean\n1000 : ?m.298\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "n",
+                                                "hover_information": "```lean\nn : ?m.298\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "<SLOT> ≤ 9999",
+                                        "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` ",
+                                        "children": [
+                                            {
+                                                "formal_content": "n",
+                                                "hover_information": "```lean\nn : ?m.298\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

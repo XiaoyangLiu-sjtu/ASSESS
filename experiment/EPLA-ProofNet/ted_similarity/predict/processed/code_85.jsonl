@@ -1,0 +1,52 @@
+{":": [[4, 30], [4, 41]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{":": [[4, 30], [4, 156]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"g": [[4, 31], [4, 32]], "hover_information": "```lean\ng : ℝ → ℝ\n```"}
+{"ℝ": [[4, 35], [4, 36]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{" → ": [[4, 35], [4, 40]], "hover_information": "```lean\nType\n```"}
+{"ℝ": [[4, 39], [4, 40]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{":": [[4, 42], [4, 49]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"M": [[4, 43], [4, 44]], "hover_information": "```lean\nM : ℝ\n```"}
+{"ℝ": [[4, 47], [4, 48]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{":": [[4, 50], [4, 77]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hM": [[4, 51], [4, 53]], "hover_information": "```lean\nhM : ∀ (x : ℝ), ‖deriv g x‖ ≤ M\n```"}
+{"∀ , ": [[4, 56], [4, 76]], "hover_information": "```lean\nProp\n```"}
+{"x": [[4, 58], [4, 59]], "hover_information": "```lean\nx : ℝ\n```"}
+{"‖‖": [[4, 61], [4, 72]], "hover_information": "```lean\nℝ\n```\n***\nthe `ℝ`-valued norm function. "}
+{" ≤ ": [[4, 61], [4, 76]], "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` "}
+{"deriv  ": [[4, 62], [4, 71]], "hover_information": "```lean\nderiv.{u, v} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {F : Type v} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : 𝕜 → F)\n  (x : 𝕜) : F\n```\n***\nDerivative of `f` at the point `x`, if it exists.  Zero otherwise.\n\nIf the derivative exists (i.e., `∃ f', HasDerivAt f f' x`), then\n`f x' = f x + (x' - x) • deriv f x + o(x' - x)` where `x'` converges to `x`.\n\n***\n*import Mathlib.Analysis.Calculus.Deriv.Basic*```lean\nℝ\n```"}
+{"g": [[4, 68], [4, 69]], "hover_information": "```lean\ng : ℝ → ℝ\n```"}
+{"x": [[4, 70], [4, 71]], "hover_information": "```lean\nx : ℝ\n```"}
+{"M": [[4, 75], [4, 76]], "hover_information": "```lean\nM : ℝ\n```"}
+{":": [[4, 78], [4, 85]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"ε": [[4, 79], [4, 80]], "hover_information": "```lean\nε : ℝ\n```"}
+{"ℝ": [[4, 83], [4, 84]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{":": [[4, 86], [4, 98]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hε": [[4, 87], [4, 89]], "hover_information": "```lean\nhε : 0 < ε\n```"}
+{"0": [[4, 92], [4, 93]], "hover_information": "```lean\n0 : ℝ\n```"}
+{" < ": [[4, 92], [4, 97]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{"ε": [[4, 96], [4, 97]], "hover_information": "```lean\nε : ℝ\n```"}
+{"∃ , ": [[4, 101], [4, 156]], "hover_information": "```lean\nProp\n```"}
+{"δ": [[4, 103], [4, 104]], "hover_information": "```lean\nδ : ℝ\n```"}
+{"∀  , ": [[4, 106], [4, 156]], "hover_information": "```lean\nProp\n```"}
+{"x": [[4, 108], [4, 109]], "hover_information": "```lean\nx : ℝ\n```"}
+{"y": [[4, 110], [4, 111]], "hover_information": "```lean\ny : ℝ\n```"}
+{"‖‖": [[4, 113], [4, 120]], "hover_information": "```lean\nℝ\n```\n***\nthe `ℝ`-valued norm function. "}
+{" ≤ ": [[4, 113], [4, 124]], "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` "}
+{" → ": [[4, 113], [4, 156]], "hover_information": "```lean\nProp\n```"}
+{"x": [[4, 114], [4, 115]], "hover_information": "```lean\nx : ℝ\n```"}
+{" - ": [[4, 114], [4, 119]], "hover_information": "```lean\nℝ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. "}
+{"y": [[4, 118], [4, 119]], "hover_information": "```lean\ny : ℝ\n```"}
+{"δ": [[4, 123], [4, 124]], "hover_information": "```lean\nδ : ℝ\n```"}
+{" ≠ ": [[4, 127], [4, 156]], "hover_information": "```lean\nProp\n```\n***\n`a ≠ b`, or `Ne a b` is defined as `¬ (a = b)` or `a = b → False`,\nand asserts that `a` and `b` are not equal.\n"}
+{"x": [[4, 128], [4, 129]], "hover_information": "```lean\nx : ℝ\n```"}
+{" + ": [[4, 128], [4, 139]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"ε": [[4, 132], [4, 133]], "hover_information": "```lean\nε : ℝ\n```"}
+{" * ": [[4, 132], [4, 139]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"g ": [[4, 136], [4, 139]], "hover_information": "```lean\ng : ℝ → ℝ\n``````lean\nℝ\n```"}
+{"x": [[4, 138], [4, 139]], "hover_information": "```lean\nx : ℝ\n```"}
+{"y": [[4, 144], [4, 145]], "hover_information": "```lean\ny : ℝ\n```"}
+{" + ": [[4, 144], [4, 155]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"ε": [[4, 148], [4, 149]], "hover_information": "```lean\nε : ℝ\n```"}
+{" * ": [[4, 148], [4, 155]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"g ": [[4, 152], [4, 155]], "hover_information": "```lean\ng : ℝ → ℝ\n``````lean\nℝ\n```"}
+{"y": [[4, 154], [4, 155]], "hover_information": "```lean\ny : ℝ\n```"}

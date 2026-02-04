@@ -1,0 +1,57 @@
+{"{:}": [[2, 28], [2, 40]], "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n"}
+{":": [[2, 28], [2, 240]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"α": [[2, 29], [2, 30]], "hover_information": "```lean\nα : Type u_1\n```"}
+{"Type _": [[2, 33], [2, 39]], "hover_information": "A type universe. `Type ≡ Type 0`, `Type u ≡ Sort (u + 1)`. "}
+{"[]": [[2, 41], [2, 61]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"TopologicalSpace ": [[2, 42], [2, 60]], "hover_information": "```lean\nTopologicalSpace.{u} (X : Type u) : Type u\n```\n***\nA topology on `X`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nType u_1\n```"}
+{"α": [[2, 59], [2, 60]], "hover_information": "```lean\nα : Type u_1\n```"}
+{"[]": [[2, 62], [2, 73]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"T2Space ": [[2, 63], [2, 72]], "hover_information": "```lean\nT2Space.{u} (X : Type u) [TopologicalSpace X] : Prop\n```\n***\nA T₂ space, also known as a Hausdorff space, is one in which for every\n`x ≠ y` there exists disjoint open sets around `x` and `y`. This is\nthe most widely used of the separation axioms. \n***\n*import Mathlib.Topology.Separation*```lean\nProp\n```"}
+{"α": [[2, 71], [2, 72]], "hover_information": "```lean\nα : Type u_1\n```"}
+{"{:}": [[2, 74], [2, 86]], "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n"}
+{"ι": [[2, 75], [2, 76]], "hover_information": "```lean\nι : Type u_2\n```"}
+{"Type _": [[2, 79], [2, 85]], "hover_information": "A type universe. `Type ≡ Type 0`, `Type u ≡ Sort (u + 1)`. "}
+{"[]": [[2, 87], [2, 99]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"Preorder ": [[2, 88], [2, 98]], "hover_information": "```lean\nPreorder.{u} (α : Type u) : Type u\n```\n***\nA preorder is a reflexive, transitive relation `≤` with `a < b` defined in the obvious way. \n***\n*import Mathlib.Init.Order.Defs*```lean\nType u_2\n```"}
+{"ι": [[2, 97], [2, 98]], "hover_information": "```lean\nι : Type u_2\n```"}
+{"{:}": [[2, 100], [2, 115]], "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n"}
+{"K": [[2, 101], [2, 102]], "hover_information": "```lean\nK : ι → Set α\n```"}
+{"ι": [[2, 105], [2, 106]], "hover_information": "```lean\nι : Type u_2\n```"}
+{" → ": [[2, 105], [2, 114]], "hover_information": "```lean\nType (max u_1 u_2)\n```"}
+{"Set ": [[2, 109], [2, 114]], "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType u_1\n```"}
+{"α": [[2, 113], [2, 114]], "hover_information": "```lean\nα : Type u_1\n```"}
+{":": [[2, 116], [2, 143]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hK": [[2, 117], [2, 119]], "hover_information": "```lean\nhK : ∀ (i : ι), IsCompact (K i)\n```"}
+{"∀ , ": [[2, 122], [2, 142]], "hover_information": "```lean\nProp\n```"}
+{"i": [[2, 124], [2, 125]], "hover_information": "```lean\ni : ι\n```"}
+{"IsCompact ": [[2, 127], [2, 142]], "hover_information": "```lean\nIsCompact.{u_1} {X : Type u_1} [TopologicalSpace X] (s : Set X) : Prop\n```\n***\nA set `s` is compact if for every nontrivial filter `f` that contains `s`,\nthere exists `a ∈ s` such that every set of `f` meets every neighborhood of `a`. \n***\n*import Mathlib.Topology.Defs.Filter*```lean\nProp\n```"}
+{"K ": [[2, 138], [2, 141]], "hover_information": "```lean\nK : ι → Set α\n``````lean\nSet α\n```"}
+{"i": [[2, 140], [2, 141]], "hover_information": "```lean\ni : ι\n```"}
+{":": [[2, 144], [2, 179]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hK_nonempty": [[2, 145], [2, 156]], "hover_information": "```lean\nhK_nonempty : ∀ (i : ι), (K i).Nonempty\n```"}
+{"∀ , ": [[2, 159], [2, 178]], "hover_information": "```lean\nProp\n```"}
+{"i": [[2, 161], [2, 162]], "hover_information": "```lean\ni : ι\n```"}
+{".": [[2, 164], [2, 178]], "hover_information": "```lean\nProp\n```\n***\nThe *extended field notation* `e.f` is roughly short for `T.f e` where `T` is the type of `e`.\nMore precisely,\n* if `e` is of a function type, `e.f` is translated to `Function.f (p := e)`\n  where `p` is the first explicit parameter of function type\n* if `e` is of a named type `T ...` and there is a declaration `T.f` (possibly from `export`),\n  `e.f` is translated to `T.f (p := e)` where `p` is the first explicit parameter of type `T ...`\n* otherwise, if `e` is of a structure type,\n  the above is repeated for every base type of the structure.\n\nThe field index notation `e.i`, where `i` is a positive number,\nis short for accessing the `i`-th field (1-indexed) of `e` if it is of a structure type. "}
+{"K ": [[2, 165], [2, 168]], "hover_information": "```lean\nK : ι → Set α\n``````lean\nSet α\n```"}
+{"i": [[2, 167], [2, 168]], "hover_information": "```lean\ni : ι\n```"}
+{"Nonempty": [[2, 170], [2, 178]], "hover_information": "```lean\nSet.Nonempty.{u_1} {α : Type u_1} (s : Set α) : Prop\n```\n***\nThe property `s.Nonempty` expresses the fact that the set `s` is not empty. It should be used\nin theorem assumptions instead of `∃ x, x ∈ s` or `s ≠ ∅` as it gives access to a nice API thanks\nto the dot notation. \n***\n*import Mathlib.Init.Set*"}
+{":": [[2, 180], [2, 218]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hK_nested": [[2, 181], [2, 190]], "hover_information": "```lean\nhK_nested : ∀ (i j : ι), i ≤ j → K j ⊆ K i\n```"}
+{"∀  , ": [[2, 193], [2, 217]], "hover_information": "```lean\nProp\n```"}
+{"i": [[2, 195], [2, 196]], "hover_information": "```lean\ni : ι\n```"}
+{"j": [[2, 197], [2, 198]], "hover_information": "```lean\nj : ι\n```"}
+{"i": [[2, 200], [2, 201]], "hover_information": "```lean\ni : ι\n```"}
+{" ≤ ": [[2, 200], [2, 205]], "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` "}
+{" → ": [[2, 200], [2, 217]], "hover_information": "```lean\nProp\n```"}
+{"j": [[2, 204], [2, 205]], "hover_information": "```lean\nj : ι\n```"}
+{"K ": [[2, 208], [2, 211]], "hover_information": "```lean\nK : ι → Set α\n``````lean\nSet α\n```"}
+{" ⊆ ": [[2, 208], [2, 217]], "hover_information": "```lean\nProp\n```\n***\nSubset relation: `a ⊆ b`  "}
+{"j": [[2, 210], [2, 211]], "hover_information": "```lean\nj : ι\n```"}
+{"K ": [[2, 214], [2, 217]], "hover_information": "```lean\nK : ι → Set α\n``````lean\nSet α\n```"}
+{"i": [[2, 216], [2, 217]], "hover_information": "```lean\ni : ι\n```"}
+{".": [[2, 221], [2, 240]], "hover_information": "```lean\nProp\n```\n***\nThe *extended field notation* `e.f` is roughly short for `T.f e` where `T` is the type of `e`.\nMore precisely,\n* if `e` is of a function type, `e.f` is translated to `Function.f (p := e)`\n  where `p` is the first explicit parameter of function type\n* if `e` is of a named type `T ...` and there is a declaration `T.f` (possibly from `export`),\n  `e.f` is translated to `T.f (p := e)` where `p` is the first explicit parameter of type `T ...`\n* otherwise, if `e` is of a structure type,\n  the above is repeated for every base type of the structure.\n\nThe field index notation `e.i`, where `i` is a positive number,\nis short for accessing the `i`-th field (1-indexed) of `e` if it is of a structure type. "}
+{"⋂ , ": [[2, 222], [2, 230]], "hover_information": "```lean\nSet α\n```\n***\nNotation for `Set.iInter`. Indexed intersection of a family of sets "}
+{"i": [[2, 224], [2, 225]], "hover_information": "```lean\ni : ι\n```"}
+{"K ": [[2, 227], [2, 230]], "hover_information": "```lean\nK : ι → Set α\n``````lean\nSet α\n```"}
+{"i": [[2, 229], [2, 230]], "hover_information": "```lean\ni : ι\n```"}
+{"Nonempty": [[2, 232], [2, 240]], "hover_information": "```lean\nSet.Nonempty.{u_1} {α : Type u_1} (s : Set α) : Prop\n```\n***\nThe property `s.Nonempty` expresses the fact that the set `s` is not empty. It should be used\nin theorem assumptions instead of `∃ x, x ∈ s` or `s ≠ ∅` as it gives access to a nice API thanks\nto the dot notation. \n***\n*import Mathlib.Init.Set*"}

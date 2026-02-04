@@ -1,0 +1,787 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib",
+        "formal_statement": "theorem my_favorite_theorem (a11 a22 a33 : ℝ) (a12 a13 a21 a23 a31 a32 : ℝ) (ha11 : a11 > 0) (ha22 : a22 > 0) (ha33 : a33 > 0) (ha12 : a12 < 0) (ha13 : a13 < 0) (ha21 : a21 < 0) (ha23 : a23 < 0) (ha31 : a31 < 0) (ha32 : a32 < 0) (hsum1 : a11 + a12 + a13 > 0) (hsum2 : a21 + a22 + a23 > 0) (hsum3 : a31 + a32 + a33 > 0) : ∀ (x1 x2 x3 : ℝ), a11 * x1 + a12 * x2 + a13 * x3 = 0 → a21 * x1 + a22 * x2 + a23 * x3 = 0 → a31 * x1 + a32 * x2 + a33 * x3 = 0 → x1 = 0 ∧ x2 = 0 ∧ x3 = 0 := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> <SLOT> <SLOT> <SLOT> <SLOT> <SLOT> <SLOT> <SLOT> <SLOT> <SLOT> <SLOT> <SLOT> <SLOT> <SLOT> : <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "<SLOT> <SLOT> <SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "a11",
+                        "hover_information": "```lean\na11 : ℝ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "a22",
+                        "hover_information": "```lean\na22 : ℝ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "a33",
+                        "hover_information": "```lean\na33 : ℝ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "ℝ",
+                        "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> <SLOT> <SLOT> <SLOT> <SLOT> <SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "a12",
+                        "hover_information": "```lean\na12 : ℝ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "a13",
+                        "hover_information": "```lean\na13 : ℝ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "a21",
+                        "hover_information": "```lean\na21 : ℝ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "a23",
+                        "hover_information": "```lean\na23 : ℝ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "a31",
+                        "hover_information": "```lean\na31 : ℝ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "a32",
+                        "hover_information": "```lean\na32 : ℝ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "ℝ",
+                        "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "ha11",
+                        "hover_information": "```lean\nha11 : a11 > 0\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> > <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\n`a > b` is an abbreviation for `b < a`. ",
+                        "children": [
+                            {
+                                "formal_content": "a11",
+                                "hover_information": "```lean\na11 : ℝ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "0",
+                                "hover_information": "```lean\n0 : ℝ\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "ha22",
+                        "hover_information": "```lean\nha22 : a22 > 0\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> > <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\n`a > b` is an abbreviation for `b < a`. ",
+                        "children": [
+                            {
+                                "formal_content": "a22",
+                                "hover_information": "```lean\na22 : ℝ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "0",
+                                "hover_information": "```lean\n0 : ℝ\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "ha33",
+                        "hover_information": "```lean\nha33 : a33 > 0\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> > <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\n`a > b` is an abbreviation for `b < a`. ",
+                        "children": [
+                            {
+                                "formal_content": "a33",
+                                "hover_information": "```lean\na33 : ℝ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "0",
+                                "hover_information": "```lean\n0 : ℝ\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "ha12",
+                        "hover_information": "```lean\nha12 : a12 < 0\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> < <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` ",
+                        "children": [
+                            {
+                                "formal_content": "a12",
+                                "hover_information": "```lean\na12 : ℝ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "0",
+                                "hover_information": "```lean\n0 : ℝ\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "ha13",
+                        "hover_information": "```lean\nha13 : a13 < 0\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> < <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` ",
+                        "children": [
+                            {
+                                "formal_content": "a13",
+                                "hover_information": "```lean\na13 : ℝ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "0",
+                                "hover_information": "```lean\n0 : ℝ\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "ha21",
+                        "hover_information": "```lean\nha21 : a21 < 0\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> < <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` ",
+                        "children": [
+                            {
+                                "formal_content": "a21",
+                                "hover_information": "```lean\na21 : ℝ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "0",
+                                "hover_information": "```lean\n0 : ℝ\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "ha23",
+                        "hover_information": "```lean\nha23 : a23 < 0\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> < <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` ",
+                        "children": [
+                            {
+                                "formal_content": "a23",
+                                "hover_information": "```lean\na23 : ℝ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "0",
+                                "hover_information": "```lean\n0 : ℝ\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "ha31",
+                        "hover_information": "```lean\nha31 : a31 < 0\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> < <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` ",
+                        "children": [
+                            {
+                                "formal_content": "a31",
+                                "hover_information": "```lean\na31 : ℝ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "0",
+                                "hover_information": "```lean\n0 : ℝ\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "ha32",
+                        "hover_information": "```lean\nha32 : a32 < 0\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> < <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` ",
+                        "children": [
+                            {
+                                "formal_content": "a32",
+                                "hover_information": "```lean\na32 : ℝ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "0",
+                                "hover_information": "```lean\n0 : ℝ\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hsum1",
+                        "hover_information": "```lean\nhsum1 : a11 + a12 + a13 > 0\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> > <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\n`a > b` is an abbreviation for `b < a`. ",
+                        "children": [
+                            {
+                                "formal_content": "<SLOT> + <SLOT>",
+                                "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                "children": [
+                                    {
+                                        "formal_content": "<SLOT> + <SLOT>",
+                                        "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                        "children": [
+                                            {
+                                                "formal_content": "a11",
+                                                "hover_information": "```lean\na11 : ℝ\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "a12",
+                                                "hover_information": "```lean\na12 : ℝ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "a13",
+                                        "hover_information": "```lean\na13 : ℝ\n```",
+                                        "children": []
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "0",
+                                "hover_information": "```lean\n0 : ℝ\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hsum2",
+                        "hover_information": "```lean\nhsum2 : a21 + a22 + a23 > 0\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> > <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\n`a > b` is an abbreviation for `b < a`. ",
+                        "children": [
+                            {
+                                "formal_content": "<SLOT> + <SLOT>",
+                                "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                "children": [
+                                    {
+                                        "formal_content": "<SLOT> + <SLOT>",
+                                        "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                        "children": [
+                                            {
+                                                "formal_content": "a21",
+                                                "hover_information": "```lean\na21 : ℝ\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "a22",
+                                                "hover_information": "```lean\na22 : ℝ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "a23",
+                                        "hover_information": "```lean\na23 : ℝ\n```",
+                                        "children": []
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "0",
+                                "hover_information": "```lean\n0 : ℝ\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hsum3",
+                        "hover_information": "```lean\nhsum3 : a31 + a32 + a33 > 0\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> > <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\n`a > b` is an abbreviation for `b < a`. ",
+                        "children": [
+                            {
+                                "formal_content": "<SLOT> + <SLOT>",
+                                "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                "children": [
+                                    {
+                                        "formal_content": "<SLOT> + <SLOT>",
+                                        "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                        "children": [
+                                            {
+                                                "formal_content": "a31",
+                                                "hover_information": "```lean\na31 : ℝ\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "a32",
+                                                "hover_information": "```lean\na32 : ℝ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "a33",
+                                        "hover_information": "```lean\na33 : ℝ\n```",
+                                        "children": []
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "0",
+                                "hover_information": "```lean\n0 : ℝ\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "∀ (<SLOT> <SLOT> <SLOT> : <SLOT>), <SLOT>",
+                "hover_information": "```lean\nProp\n```",
+                "children": [
+                    {
+                        "formal_content": "x1",
+                        "hover_information": "```lean\nx1 : ℝ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "x2",
+                        "hover_information": "```lean\nx2 : ℝ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "x3",
+                        "hover_information": "```lean\nx3 : ℝ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "ℝ",
+                        "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> → <SLOT>",
+                        "hover_information": "```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "<SLOT> = <SLOT>",
+                                "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n",
+                                "children": [
+                                    {
+                                        "formal_content": "<SLOT> + <SLOT>",
+                                        "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                        "children": [
+                                            {
+                                                "formal_content": "<SLOT> + <SLOT>",
+                                                "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "<SLOT> * <SLOT>",
+                                                        "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "a11",
+                                                                "hover_information": "```lean\na11 : ℝ\n```",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "formal_content": "x1",
+                                                                "hover_information": "```lean\nx1 : ℝ\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "formal_content": "<SLOT> * <SLOT>",
+                                                        "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "a12",
+                                                                "hover_information": "```lean\na12 : ℝ\n```",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "formal_content": "x2",
+                                                                "hover_information": "```lean\nx2 : ℝ\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "formal_content": "<SLOT> * <SLOT>",
+                                                "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "a13",
+                                                        "hover_information": "```lean\na13 : ℝ\n```",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "x3",
+                                                        "hover_information": "```lean\nx3 : ℝ\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "0",
+                                        "hover_information": "```lean\n0 : ℝ\n```",
+                                        "children": []
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "<SLOT> → <SLOT>",
+                                "hover_information": "```lean\nProp\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "<SLOT> = <SLOT>",
+                                        "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n",
+                                        "children": [
+                                            {
+                                                "formal_content": "<SLOT> + <SLOT>",
+                                                "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "<SLOT> + <SLOT>",
+                                                        "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "<SLOT> * <SLOT>",
+                                                                "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                                "children": [
+                                                                    {
+                                                                        "formal_content": "a21",
+                                                                        "hover_information": "```lean\na21 : ℝ\n```",
+                                                                        "children": []
+                                                                    },
+                                                                    {
+                                                                        "formal_content": "x1",
+                                                                        "hover_information": "```lean\nx1 : ℝ\n```",
+                                                                        "children": []
+                                                                    }
+                                                                ]
+                                                            },
+                                                            {
+                                                                "formal_content": "<SLOT> * <SLOT>",
+                                                                "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                                "children": [
+                                                                    {
+                                                                        "formal_content": "a22",
+                                                                        "hover_information": "```lean\na22 : ℝ\n```",
+                                                                        "children": []
+                                                                    },
+                                                                    {
+                                                                        "formal_content": "x2",
+                                                                        "hover_information": "```lean\nx2 : ℝ\n```",
+                                                                        "children": []
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "formal_content": "<SLOT> * <SLOT>",
+                                                        "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "a23",
+                                                                "hover_information": "```lean\na23 : ℝ\n```",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "formal_content": "x3",
+                                                                "hover_information": "```lean\nx3 : ℝ\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "formal_content": "0",
+                                                "hover_information": "```lean\n0 : ℝ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "<SLOT> → <SLOT>",
+                                        "hover_information": "```lean\nProp\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "<SLOT> = <SLOT>",
+                                                "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "<SLOT> + <SLOT>",
+                                                        "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "<SLOT> + <SLOT>",
+                                                                "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                                "children": [
+                                                                    {
+                                                                        "formal_content": "<SLOT> * <SLOT>",
+                                                                        "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                                        "children": [
+                                                                            {
+                                                                                "formal_content": "a31",
+                                                                                "hover_information": "```lean\na31 : ℝ\n```",
+                                                                                "children": []
+                                                                            },
+                                                                            {
+                                                                                "formal_content": "x1",
+                                                                                "hover_information": "```lean\nx1 : ℝ\n```",
+                                                                                "children": []
+                                                                            }
+                                                                        ]
+                                                                    },
+                                                                    {
+                                                                        "formal_content": "<SLOT> * <SLOT>",
+                                                                        "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                                        "children": [
+                                                                            {
+                                                                                "formal_content": "a32",
+                                                                                "hover_information": "```lean\na32 : ℝ\n```",
+                                                                                "children": []
+                                                                            },
+                                                                            {
+                                                                                "formal_content": "x2",
+                                                                                "hover_information": "```lean\nx2 : ℝ\n```",
+                                                                                "children": []
+                                                                            }
+                                                                        ]
+                                                                    }
+                                                                ]
+                                                            },
+                                                            {
+                                                                "formal_content": "<SLOT> * <SLOT>",
+                                                                "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                                "children": [
+                                                                    {
+                                                                        "formal_content": "a33",
+                                                                        "hover_information": "```lean\na33 : ℝ\n```",
+                                                                        "children": []
+                                                                    },
+                                                                    {
+                                                                        "formal_content": "x3",
+                                                                        "hover_information": "```lean\nx3 : ℝ\n```",
+                                                                        "children": []
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "formal_content": "0",
+                                                        "hover_information": "```lean\n0 : ℝ\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "formal_content": "<SLOT> ∧ <SLOT>",
+                                                "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "<SLOT> = <SLOT>",
+                                                        "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "x1",
+                                                                "hover_information": "```lean\nx1 : ℝ\n```",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "formal_content": "0",
+                                                                "hover_information": "```lean\n0 : ℝ\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "formal_content": "<SLOT> ∧ <SLOT>",
+                                                        "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "<SLOT> = <SLOT>",
+                                                                "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n",
+                                                                "children": [
+                                                                    {
+                                                                        "formal_content": "x2",
+                                                                        "hover_information": "```lean\nx2 : ℝ\n```",
+                                                                        "children": []
+                                                                    },
+                                                                    {
+                                                                        "formal_content": "0",
+                                                                        "hover_information": "```lean\n0 : ℝ\n```",
+                                                                        "children": []
+                                                                    }
+                                                                ]
+                                                            },
+                                                            {
+                                                                "formal_content": "<SLOT> = <SLOT>",
+                                                                "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n",
+                                                                "children": [
+                                                                    {
+                                                                        "formal_content": "x3",
+                                                                        "hover_information": "```lean\nx3 : ℝ\n```",
+                                                                        "children": []
+                                                                    },
+                                                                    {
+                                                                        "formal_content": "0",
+                                                                        "hover_information": "```lean\n0 : ℝ\n```",
+                                                                        "children": []
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

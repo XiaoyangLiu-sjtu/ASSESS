@@ -1,0 +1,41 @@
+{":": [[2, 28], [2, 135]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"∃  : , ": [[2, 30], [2, 135]], "hover_information": "```lean\nProp\n```"}
+{"f": [[2, 32], [2, 33]], "hover_information": "```lean\nf : ℝ → ℝ\n```"}
+{"ℝ": [[2, 36], [2, 37]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{" → ": [[2, 36], [2, 41]], "hover_information": "```lean\nType\n```"}
+{"ℝ": [[2, 40], [2, 41]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{" ∧ ": [[2, 43], [2, 135]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"∀  : , ": [[2, 44], [2, 117]], "hover_information": "```lean\nProp\n```"}
+{"x": [[2, 46], [2, 47]], "hover_information": "```lean\nx : ℝ\n```"}
+{"ℝ": [[2, 50], [2, 51]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{"∀   , ": [[2, 53], [2, 117]], "hover_information": "```lean\nProp\n```\n***\nThe notation `∀ x < 2, p x` is shorthand for `∀ x, x < 2 → p x`,\nand similarly for other binary operators.\n"}
+{"ε": [[2, 55], [2, 56]], "hover_information": "```lean\nε : ℝ\n```"}
+{">": [[2, 57], [2, 60]], "hover_information": "Declare `∃ x > y, ...` as syntax for `∃ x, x > y ∧ ...` "}
+{"0": [[2, 59], [2, 60]], "hover_information": "```lean\n0 : ℝ\n```"}
+{"∃   , ": [[2, 62], [2, 117]], "hover_information": "```lean\nProp\n```\n***\nThe notation `∃ x < 2, p x` is shorthand for `∃ x, x < 2 ∧ p x`,\nand similarly for other binary operators.\n"}
+{"δ": [[2, 64], [2, 65]], "hover_information": "```lean\nδ : ℝ\n```"}
+{">": [[2, 66], [2, 69]], "hover_information": "Declare `∃ x > y, ...` as syntax for `∃ x, x > y ∧ ...` "}
+{"0": [[2, 68], [2, 69]], "hover_information": "```lean\n0 : ℝ\n```"}
+{"∀  : , ": [[2, 71], [2, 117]], "hover_information": "```lean\nProp\n```"}
+{"h": [[2, 73], [2, 74]], "hover_information": "```lean\nh : ℝ\n```"}
+{"ℝ": [[2, 77], [2, 78]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{"||": [[2, 80], [2, 83]], "hover_information": "```lean\nℝ\n```\n***\n`abs a` is the absolute value of `a`"}
+{" < ": [[2, 80], [2, 87]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{" → ": [[2, 80], [2, 117]], "hover_information": "```lean\nProp\n```"}
+{"h": [[2, 81], [2, 82]], "hover_information": "```lean\nh : ℝ\n```"}
+{"δ": [[2, 86], [2, 87]], "hover_information": "```lean\nδ : ℝ\n```"}
+{"||": [[2, 90], [2, 113]], "hover_information": "```lean\nℝ\n```\n***\n`abs a` is the absolute value of `a`"}
+{" < ": [[2, 90], [2, 117]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{"f ": [[2, 91], [2, 100]], "hover_information": "```lean\nf : ℝ → ℝ\n``````lean\nℝ\n```"}
+{" - ": [[2, 91], [2, 112]], "hover_information": "```lean\nℝ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. "}
+{"x": [[2, 94], [2, 95]], "hover_information": "```lean\nx : ℝ\n```"}
+{" + ": [[2, 94], [2, 99]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"h": [[2, 98], [2, 99]], "hover_information": "```lean\nh : ℝ\n```"}
+{"f ": [[2, 103], [2, 112]], "hover_information": "```lean\nf : ℝ → ℝ\n``````lean\nℝ\n```"}
+{"x": [[2, 106], [2, 107]], "hover_information": "```lean\nx : ℝ\n```"}
+{" - ": [[2, 106], [2, 111]], "hover_information": "```lean\nℝ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. "}
+{"h": [[2, 110], [2, 111]], "hover_information": "```lean\nh : ℝ\n```"}
+{"ε": [[2, 116], [2, 117]], "hover_information": "```lean\nε : ℝ\n```"}
+{"¬ ": [[2, 121], [2, 135]], "hover_information": "```lean\nProp\n```\n***\n`Not p`, or `¬p`, is the negation of `p`. It is defined to be `p → False`,\nso if your goal is `¬p` you can use `intro h` to turn the goal into\n`h : p ⊢ False`, and if you have `hn : ¬p` and `h : p` then `hn h : False`\nand `(hn h).elim` will prove anything.\nFor more information: [Propositional Logic](https://lean-lang.org/theorem_proving_in_lean4/propositions_and_proofs.html#propositional-logic)\n"}
+{"Continuous ": [[2, 123], [2, 135]], "hover_information": "```lean\nContinuous.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] (f : X → Y) : Prop\n```\n***\nA function between topological spaces is continuous if the preimage\nof every open set is open. Registered as a structure to make sure it is not unfolded by Lean. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```"}
+{"f": [[2, 134], [2, 135]], "hover_information": "```lean\nf : ℝ → ℝ\n```"}

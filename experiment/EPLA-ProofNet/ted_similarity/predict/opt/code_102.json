@@ -1,0 +1,324 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\nopen Set Filter TopologicalSpace Bornology\nopen scoped ENNReal NNReal Uniformity Topology\nopen Lean Meta Qq Function\nopen Metric\n",
+        "formal_statement": "theorem exists_dist_le_of_compact_disjoint_nonempty {M : Type*} [MetricSpace M] {A B : Set M} (hA : IsCompact A) (hB : IsCompact B) (hA' : A.Nonempty) (hB' : B.Nonempty) (h : Disjoint A B) : ∃ a₀ ∈ A, ∃ b₀ ∈ B, ∀ a ∈ A, ∀ b ∈ B, dist a₀ b₀ ≤ dist a b := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> <SLOT> <SLOT> <SLOT> <SLOT> <SLOT> <SLOT> <SLOT> : <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "{<SLOT> : <SLOT>}",
+                "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n",
+                "children": [
+                    {
+                        "formal_content": "M",
+                        "hover_information": "```lean\nM : Type u_1\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Type*",
+                        "hover_information": "The syntax `variable (X Y ... Z : Type*)` creates a new distinct implicit universe variable\n`> 0` for each variable in the sequence. ",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "MetricSpace <SLOT>",
+                        "hover_information": "```lean\nMetricSpace.{u} (α : Type u) : Type u\n```\n***\nWe now define `MetricSpace`, extending `PseudoMetricSpace`. \n***\n*import Mathlib.Topology.MetricSpace.Basic*```lean\nType u_1\n```",
+                        "children": [
+                            {
+                                "formal_content": "M",
+                                "hover_information": "```lean\nM : Type u_1\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "{<SLOT> <SLOT> : <SLOT>}",
+                "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n",
+                "children": [
+                    {
+                        "formal_content": "A",
+                        "hover_information": "```lean\nA : Set M\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "B",
+                        "hover_information": "```lean\nB : Set M\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Set <SLOT>",
+                        "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType u_1\n```",
+                        "children": [
+                            {
+                                "formal_content": "M",
+                                "hover_information": "```lean\nM : Type u_1\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hA",
+                        "hover_information": "```lean\nhA : IsCompact A\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "IsCompact <SLOT>",
+                        "hover_information": "```lean\nIsCompact.{u_1} {X : Type u_1} [TopologicalSpace X] (s : Set X) : Prop\n```\n***\nA set `s` is compact if for every nontrivial filter `f` that contains `s`,\nthere exists `a ∈ s` such that every set of `f` meets every neighborhood of `a`. \n***\n*import Mathlib.Topology.Defs.Filter*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "A",
+                                "hover_information": "```lean\nA : Set M\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hB",
+                        "hover_information": "```lean\nhB : IsCompact B\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "IsCompact <SLOT>",
+                        "hover_information": "```lean\nIsCompact.{u_1} {X : Type u_1} [TopologicalSpace X] (s : Set X) : Prop\n```\n***\nA set `s` is compact if for every nontrivial filter `f` that contains `s`,\nthere exists `a ∈ s` such that every set of `f` meets every neighborhood of `a`. \n***\n*import Mathlib.Topology.Defs.Filter*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "B",
+                                "hover_information": "```lean\nB : Set M\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hA'",
+                        "hover_information": "```lean\nhA' : A.Nonempty\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT>.<SLOT>",
+                        "hover_information": "```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "A",
+                                "hover_information": "```lean\nA : Set M\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "Nonempty",
+                                "hover_information": "```lean\nSet.Nonempty.{u_1} {α : Type u_1} (s : Set α) : Prop\n```\n***\nThe property `s.Nonempty` expresses the fact that the set `s` is not empty. It should be used\nin theorem assumptions instead of `∃ x, x ∈ s` or `s ≠ ∅` as it gives access to a nice API thanks\nto the dot notation. \n***\n*import Mathlib.Init.Set*",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hB'",
+                        "hover_information": "```lean\nhB' : B.Nonempty\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT>.<SLOT>",
+                        "hover_information": "```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "B",
+                                "hover_information": "```lean\nB : Set M\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "Nonempty",
+                                "hover_information": "```lean\nSet.Nonempty.{u_1} {α : Type u_1} (s : Set α) : Prop\n```\n***\nThe property `s.Nonempty` expresses the fact that the set `s` is not empty. It should be used\nin theorem assumptions instead of `∃ x, x ∈ s` or `s ≠ ∅` as it gives access to a nice API thanks\nto the dot notation. \n***\n*import Mathlib.Init.Set*",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "h",
+                        "hover_information": "```lean\nh : Disjoint A B\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Disjoint <SLOT> <SLOT>",
+                        "hover_information": "```lean\nDisjoint.{u_1} {α : Type u_1} [PartialOrder α] [OrderBot α] (a b : α) : Prop\n```\n***\nTwo elements of a lattice are disjoint if their inf is the bottom element.\n  (This generalizes disjoint sets, viewed as members of the subset lattice.)\n\nNote that we define this without reference to `⊓`, as this allows us to talk about orders where\nthe infimum is not unique, or where implementing `Inf` would require additional `Decidable`\narguments. \n***\n*import Mathlib.Order.Disjoint*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "A",
+                                "hover_information": "```lean\nA : Set M\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "B",
+                                "hover_information": "```lean\nB : Set M\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "∃ <SLOT> <SLOT>, <SLOT>",
+                "hover_information": "```lean\nProp\n```\n***\nThe notation `∃ x < 2, p x` is shorthand for `∃ x, x < 2 ∧ p x`,\nand similarly for other binary operators.\n",
+                "children": [
+                    {
+                        "formal_content": "a₀",
+                        "hover_information": "```lean\na₀ : M\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "∈ <SLOT>",
+                        "hover_information": "Declare `∀ x ∈ y, ...` as syntax for `∀ x, x ∈ y → ...` and `∃ x ∈ y, ...` as syntax for\n`∃ x, x ∈ y ∧ ...` ",
+                        "children": [
+                            {
+                                "formal_content": "A",
+                                "hover_information": "```lean\nA : Set M\n```",
+                                "children": []
+                            }
+                        ]
+                    },
+                    {
+                        "formal_content": "∃ <SLOT> <SLOT>, <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\nThe notation `∃ x < 2, p x` is shorthand for `∃ x, x < 2 ∧ p x`,\nand similarly for other binary operators.\n",
+                        "children": [
+                            {
+                                "formal_content": "b₀",
+                                "hover_information": "```lean\nb₀ : M\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "∈ <SLOT>",
+                                "hover_information": "Declare `∀ x ∈ y, ...` as syntax for `∀ x, x ∈ y → ...` and `∃ x ∈ y, ...` as syntax for\n`∃ x, x ∈ y ∧ ...` ",
+                                "children": [
+                                    {
+                                        "formal_content": "B",
+                                        "hover_information": "```lean\nB : Set M\n```",
+                                        "children": []
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "∀ <SLOT> <SLOT>, <SLOT>",
+                                "hover_information": "```lean\nProp\n```\n***\nThe notation `∀ x < 2, p x` is shorthand for `∀ x, x < 2 → p x`,\nand similarly for other binary operators.\n",
+                                "children": [
+                                    {
+                                        "formal_content": "a",
+                                        "hover_information": "```lean\na : M\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "∈ <SLOT>",
+                                        "hover_information": "Declare `∀ x ∈ y, ...` as syntax for `∀ x, x ∈ y → ...` and `∃ x ∈ y, ...` as syntax for\n`∃ x, x ∈ y ∧ ...` ",
+                                        "children": [
+                                            {
+                                                "formal_content": "A",
+                                                "hover_information": "```lean\nA : Set M\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "∀ <SLOT> <SLOT>, <SLOT>",
+                                        "hover_information": "```lean\nProp\n```\n***\nThe notation `∀ x < 2, p x` is shorthand for `∀ x, x < 2 → p x`,\nand similarly for other binary operators.\n",
+                                        "children": [
+                                            {
+                                                "formal_content": "b",
+                                                "hover_information": "```lean\nb : M\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "∈ <SLOT>",
+                                                "hover_information": "Declare `∀ x ∈ y, ...` as syntax for `∀ x, x ∈ y → ...` and `∃ x ∈ y, ...` as syntax for\n`∃ x, x ∈ y ∧ ...` ",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "B",
+                                                        "hover_information": "```lean\nB : Set M\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "formal_content": "<SLOT> ≤ <SLOT>",
+                                                "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` ",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "dist <SLOT> <SLOT>",
+                                                        "hover_information": "```lean\nDist.dist.{u_3} {α : Type u_3} [self : Dist α] : α → α → ℝ\n```\n***\n*import Mathlib.Topology.MetricSpace.PseudoMetric*```lean\nℝ\n```",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "a₀",
+                                                                "hover_information": "```lean\na₀ : M\n```",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "formal_content": "b₀",
+                                                                "hover_information": "```lean\nb₀ : M\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "formal_content": "dist <SLOT> <SLOT>",
+                                                        "hover_information": "```lean\nDist.dist.{u_3} {α : Type u_3} [self : Dist α] : α → α → ℝ\n```\n***\n*import Mathlib.Topology.MetricSpace.PseudoMetric*```lean\nℝ\n```",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "a",
+                                                                "hover_information": "```lean\na : M\n```",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "formal_content": "b",
+                                                                "hover_information": "```lean\nb : M\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

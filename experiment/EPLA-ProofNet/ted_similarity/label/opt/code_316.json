@@ -1,0 +1,34 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\n\nopen Topology Filter Real Complex TopologicalSpace Finset\nopen scoped BigOperators\n\n",
+        "formal_statement": "theorem exercise_5_5 {f : ℝ → ℝ} (hfd : Differentiable ℝ f) (hf : Tendsto (deriv f) atTop (𝓝 0)) : Tendsto (λ x => f (x + 1) - f x) atTop atTop := by sorry"
+    },
+    {
+        "formal_content": "{<SLOT> : <SLOT>}",
+        "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n",
+        "children": [
+            {
+                "formal_content": "f",
+                "hover_information": "```lean\nf : ℝ → ℝ\n```",
+                "children": []
+            },
+            {
+                "formal_content": "<SLOT> → <SLOT>",
+                "hover_information": "```lean\nType\n```",
+                "children": [
+                    {
+                        "formal_content": "ℝ",
+                        "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "ℝ",
+                        "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                        "children": []
+                    }
+                ]
+            }
+        ]
+    }
+]

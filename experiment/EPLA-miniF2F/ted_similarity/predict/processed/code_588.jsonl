@@ -1,0 +1,155 @@
+{":": [[2, 28], [2, 43]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{":": [[2, 28], [2, 378]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"x": [[2, 29], [2, 30]], "hover_information": "```lean\nx : Fin 7 → ℝ\n```"}
+{"Fin ": [[2, 33], [2, 38]], "hover_information": "```lean\nFin (n : ℕ) : Type\n```\n***\n`Fin n` is a natural number `i` with the constraint that `0 ≤ i < n`.\nIt is the \"canonical type with `n` elements\".\n\n***\n*import Init.Prelude*```lean\nType\n```"}
+{" → ": [[2, 33], [2, 42]], "hover_information": "```lean\nType\n```"}
+{"7": [[2, 37], [2, 38]], "hover_information": "```lean\n7 : ℕ\n```"}
+{"ℝ": [[2, 41], [2, 42]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{":": [[2, 44], [2, 122]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"h1": [[2, 45], [2, 47]], "hover_information": "```lean\nh1 : x 0 + 4 * x 1 + 9 * x 2 + 16 * x 3 + 25 * x 4 + 36 * x 5 + 49 * x 6 = 1\n```"}
+{"x ": [[2, 50], [2, 53]], "hover_information": "```lean\nx : Fin 7 → ℝ\n``````lean\nℝ\n```"}
+{" + ": [[2, 50], [2, 63]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[2, 50], [2, 73]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[2, 50], [2, 84]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[2, 50], [2, 95]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[2, 50], [2, 106]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[2, 50], [2, 117]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" = ": [[2, 50], [2, 121]], "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n"}
+{"0": [[2, 52], [2, 53]], "hover_information": "```lean\n0 : Fin 7\n```"}
+{"4": [[2, 56], [2, 57]], "hover_information": "```lean\n4 : ℝ\n```"}
+{" * ": [[2, 56], [2, 63]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"x ": [[2, 60], [2, 63]], "hover_information": "```lean\nx : Fin 7 → ℝ\n``````lean\nℝ\n```"}
+{"1": [[2, 62], [2, 63]], "hover_information": "```lean\n1 : Fin 7\n```"}
+{"9": [[2, 66], [2, 67]], "hover_information": "```lean\n9 : ℝ\n```"}
+{" * ": [[2, 66], [2, 73]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"x ": [[2, 70], [2, 73]], "hover_information": "```lean\nx : Fin 7 → ℝ\n``````lean\nℝ\n```"}
+{"2": [[2, 72], [2, 73]], "hover_information": "```lean\n2 : Fin 7\n```"}
+{"16": [[2, 76], [2, 78]], "hover_information": "```lean\n16 : ℝ\n```"}
+{" * ": [[2, 76], [2, 84]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"x ": [[2, 81], [2, 84]], "hover_information": "```lean\nx : Fin 7 → ℝ\n``````lean\nℝ\n```"}
+{"3": [[2, 83], [2, 84]], "hover_information": "```lean\n3 : Fin 7\n```"}
+{"25": [[2, 87], [2, 89]], "hover_information": "```lean\n25 : ℝ\n```"}
+{" * ": [[2, 87], [2, 95]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"x ": [[2, 92], [2, 95]], "hover_information": "```lean\nx : Fin 7 → ℝ\n``````lean\nℝ\n```"}
+{"4": [[2, 94], [2, 95]], "hover_information": "```lean\n4 : Fin 7\n```"}
+{"36": [[2, 98], [2, 100]], "hover_information": "```lean\n36 : ℝ\n```"}
+{" * ": [[2, 98], [2, 106]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"x ": [[2, 103], [2, 106]], "hover_information": "```lean\nx : Fin 7 → ℝ\n``````lean\nℝ\n```"}
+{"5": [[2, 105], [2, 106]], "hover_information": "```lean\n5 : Fin 7\n```"}
+{"49": [[2, 109], [2, 111]], "hover_information": "```lean\n49 : ℝ\n```"}
+{" * ": [[2, 109], [2, 117]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"x ": [[2, 114], [2, 117]], "hover_information": "```lean\nx : Fin 7 → ℝ\n``````lean\nℝ\n```"}
+{"6": [[2, 116], [2, 117]], "hover_information": "```lean\n6 : Fin 7\n```"}
+{"1": [[2, 120], [2, 121]], "hover_information": "```lean\n1 : ℝ\n```"}
+{":": [[2, 123], [2, 207]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"h2": [[2, 124], [2, 126]], "hover_information": "```lean\nh2 : 4 * x 0 + 9 * x 1 + 16 * x 2 + 25 * x 3 + 36 * x 4 + 49 * x 5 + 64 * x 6 = 12\n```"}
+{"4": [[2, 129], [2, 130]], "hover_information": "```lean\n4 : ℝ\n```"}
+{" * ": [[2, 129], [2, 136]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[2, 129], [2, 146]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[2, 129], [2, 157]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[2, 129], [2, 168]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[2, 129], [2, 179]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[2, 129], [2, 190]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[2, 129], [2, 201]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" = ": [[2, 129], [2, 206]], "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n"}
+{"x ": [[2, 133], [2, 136]], "hover_information": "```lean\nx : Fin 7 → ℝ\n``````lean\nℝ\n```"}
+{"0": [[2, 135], [2, 136]], "hover_information": "```lean\n0 : Fin 7\n```"}
+{"9": [[2, 139], [2, 140]], "hover_information": "```lean\n9 : ℝ\n```"}
+{" * ": [[2, 139], [2, 146]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"x ": [[2, 143], [2, 146]], "hover_information": "```lean\nx : Fin 7 → ℝ\n``````lean\nℝ\n```"}
+{"1": [[2, 145], [2, 146]], "hover_information": "```lean\n1 : Fin 7\n```"}
+{"16": [[2, 149], [2, 151]], "hover_information": "```lean\n16 : ℝ\n```"}
+{" * ": [[2, 149], [2, 157]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"x ": [[2, 154], [2, 157]], "hover_information": "```lean\nx : Fin 7 → ℝ\n``````lean\nℝ\n```"}
+{"2": [[2, 156], [2, 157]], "hover_information": "```lean\n2 : Fin 7\n```"}
+{"25": [[2, 160], [2, 162]], "hover_information": "```lean\n25 : ℝ\n```"}
+{" * ": [[2, 160], [2, 168]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"x ": [[2, 165], [2, 168]], "hover_information": "```lean\nx : Fin 7 → ℝ\n``````lean\nℝ\n```"}
+{"3": [[2, 167], [2, 168]], "hover_information": "```lean\n3 : Fin 7\n```"}
+{"36": [[2, 171], [2, 173]], "hover_information": "```lean\n36 : ℝ\n```"}
+{" * ": [[2, 171], [2, 179]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"x ": [[2, 176], [2, 179]], "hover_information": "```lean\nx : Fin 7 → ℝ\n``````lean\nℝ\n```"}
+{"4": [[2, 178], [2, 179]], "hover_information": "```lean\n4 : Fin 7\n```"}
+{"49": [[2, 182], [2, 184]], "hover_information": "```lean\n49 : ℝ\n```"}
+{" * ": [[2, 182], [2, 190]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"x ": [[2, 187], [2, 190]], "hover_information": "```lean\nx : Fin 7 → ℝ\n``````lean\nℝ\n```"}
+{"5": [[2, 189], [2, 190]], "hover_information": "```lean\n5 : Fin 7\n```"}
+{"64": [[2, 193], [2, 195]], "hover_information": "```lean\n64 : ℝ\n```"}
+{" * ": [[2, 193], [2, 201]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"x ": [[2, 198], [2, 201]], "hover_information": "```lean\nx : Fin 7 → ℝ\n``````lean\nℝ\n```"}
+{"6": [[2, 200], [2, 201]], "hover_information": "```lean\n6 : Fin 7\n```"}
+{"12": [[2, 204], [2, 206]], "hover_information": "```lean\n12 : ℝ\n```"}
+{":": [[2, 208], [2, 294]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"h3": [[2, 209], [2, 211]], "hover_information": "```lean\nh3 : 9 * x 0 + 16 * x 1 + 25 * x 2 + 36 * x 3 + 49 * x 4 + 64 * x 5 + 81 * x 6 = 123\n```"}
+{"9": [[2, 214], [2, 215]], "hover_information": "```lean\n9 : ℝ\n```"}
+{" * ": [[2, 214], [2, 221]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[2, 214], [2, 232]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[2, 214], [2, 243]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[2, 214], [2, 254]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[2, 214], [2, 265]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[2, 214], [2, 276]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[2, 214], [2, 287]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" = ": [[2, 214], [2, 293]], "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n"}
+{"x ": [[2, 218], [2, 221]], "hover_information": "```lean\nx : Fin 7 → ℝ\n``````lean\nℝ\n```"}
+{"0": [[2, 220], [2, 221]], "hover_information": "```lean\n0 : Fin 7\n```"}
+{"16": [[2, 224], [2, 226]], "hover_information": "```lean\n16 : ℝ\n```"}
+{" * ": [[2, 224], [2, 232]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"x ": [[2, 229], [2, 232]], "hover_information": "```lean\nx : Fin 7 → ℝ\n``````lean\nℝ\n```"}
+{"1": [[2, 231], [2, 232]], "hover_information": "```lean\n1 : Fin 7\n```"}
+{"25": [[2, 235], [2, 237]], "hover_information": "```lean\n25 : ℝ\n```"}
+{" * ": [[2, 235], [2, 243]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"x ": [[2, 240], [2, 243]], "hover_information": "```lean\nx : Fin 7 → ℝ\n``````lean\nℝ\n```"}
+{"2": [[2, 242], [2, 243]], "hover_information": "```lean\n2 : Fin 7\n```"}
+{"36": [[2, 246], [2, 248]], "hover_information": "```lean\n36 : ℝ\n```"}
+{" * ": [[2, 246], [2, 254]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"x ": [[2, 251], [2, 254]], "hover_information": "```lean\nx : Fin 7 → ℝ\n``````lean\nℝ\n```"}
+{"3": [[2, 253], [2, 254]], "hover_information": "```lean\n3 : Fin 7\n```"}
+{"49": [[2, 257], [2, 259]], "hover_information": "```lean\n49 : ℝ\n```"}
+{" * ": [[2, 257], [2, 265]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"x ": [[2, 262], [2, 265]], "hover_information": "```lean\nx : Fin 7 → ℝ\n``````lean\nℝ\n```"}
+{"4": [[2, 264], [2, 265]], "hover_information": "```lean\n4 : Fin 7\n```"}
+{"64": [[2, 268], [2, 270]], "hover_information": "```lean\n64 : ℝ\n```"}
+{" * ": [[2, 268], [2, 276]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"x ": [[2, 273], [2, 276]], "hover_information": "```lean\nx : Fin 7 → ℝ\n``````lean\nℝ\n```"}
+{"5": [[2, 275], [2, 276]], "hover_information": "```lean\n5 : Fin 7\n```"}
+{"81": [[2, 279], [2, 281]], "hover_information": "```lean\n81 : ℝ\n```"}
+{" * ": [[2, 279], [2, 287]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"x ": [[2, 284], [2, 287]], "hover_information": "```lean\nx : Fin 7 → ℝ\n``````lean\nℝ\n```"}
+{"6": [[2, 286], [2, 287]], "hover_information": "```lean\n6 : Fin 7\n```"}
+{"123": [[2, 290], [2, 293]], "hover_information": "```lean\n123 : ℝ\n```"}
+{"16": [[2, 297], [2, 299]], "hover_information": "```lean\n16 : ℝ\n```"}
+{" * ": [[2, 297], [2, 305]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[2, 297], [2, 316]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[2, 297], [2, 327]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[2, 297], [2, 338]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[2, 297], [2, 349]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[2, 297], [2, 360]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[2, 297], [2, 372]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" = ": [[2, 297], [2, 378]], "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n"}
+{"x ": [[2, 302], [2, 305]], "hover_information": "```lean\nx : Fin 7 → ℝ\n``````lean\nℝ\n```"}
+{"0": [[2, 304], [2, 305]], "hover_information": "```lean\n0 : Fin 7\n```"}
+{"25": [[2, 308], [2, 310]], "hover_information": "```lean\n25 : ℝ\n```"}
+{" * ": [[2, 308], [2, 316]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"x ": [[2, 313], [2, 316]], "hover_information": "```lean\nx : Fin 7 → ℝ\n``````lean\nℝ\n```"}
+{"1": [[2, 315], [2, 316]], "hover_information": "```lean\n1 : Fin 7\n```"}
+{"36": [[2, 319], [2, 321]], "hover_information": "```lean\n36 : ℝ\n```"}
+{" * ": [[2, 319], [2, 327]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"x ": [[2, 324], [2, 327]], "hover_information": "```lean\nx : Fin 7 → ℝ\n``````lean\nℝ\n```"}
+{"2": [[2, 326], [2, 327]], "hover_information": "```lean\n2 : Fin 7\n```"}
+{"49": [[2, 330], [2, 332]], "hover_information": "```lean\n49 : ℝ\n```"}
+{" * ": [[2, 330], [2, 338]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"x ": [[2, 335], [2, 338]], "hover_information": "```lean\nx : Fin 7 → ℝ\n``````lean\nℝ\n```"}
+{"3": [[2, 337], [2, 338]], "hover_information": "```lean\n3 : Fin 7\n```"}
+{"64": [[2, 341], [2, 343]], "hover_information": "```lean\n64 : ℝ\n```"}
+{" * ": [[2, 341], [2, 349]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"x ": [[2, 346], [2, 349]], "hover_information": "```lean\nx : Fin 7 → ℝ\n``````lean\nℝ\n```"}
+{"4": [[2, 348], [2, 349]], "hover_information": "```lean\n4 : Fin 7\n```"}
+{"81": [[2, 352], [2, 354]], "hover_information": "```lean\n81 : ℝ\n```"}
+{" * ": [[2, 352], [2, 360]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"x ": [[2, 357], [2, 360]], "hover_information": "```lean\nx : Fin 7 → ℝ\n``````lean\nℝ\n```"}
+{"5": [[2, 359], [2, 360]], "hover_information": "```lean\n5 : Fin 7\n```"}
+{"100": [[2, 363], [2, 366]], "hover_information": "```lean\n100 : ℝ\n```"}
+{" * ": [[2, 363], [2, 372]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"x ": [[2, 369], [2, 372]], "hover_information": "```lean\nx : Fin 7 → ℝ\n``````lean\nℝ\n```"}
+{"6": [[2, 371], [2, 372]], "hover_information": "```lean\n6 : Fin 7\n```"}
+{"334": [[2, 375], [2, 378]], "hover_information": "```lean\n334 : ℝ\n```"}

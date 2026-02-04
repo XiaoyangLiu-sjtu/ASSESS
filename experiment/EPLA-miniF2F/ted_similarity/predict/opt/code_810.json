@@ -1,0 +1,80 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\nimport Aesop\n\nset_option maxHeartbeats 0\n\nopen BigOperators Real Nat Topology Rat\n\n",
+        "formal_statement": "theorem test_problem : let odd_sum := (Finset.range 8).sum (fun i => 2 * i + 1) let even_sum := fun (a : ℤ) => a + (a + 2) + (a + 4) + (a + 6) + (a + 8) ∃ (a : ℤ), even_sum a = odd_sum - 4 ∧ a = 8 := by sorry"
+    },
+    {
+        "formal_content": ": <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "let <SLOT>",
+                "hover_information": "```lean\nSort u_1\n```\n***\n`let` is used to declare a local definition. Example:\n```\nlet x := 1\nlet y := x + 1\nx + y\n```\nSince functions are first class citizens in Lean, you can use `let` to declare\nlocal functions too.\n```\nlet double := fun x => 2*x\ndouble (double 3)\n```\nFor recursive definitions, you should use `let rec`.\nYou can also perform pattern matching using `let`. For example,\nassume `p` has type `Nat × Nat`, then you can write\n```\nlet (x, y) := p\nx + y\n```\n",
+                "children": [
+                    {
+                        "formal_content": "<SLOT> := <SLOT>",
+                        "hover_information": "`letDecl` matches the body of a let declaration `let f x1 x2 := e`,\n`let pat := e` (where `pat` is an arbitrary term) or `let f | pat1 => e1 | pat2 => e2 ...`\n(a pattern matching declaration), except for the `let` keyword itself.\n`let rec` declarations are not handled here. ",
+                        "children": [
+                            {
+                                "formal_content": "odd_sum",
+                                "hover_information": "```lean\nodd_sum : ℕ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "<SLOT>.<SLOT> <SLOT>",
+                                "hover_information": "The *extended field notation* `e.f` is roughly short for `T.f e` where `T` is the type of `e`.\nMore precisely,\n* if `e` is of a function type, `e.f` is translated to `Function.f (p := e)`\n  where `p` is the first explicit parameter of function type\n* if `e` is of a named type `T ...` and there is a declaration `T.f` (possibly from `export`),\n  `e.f` is translated to `T.f (p := e)` where `p` is the first explicit parameter of type `T ...`\n* otherwise, if `e` is of a structure type,\n  the above is repeated for every base type of the structure.\n\nThe field index notation `e.i`, where `i` is a positive number,\nis short for accessing the `i`-th field (1-indexed) of `e` if it is of a structure type. ```lean\nℕ\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "Finset.range <SLOT>",
+                                        "hover_information": "```lean\nFinset.range (n : ℕ) : Finset ℕ\n```\n***\n`range n` is the set of natural numbers less than `n`. \n***\n*import Mathlib.Data.Finset.Basic*```lean\nFinset ℕ\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "8",
+                                                "hover_information": "```lean\n8 : ℕ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "sum",
+                                        "hover_information": "```lean\nFinset.sum.{u_4, u_3} {α : Type u_3} {β : Type u_4} [AddCommMonoid β] (s : Finset α) (f : α → β) : β\n```\n***\n`∑ x ∈ s, f x` is the sum of `f x` as `x` ranges over the elements\nof the finite set `s`.\n***\n*import Mathlib.Algebra.BigOperators.Group.Finset*",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "fun <SLOT> => <SLOT>",
+                                        "hover_information": "```lean\nℕ → ℕ\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "i",
+                                                "hover_information": "```lean\ni : ℕ\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "<SLOT> + 1",
+                                                "hover_information": "```lean\nℕ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "<SLOT> * i",
+                                                        "hover_information": "```lean\nℕ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "2",
+                                                                "hover_information": "```lean\n2 : ℕ\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

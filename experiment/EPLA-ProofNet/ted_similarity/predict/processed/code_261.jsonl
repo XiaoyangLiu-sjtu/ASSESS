@@ -1,0 +1,23 @@
+{":": [[2, 28], [2, 39]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{":": [[2, 28], [2, 104]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"f": [[2, 29], [2, 30]], "hover_information": "```lean\nf : ℝ → ℝ\n```"}
+{"ℝ": [[2, 33], [2, 34]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{" → ": [[2, 33], [2, 38]], "hover_information": "```lean\nType\n```"}
+{"ℝ": [[2, 37], [2, 38]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{":": [[2, 40], [2, 75]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hf": [[2, 41], [2, 43]], "hover_information": "```lean\nhf : ContinuousOn f (Set.Icc 0 1)\n```"}
+{"ContinuousOn  ": [[2, 46], [2, 74]], "hover_information": "```lean\nContinuousOn.{u_2, u_1} {X : Type u_1} {Y : Type u_2} [TopologicalSpace X] [TopologicalSpace Y] (f : X → Y)\n  (s : Set X) : Prop\n```\n***\nA function between topological spaces is continuous on a subset `s`\nwhen it's continuous at every point of `s` within `s`. \n***\n*import Mathlib.Topology.Defs.Filter*```lean\nProp\n```"}
+{"f": [[2, 59], [2, 60]], "hover_information": "```lean\nf : ℝ → ℝ\n```"}
+{"Set.Icc  ": [[2, 62], [2, 73]], "hover_information": "```lean\nSet.Icc.{u_1} {α : Type u_1} [Preorder α] (a b : α) : Set α\n```\n***\nLeft-closed right-closed interval \n***\n*import Mathlib.Order.Interval.Set.Basic*```lean\nSet ℝ\n```"}
+{"0": [[2, 70], [2, 71]], "hover_information": "```lean\n0 : ℝ\n```"}
+{"1": [[2, 72], [2, 73]], "hover_information": "```lean\n1 : ℝ\n```"}
+{"∃   , ": [[2, 78], [2, 104]], "hover_information": "```lean\nProp\n```\n***\nThe notation `∃ x < 2, p x` is shorthand for `∃ x, x < 2 ∧ p x`,\nand similarly for other binary operators.\n"}
+{"x": [[2, 80], [2, 81]], "hover_information": "```lean\nx : ℝ\n```"}
+{"∈": [[2, 82], [2, 95]], "hover_information": "Declare `∀ x ∈ y, ...` as syntax for `∀ x, x ∈ y → ...` and `∃ x ∈ y, ...` as syntax for\n`∃ x, x ∈ y ∧ ...` "}
+{"Set.Icc  ": [[2, 84], [2, 95]], "hover_information": "```lean\nSet.Icc.{u_1} {α : Type u_1} [Preorder α] (a b : α) : Set α\n```\n***\nLeft-closed right-closed interval \n***\n*import Mathlib.Order.Interval.Set.Basic*```lean\nSet ℝ\n```"}
+{"0": [[2, 92], [2, 93]], "hover_information": "```lean\n0 : ℝ\n```"}
+{"1": [[2, 94], [2, 95]], "hover_information": "```lean\n1 : ℝ\n```"}
+{"f ": [[2, 97], [2, 100]], "hover_information": "```lean\nf : ℝ → ℝ\n``````lean\nℝ\n```"}
+{" = ": [[2, 97], [2, 104]], "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n"}
+{"x": [[2, 99], [2, 100]], "hover_information": "```lean\nx : ℝ\n```"}
+{"x": [[2, 103], [2, 104]], "hover_information": "```lean\nx : ℝ\n```"}

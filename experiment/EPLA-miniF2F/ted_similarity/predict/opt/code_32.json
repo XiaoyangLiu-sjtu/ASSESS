@@ -1,0 +1,67 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\n",
+        "formal_statement": "theorem my_favorite_theorem (a : ℝ) : a * (2 - a) ≤ 1 := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> : <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "a",
+                        "hover_information": "```lean\na : ℝ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "ℝ",
+                        "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> ≤ <SLOT>",
+                "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` ",
+                "children": [
+                    {
+                        "formal_content": "<SLOT> * <SLOT>",
+                        "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                        "children": [
+                            {
+                                "formal_content": "a",
+                                "hover_information": "```lean\na : ℝ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "<SLOT> - <SLOT>",
+                                "hover_information": "```lean\nℝ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. ",
+                                "children": [
+                                    {
+                                        "formal_content": "2",
+                                        "hover_information": "```lean\n2 : ℝ\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "a",
+                                        "hover_information": "```lean\na : ℝ\n```",
+                                        "children": []
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "formal_content": "1",
+                        "hover_information": "```lean\n1 : ℝ\n```",
+                        "children": []
+                    }
+                ]
+            }
+        ]
+    }
+]

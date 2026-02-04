@@ -1,0 +1,76 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\n\n\ndef D : ℕ → ℕ\n  | 0 => 0\n  | 1 => 0\n  | 2 => 1\n  | n + 3 => D (n + 2) + D n\n",
+        "formal_statement": "theorem my_favorite_theorem : Even (D 2021) ∧ Odd (D 2022) ∧ Even (D 2023) := by sorry"
+    },
+    {
+        "formal_content": ": <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "<SLOT> ∧ <SLOT>",
+                "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n",
+                "children": [
+                    {
+                        "formal_content": "Even <SLOT>",
+                        "hover_information": "```lean\nEven.{u_2} {α : Type u_2} [Add α] (a : α) : Prop\n```\n***\nAn element `a` of a type `α` with addition satisfies `Even a` if `a = r + r`,\nfor some `r : α`.\n***\n*import Mathlib.Algebra.Group.Even*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "D <SLOT>",
+                                "hover_information": "```lean\nD : ℕ → ℕ\n``````lean\nℕ\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "2021",
+                                        "hover_information": "```lean\n2021 : ℕ\n```",
+                                        "children": []
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "formal_content": "<SLOT> ∧ <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n",
+                        "children": [
+                            {
+                                "formal_content": "Odd <SLOT>",
+                                "hover_information": "```lean\nOdd.{u_2} {α : Type u_2} [Semiring α] (a : α) : Prop\n```\n***\nAn element `a` of a semiring is odd if there exists `k` such `a = 2*k + 1`. \n***\n*import Mathlib.Algebra.Ring.Parity*```lean\nProp\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "D <SLOT>",
+                                        "hover_information": "```lean\nD : ℕ → ℕ\n``````lean\nℕ\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "2022",
+                                                "hover_information": "```lean\n2022 : ℕ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "Even <SLOT>",
+                                "hover_information": "```lean\nEven.{u_2} {α : Type u_2} [Add α] (a : α) : Prop\n```\n***\nAn element `a` of a type `α` with addition satisfies `Even a` if `a = r + r`,\nfor some `r : α`.\n***\n*import Mathlib.Algebra.Group.Even*```lean\nProp\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "D <SLOT>",
+                                        "hover_information": "```lean\nD : ℕ → ℕ\n``````lean\nℕ\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "2023",
+                                                "hover_information": "```lean\n2023 : ℕ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

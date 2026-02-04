@@ -1,0 +1,442 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\nimport Aesop\n\nset_option maxHeartbeats 0\n\nopen BigOperators Real Nat Topology Rat\n\n",
+        "formal_statement": "theorem test_problem : ∀ (A B C D : ℤ), (∃ (r₁ r₂ r₃ r₄ r₅ r₆ : ℕ+), ∀ z : ℂ, z^6 - 10*z^5 + A*z^4 + B*z^3 + C*z^2 + D*z + 16 = (z - r₁) * (z - r₂) * (z - r₃) * (z - r₄) * (z - r₅) * (z - r₆)) → B = -88 := by sorry"
+    },
+    {
+        "formal_content": ": <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "∀ (<SLOT> <SLOT> <SLOT> <SLOT> : <SLOT>), <SLOT>",
+                "hover_information": "```lean\nProp\n```",
+                "children": [
+                    {
+                        "formal_content": "A",
+                        "hover_information": "```lean\nA : ℤ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "B",
+                        "hover_information": "```lean\nB : ℤ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "C",
+                        "hover_information": "```lean\nC : ℤ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "D",
+                        "hover_information": "```lean\nD : ℤ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "ℤ",
+                        "hover_information": "```lean\nInt : Type\n```\n***\nThe type of integers. It is defined as an inductive type based on the\nnatural number type `Nat` featuring two constructors: \"a natural\nnumber is an integer\", and \"the negation of a successor of a natural\nnumber is an integer\". The former represents integers between `0`\n(inclusive) and `∞`, and the latter integers between `-∞` and `-1`\n(inclusive).\n\nThis type is special-cased by the compiler. The runtime has a special\nrepresentation for `Int` which stores \"small\" signed numbers directly,\nand larger numbers use an arbitrary precision \"bignum\" library\n(usually [GMP](https://gmplib.org/)). A \"small number\" is an integer\nthat can be encoded with 63 bits (31 bits on 32-bits architectures).\n\n***\n*import Init.Data.Int.Basic*",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> → <SLOT>",
+                        "hover_information": "```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "∃ <SLOT> <SLOT> <SLOT> <SLOT> <SLOT> <SLOT> : <SLOT>, <SLOT>",
+                                "hover_information": "```lean\nProp\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "r₁",
+                                        "hover_information": "```lean\nr₁ : ℕ+\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "r₂",
+                                        "hover_information": "```lean\nr₂ : ℕ+\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "r₃",
+                                        "hover_information": "```lean\nr₃ : ℕ+\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "r₄",
+                                        "hover_information": "```lean\nr₄ : ℕ+\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "r₅",
+                                        "hover_information": "```lean\nr₅ : ℕ+\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "r₆",
+                                        "hover_information": "```lean\nr₆ : ℕ+\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "ℕ+",
+                                        "hover_information": "```lean\nPNat : Type\n```\n***\n`ℕ+` is the type of positive natural numbers. It is defined as a subtype,\nand the VM representation of `ℕ+` is the same as `ℕ` because the proof\nis not stored. \n***\n*import Mathlib.Data.PNat.Defs*",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "∀ <SLOT> : <SLOT>, <SLOT>",
+                                        "hover_information": "```lean\nProp\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "z",
+                                                "hover_information": "```lean\nz : ℂ\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "ℂ",
+                                                "hover_information": "```lean\nComplex : Type\n```\n***\nComplex numbers consist of two `Real`s: a real part `re` and an imaginary part `im`. \n***\n*import Mathlib.Data.Complex.Basic*",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "<SLOT> = <SLOT>",
+                                                "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "<SLOT> + <SLOT>",
+                                                        "hover_information": "```lean\nℂ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "<SLOT> + <SLOT>",
+                                                                "hover_information": "```lean\nℂ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                                "children": [
+                                                                    {
+                                                                        "formal_content": "<SLOT> + <SLOT>",
+                                                                        "hover_information": "```lean\nℂ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                                        "children": [
+                                                                            {
+                                                                                "formal_content": "<SLOT> + <SLOT>",
+                                                                                "hover_information": "```lean\nℂ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                                                "children": [
+                                                                                    {
+                                                                                        "formal_content": "<SLOT> + <SLOT>",
+                                                                                        "hover_information": "```lean\nℂ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                                                        "children": [
+                                                                                            {
+                                                                                                "formal_content": "<SLOT> - <SLOT>",
+                                                                                                "hover_information": "```lean\nℂ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. ",
+                                                                                                "children": [
+                                                                                                    {
+                                                                                                        "formal_content": "<SLOT>^<SLOT>",
+                                                                                                        "hover_information": "```lean\nℂ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. ",
+                                                                                                        "children": [
+                                                                                                            {
+                                                                                                                "formal_content": "z",
+                                                                                                                "hover_information": "```lean\nz : ℂ\n```",
+                                                                                                                "children": []
+                                                                                                            },
+                                                                                                            {
+                                                                                                                "formal_content": "6",
+                                                                                                                "hover_information": "```lean\n6 : ℕ\n```",
+                                                                                                                "children": []
+                                                                                                            }
+                                                                                                        ]
+                                                                                                    },
+                                                                                                    {
+                                                                                                        "formal_content": "<SLOT>*<SLOT>",
+                                                                                                        "hover_information": "```lean\nℂ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                                                                        "children": [
+                                                                                                            {
+                                                                                                                "formal_content": "10",
+                                                                                                                "hover_information": "```lean\n10 : ℂ\n```",
+                                                                                                                "children": []
+                                                                                                            },
+                                                                                                            {
+                                                                                                                "formal_content": "<SLOT>^<SLOT>",
+                                                                                                                "hover_information": "```lean\nℂ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. ",
+                                                                                                                "children": [
+                                                                                                                    {
+                                                                                                                        "formal_content": "z",
+                                                                                                                        "hover_information": "```lean\nz : ℂ\n```",
+                                                                                                                        "children": []
+                                                                                                                    },
+                                                                                                                    {
+                                                                                                                        "formal_content": "5",
+                                                                                                                        "hover_information": "```lean\n5 : ℕ\n```",
+                                                                                                                        "children": []
+                                                                                                                    }
+                                                                                                                ]
+                                                                                                            }
+                                                                                                        ]
+                                                                                                    }
+                                                                                                ]
+                                                                                            },
+                                                                                            {
+                                                                                                "formal_content": "<SLOT>*<SLOT>",
+                                                                                                "hover_information": "```lean\nℂ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                                                                "children": [
+                                                                                                    {
+                                                                                                        "formal_content": "A",
+                                                                                                        "hover_information": "```lean\nA : ℤ\n```",
+                                                                                                        "children": []
+                                                                                                    },
+                                                                                                    {
+                                                                                                        "formal_content": "<SLOT>^<SLOT>",
+                                                                                                        "hover_information": "```lean\nℂ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. ",
+                                                                                                        "children": [
+                                                                                                            {
+                                                                                                                "formal_content": "z",
+                                                                                                                "hover_information": "```lean\nz : ℂ\n```",
+                                                                                                                "children": []
+                                                                                                            },
+                                                                                                            {
+                                                                                                                "formal_content": "4",
+                                                                                                                "hover_information": "```lean\n4 : ℕ\n```",
+                                                                                                                "children": []
+                                                                                                            }
+                                                                                                        ]
+                                                                                                    }
+                                                                                                ]
+                                                                                            }
+                                                                                        ]
+                                                                                    },
+                                                                                    {
+                                                                                        "formal_content": "<SLOT>*<SLOT>",
+                                                                                        "hover_information": "```lean\nℂ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                                                        "children": [
+                                                                                            {
+                                                                                                "formal_content": "B",
+                                                                                                "hover_information": "```lean\nB : ℤ\n```",
+                                                                                                "children": []
+                                                                                            },
+                                                                                            {
+                                                                                                "formal_content": "<SLOT>^<SLOT>",
+                                                                                                "hover_information": "```lean\nℂ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. ",
+                                                                                                "children": [
+                                                                                                    {
+                                                                                                        "formal_content": "z",
+                                                                                                        "hover_information": "```lean\nz : ℂ\n```",
+                                                                                                        "children": []
+                                                                                                    },
+                                                                                                    {
+                                                                                                        "formal_content": "3",
+                                                                                                        "hover_information": "```lean\n3 : ℕ\n```",
+                                                                                                        "children": []
+                                                                                                    }
+                                                                                                ]
+                                                                                            }
+                                                                                        ]
+                                                                                    }
+                                                                                ]
+                                                                            },
+                                                                            {
+                                                                                "formal_content": "<SLOT>*<SLOT>",
+                                                                                "hover_information": "```lean\nℂ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                                                "children": [
+                                                                                    {
+                                                                                        "formal_content": "C",
+                                                                                        "hover_information": "```lean\nC : ℤ\n```",
+                                                                                        "children": []
+                                                                                    },
+                                                                                    {
+                                                                                        "formal_content": "<SLOT>^<SLOT>",
+                                                                                        "hover_information": "```lean\nℂ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. ",
+                                                                                        "children": [
+                                                                                            {
+                                                                                                "formal_content": "z",
+                                                                                                "hover_information": "```lean\nz : ℂ\n```",
+                                                                                                "children": []
+                                                                                            },
+                                                                                            {
+                                                                                                "formal_content": "2",
+                                                                                                "hover_information": "```lean\n2 : ℕ\n```",
+                                                                                                "children": []
+                                                                                            }
+                                                                                        ]
+                                                                                    }
+                                                                                ]
+                                                                            }
+                                                                        ]
+                                                                    },
+                                                                    {
+                                                                        "formal_content": "<SLOT>*<SLOT>",
+                                                                        "hover_information": "```lean\nℂ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                                        "children": [
+                                                                            {
+                                                                                "formal_content": "D",
+                                                                                "hover_information": "```lean\nD : ℤ\n```",
+                                                                                "children": []
+                                                                            },
+                                                                            {
+                                                                                "formal_content": "z",
+                                                                                "hover_information": "```lean\nz : ℂ\n```",
+                                                                                "children": []
+                                                                            }
+                                                                        ]
+                                                                    }
+                                                                ]
+                                                            },
+                                                            {
+                                                                "formal_content": "16",
+                                                                "hover_information": "```lean\n16 : ℂ\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "formal_content": "<SLOT> * <SLOT>",
+                                                        "hover_information": "```lean\nℂ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "<SLOT> * <SLOT>",
+                                                                "hover_information": "```lean\nℂ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                                "children": [
+                                                                    {
+                                                                        "formal_content": "<SLOT> * <SLOT>",
+                                                                        "hover_information": "```lean\nℂ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                                        "children": [
+                                                                            {
+                                                                                "formal_content": "<SLOT> * <SLOT>",
+                                                                                "hover_information": "```lean\nℂ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                                                "children": [
+                                                                                    {
+                                                                                        "formal_content": "<SLOT> * <SLOT>",
+                                                                                        "hover_information": "```lean\nℂ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                                                        "children": [
+                                                                                            {
+                                                                                                "formal_content": "<SLOT> - <SLOT>",
+                                                                                                "hover_information": "```lean\nℂ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. ",
+                                                                                                "children": [
+                                                                                                    {
+                                                                                                        "formal_content": "z",
+                                                                                                        "hover_information": "```lean\nz : ℂ\n```",
+                                                                                                        "children": []
+                                                                                                    },
+                                                                                                    {
+                                                                                                        "formal_content": "r₁",
+                                                                                                        "hover_information": "```lean\nr₁ : ℕ+\n```",
+                                                                                                        "children": []
+                                                                                                    }
+                                                                                                ]
+                                                                                            },
+                                                                                            {
+                                                                                                "formal_content": "<SLOT> - <SLOT>",
+                                                                                                "hover_information": "```lean\nℂ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. ",
+                                                                                                "children": [
+                                                                                                    {
+                                                                                                        "formal_content": "z",
+                                                                                                        "hover_information": "```lean\nz : ℂ\n```",
+                                                                                                        "children": []
+                                                                                                    },
+                                                                                                    {
+                                                                                                        "formal_content": "r₂",
+                                                                                                        "hover_information": "```lean\nr₂ : ℕ+\n```",
+                                                                                                        "children": []
+                                                                                                    }
+                                                                                                ]
+                                                                                            }
+                                                                                        ]
+                                                                                    },
+                                                                                    {
+                                                                                        "formal_content": "<SLOT> - <SLOT>",
+                                                                                        "hover_information": "```lean\nℂ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. ",
+                                                                                        "children": [
+                                                                                            {
+                                                                                                "formal_content": "z",
+                                                                                                "hover_information": "```lean\nz : ℂ\n```",
+                                                                                                "children": []
+                                                                                            },
+                                                                                            {
+                                                                                                "formal_content": "r₃",
+                                                                                                "hover_information": "```lean\nr₃ : ℕ+\n```",
+                                                                                                "children": []
+                                                                                            }
+                                                                                        ]
+                                                                                    }
+                                                                                ]
+                                                                            },
+                                                                            {
+                                                                                "formal_content": "<SLOT> - <SLOT>",
+                                                                                "hover_information": "```lean\nℂ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. ",
+                                                                                "children": [
+                                                                                    {
+                                                                                        "formal_content": "z",
+                                                                                        "hover_information": "```lean\nz : ℂ\n```",
+                                                                                        "children": []
+                                                                                    },
+                                                                                    {
+                                                                                        "formal_content": "r₄",
+                                                                                        "hover_information": "```lean\nr₄ : ℕ+\n```",
+                                                                                        "children": []
+                                                                                    }
+                                                                                ]
+                                                                            }
+                                                                        ]
+                                                                    },
+                                                                    {
+                                                                        "formal_content": "<SLOT> - <SLOT>",
+                                                                        "hover_information": "```lean\nℂ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. ",
+                                                                        "children": [
+                                                                            {
+                                                                                "formal_content": "z",
+                                                                                "hover_information": "```lean\nz : ℂ\n```",
+                                                                                "children": []
+                                                                            },
+                                                                            {
+                                                                                "formal_content": "r₅",
+                                                                                "hover_information": "```lean\nr₅ : ℕ+\n```",
+                                                                                "children": []
+                                                                            }
+                                                                        ]
+                                                                    }
+                                                                ]
+                                                            },
+                                                            {
+                                                                "formal_content": "<SLOT> - <SLOT>",
+                                                                "hover_information": "```lean\nℂ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. ",
+                                                                "children": [
+                                                                    {
+                                                                        "formal_content": "z",
+                                                                        "hover_information": "```lean\nz : ℂ\n```",
+                                                                        "children": []
+                                                                    },
+                                                                    {
+                                                                        "formal_content": "r₆",
+                                                                        "hover_information": "```lean\nr₆ : ℕ+\n```",
+                                                                        "children": []
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "<SLOT> = <SLOT>",
+                                "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n",
+                                "children": [
+                                    {
+                                        "formal_content": "B",
+                                        "hover_information": "```lean\nB : ℤ\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "-<SLOT>",
+                                        "hover_information": "```lean\nℤ\n```\n***\n`-a` computes the negative or opposite of `a`.\nThe meaning of this notation is type-dependent. ",
+                                        "children": [
+                                            {
+                                                "formal_content": "88",
+                                                "hover_information": "```lean\n88 : ℤ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

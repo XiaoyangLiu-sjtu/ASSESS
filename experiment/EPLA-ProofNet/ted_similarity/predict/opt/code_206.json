@@ -1,0 +1,106 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib",
+        "formal_statement": "theorem my_favorite_theorem {K L : Type*} [Field K] [Field L] (f : K →+* L) : Function.Injective f := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> <SLOT> <SLOT> <SLOT> : <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "{<SLOT> <SLOT> : <SLOT>}",
+                "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n",
+                "children": [
+                    {
+                        "formal_content": "K",
+                        "hover_information": "```lean\nK : Type u_1\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "L",
+                        "hover_information": "```lean\nL : Type u_2\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Type*",
+                        "hover_information": "The syntax `variable (X Y ... Z : Type*)` creates a new distinct implicit universe variable\n`> 0` for each variable in the sequence. ",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "Field <SLOT>",
+                        "hover_information": "```lean\nField.{u} (K : Type u) : Type u\n```\n***\nA `Field` is a `CommRing` with multiplicative inverses for nonzero elements.\n\nAn instance of `Field K` includes maps `ratCast : ℚ → K` and `qsmul : ℚ → K → K`.\nThose two fields are needed to implement the `DivisionRing K → Algebra ℚ K` instance since we need\nto control the specific definitions for some special cases of `K` (in particular `K = ℚ` itself).\nSee also note [forgetful inheritance].\n\nIf the field has positive characteristic `p`, our division by zero convention forces\n`ratCast (1 / p) = 1 / 0 = 0`. \n***\n*import Mathlib.Algebra.Field.Defs*```lean\nType u_1\n```",
+                        "children": [
+                            {
+                                "formal_content": "K",
+                                "hover_information": "```lean\nK : Type u_1\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "Field <SLOT>",
+                        "hover_information": "```lean\nField.{u} (K : Type u) : Type u\n```\n***\nA `Field` is a `CommRing` with multiplicative inverses for nonzero elements.\n\nAn instance of `Field K` includes maps `ratCast : ℚ → K` and `qsmul : ℚ → K → K`.\nThose two fields are needed to implement the `DivisionRing K → Algebra ℚ K` instance since we need\nto control the specific definitions for some special cases of `K` (in particular `K = ℚ` itself).\nSee also note [forgetful inheritance].\n\nIf the field has positive characteristic `p`, our division by zero convention forces\n`ratCast (1 / p) = 1 / 0 = 0`. \n***\n*import Mathlib.Algebra.Field.Defs*```lean\nType u_2\n```",
+                        "children": [
+                            {
+                                "formal_content": "L",
+                                "hover_information": "```lean\nL : Type u_2\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "f",
+                        "hover_information": "```lean\nf : K →+* L\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> →+* <SLOT>",
+                        "hover_information": "```lean\nType (max u_1 u_2)\n```\n***\n`α →+* β` denotes the type of ring homomorphisms from `α` to `β`. ",
+                        "children": [
+                            {
+                                "formal_content": "K",
+                                "hover_information": "```lean\nK : Type u_1\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "L",
+                                "hover_information": "```lean\nL : Type u_2\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "Function.Injective <SLOT>",
+                "hover_information": "```lean\nFunction.Injective.{u₁, u₂} {α : Sort u₁} {β : Sort u₂} (f : α → β) : Prop\n```\n***\nA function `f : α → β` is called injective if `f x = f y` implies `x = y`. \n***\n*import Mathlib.Init.Function*```lean\nProp\n```",
+                "children": [
+                    {
+                        "formal_content": "f",
+                        "hover_information": "```lean\nf : K →+* L\n```",
+                        "children": []
+                    }
+                ]
+            }
+        ]
+    }
+]

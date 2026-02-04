@@ -1,0 +1,21 @@
+{":": [[6, 22], [6, 91]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"∃  : , ": [[6, 24], [6, 91]], "hover_information": "```lean\nProp\n```"}
+{"f": [[6, 27], [6, 28]], "hover_information": "```lean\nf : ℝ → ℝ\n```"}
+{"ℝ": [[6, 31], [6, 32]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{" → ": [[6, 31], [6, 36]], "hover_information": "```lean\nType\n```"}
+{"ℝ": [[6, 35], [6, 36]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{"∀,": [[6, 39], [6, 91]], "hover_information": "Parentheses, used for grouping expressions (e.g., `a * (b + c)`).\nCan also be used for creating simple functions when combined with `·`. Here are some examples:\n  - `(· + 1)` is shorthand for `fun x => x + 1`\n  - `(· + ·)` is shorthand for `fun x y => x + y`\n  - `(f · a b)` is shorthand for `fun x => f x a b`\n  - `(h (· + 1) ·)` is shorthand for `fun x => h (fun y => y + 1) x`\n  - also applies to other parentheses-like notations such as `(·, 1)`\n"}
+{":": [[6, 42], [6, 49]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"x": [[6, 43], [6, 44]], "hover_information": "```lean\nx : ℝ\n```"}
+{"ℝ": [[6, 47], [6, 48]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{"Tendsto  ": [[6, 51], [6, 91]], "hover_information": "```lean\nFilter.Tendsto.{u, v} {α : Type u} {β : Type v} (f : α → β) (l₁ : Filter α) (l₂ : Filter β) : Prop\n```\n***\n`Filter.Tendsto` is the generic \"limit of a function\" predicate.\n`Tendsto f l₁ l₂` asserts that for every `l₂` neighborhood `a`,\nthe `f`-preimage of `a` is an `l₁` neighborhood. \n***\n*import Mathlib.Order.Filter.Basic*```lean\nFilter ℝ → Prop\n```"}
+{"λ  => ": [[6, 60], [6, 88]], "hover_information": "```lean\nℝ → ℝ\n```"}
+{"y": [[6, 62], [6, 63]], "hover_information": "```lean\ny : ℝ\n```"}
+{"f ": [[6, 67], [6, 76]], "hover_information": "```lean\nf : ℝ → ℝ\n``````lean\nℝ\n```"}
+{" - ": [[6, 67], [6, 88]], "hover_information": "```lean\nℝ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. "}
+{"x": [[6, 70], [6, 71]], "hover_information": "```lean\nx : ℝ\n```"}
+{" + ": [[6, 70], [6, 75]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"y": [[6, 74], [6, 75]], "hover_information": "```lean\ny : ℝ\n```"}
+{"f ": [[6, 79], [6, 88]], "hover_information": "```lean\nf : ℝ → ℝ\n``````lean\nℝ\n```"}
+{"x": [[6, 82], [6, 83]], "hover_information": "```lean\nx : ℝ\n```"}
+{" - ": [[6, 82], [6, 87]], "hover_information": "```lean\nℝ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. "}

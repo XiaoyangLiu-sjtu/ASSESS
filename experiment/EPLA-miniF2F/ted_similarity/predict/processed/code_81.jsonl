@@ -1,0 +1,18 @@
+{":": [[7, 28], [7, 86]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"IsLeast  ": [[7, 30], [7, 86]], "hover_information": "```lean\nIsLeast.{u} {α : Type u} [Preorder α] (s : Set α) (a : α) : Prop\n```\n***\n`a` is a least element of a set `s`; for a partial order, it is unique if exists. \n***\n*import Mathlib.Order.Bounds.Basic*```lean\nProp\n```"}
+{"{  |  }": [[7, 38], [7, 83]], "hover_information": "```lean\nSet ℕ\n```"}
+{"n": [[7, 40], [7, 41]], "hover_information": "```lean\nn : ℕ\n```"}
+{"n": [[7, 44], [7, 45]], "hover_information": "```lean\nn : ℕ\n```"}
+{" > ": [[7, 44], [7, 49]], "hover_information": "```lean\nProp\n```\n***\n`a > b` is an abbreviation for `b < a`. "}
+{" ∧ ": [[7, 44], [7, 81]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"0": [[7, 48], [7, 49]], "hover_information": "```lean\n0 : ℕ\n```"}
+{"Nat.gcd  ": [[7, 52], [7, 77]], "hover_information": "```lean\nNat.gcd (m n : ℕ) : ℕ\n```\n***\nComputes the greatest common divisor of two natural numbers.\n\nThis reference implementation via the Euclidean algorithm\nis overridden in both the kernel and the compiler to efficiently\nevaluate using the \"bignum\" representation (see `Nat`).\nThe definition provided here is the logical model\n(and it is soundness-critical that they coincide).\n\nThe GCD of two natural numbers is the largest natural number\nthat divides both arguments.\nIn particular, the GCD of a number and `0` is the number itself:\n```\nexample : Nat.gcd 10 15 = 5 := rfl\nexample : Nat.gcd 0 5 = 5 := rfl\nexample : Nat.gcd 7 0 = 7 := rfl\n```\n\n***\n*import Init.Data.Nat.Gcd*```lean\nℕ\n```"}
+{" > ": [[7, 52], [7, 81]], "hover_information": "```lean\nProp\n```\n***\n`a > b` is an abbreviation for `b < a`. "}
+{"p ": [[7, 61], [7, 64]], "hover_information": "```lean\np (n : ℕ) : ℕ\n``````lean\nℕ\n```"}
+{"n": [[7, 63], [7, 64]], "hover_information": "```lean\nn : ℕ\n```"}
+{"p ": [[7, 67], [7, 76]], "hover_information": "```lean\np (n : ℕ) : ℕ\n``````lean\nℕ\n```"}
+{"n": [[7, 70], [7, 71]], "hover_information": "```lean\nn : ℕ\n```"}
+{" + ": [[7, 70], [7, 75]], "hover_information": "```lean\nℕ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"1": [[7, 74], [7, 75]], "hover_information": "```lean\n1 : ℕ\n```"}
+{"1": [[7, 80], [7, 81]], "hover_information": "```lean\n1 : ℕ\n```"}
+{"41": [[7, 84], [7, 86]], "hover_information": "```lean\n41 : ℕ\n```"}

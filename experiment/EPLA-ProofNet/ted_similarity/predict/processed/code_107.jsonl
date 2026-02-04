@@ -1,0 +1,17 @@
+{":": [[5, 50], [5, 63]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{":": [[5, 50], [5, 93]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"I": [[5, 51], [5, 52]], "hover_information": "```lean\nI : Ideal ℤ\n```"}
+{"Ideal ": [[5, 55], [5, 62]], "hover_information": "```lean\nIdeal.{u} (R : Type u) [Semiring R] : Type u\n```\n***\nA (left) ideal in a semiring `R` is an additive submonoid `s` such that\n`a * b ∈ s` whenever `b ∈ s`. If `R` is a ring, then `s` is an additive subgroup.  \n***\n*import Mathlib.RingTheory.Ideal.Basic*```lean\nType\n```"}
+{"ℤ": [[5, 61], [5, 62]], "hover_information": "```lean\nInt : Type\n```\n***\nThe type of integers. It is defined as an inductive type based on the\nnatural number type `Nat` featuring two constructors: \"a natural\nnumber is an integer\", and \"the negation of a successor of a natural\nnumber is an integer\". The former represents integers between `0`\n(inclusive) and `∞`, and the latter integers between `-∞` and `-1`\n(inclusive).\n\nThis type is special-cased by the compiler. The runtime has a special\nrepresentation for `Int` which stores \"small\" signed numbers directly,\nand larger numbers use an arbitrary precision \"bignum\" library\n(usually [GMP](https://gmplib.org/)). A \"small number\" is an integer\nthat can be encoded with 63 bits (31 bits on 32-bits architectures).\n\n***\n*import Init.Data.Int.Basic*"}
+{":": [[5, 64], [5, 76]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hI": [[5, 65], [5, 67]], "hover_information": "```lean\nhI : I ≠ 0\n```"}
+{"I": [[5, 70], [5, 71]], "hover_information": "```lean\nI : Ideal ℤ\n```"}
+{" ≠ ": [[5, 70], [5, 75]], "hover_information": "```lean\nProp\n```\n***\n`a ≠ b`, or `Ne a b` is defined as `¬ (a = b)` or `a = b → False`,\nand asserts that `a` and `b` are not equal.\n"}
+{"0": [[5, 74], [5, 75]], "hover_information": "```lean\n0 : Ideal ℤ\n```"}
+{"∃   , ": [[5, 79], [5, 93]], "hover_information": "```lean\nProp\n```\n***\nThe notation `∃ x < 2, p x` is shorthand for `∃ x, x < 2 ∧ p x`,\nand similarly for other binary operators.\n"}
+{"x": [[5, 81], [5, 82]], "hover_information": "```lean\nx : ℤ\n```"}
+{"∈": [[5, 83], [5, 86]], "hover_information": "Declare `∀ x ∈ y, ...` as syntax for `∀ x, x ∈ y → ...` and `∃ x ∈ y, ...` as syntax for\n`∃ x, x ∈ y ∧ ...` "}
+{"I": [[5, 85], [5, 86]], "hover_information": "```lean\nI : Ideal ℤ\n```"}
+{"x": [[5, 88], [5, 89]], "hover_information": "```lean\nx : ℤ\n```"}
+{" ≠ ": [[5, 88], [5, 93]], "hover_information": "```lean\nProp\n```\n***\n`a ≠ b`, or `Ne a b` is defined as `¬ (a = b)` or `a = b → False`,\nand asserts that `a` and `b` are not equal.\n"}
+{"0": [[5, 92], [5, 93]], "hover_information": "```lean\n0 : ℤ\n```"}

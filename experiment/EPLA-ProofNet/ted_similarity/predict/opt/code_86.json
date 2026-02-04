@@ -1,0 +1,34 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\nopen Filter Set\nopen scoped Topology Convex\n",
+        "formal_statement": "theorem tendsto_atTop_zero_of_deriv_tendsto_zero (f : ℝ → ℝ) (hf : ∀ x > 0, DifferentiableAt ℝ f x) (hf' : Tendsto (deriv f) atTop (𝓝 0)) : Tendsto (fun x => f (x + 1) - f x) atTop (𝓝 0) := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> : <SLOT>",
+        "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+        "children": [
+            {
+                "formal_content": "f",
+                "hover_information": "```lean\nf : ℝ → ℝ\n```",
+                "children": []
+            },
+            {
+                "formal_content": "<SLOT> → <SLOT>",
+                "hover_information": "```lean\nType\n```",
+                "children": [
+                    {
+                        "formal_content": "ℝ",
+                        "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "ℝ",
+                        "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                        "children": []
+                    }
+                ]
+            }
+        ]
+    }
+]

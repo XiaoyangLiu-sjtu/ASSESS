@@ -1,0 +1,16 @@
+{":": [[6, 25], [6, 34]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{":": [[6, 25], [6, 78]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"a": [[6, 26], [6, 27]], "hover_information": "```lean\na : ℤ\n```"}
+{"b": [[6, 28], [6, 29]], "hover_information": "```lean\nb : ℤ\n```"}
+{"ℤ": [[6, 32], [6, 33]], "hover_information": "```lean\nInt : Type\n```\n***\nThe type of integers. It is defined as an inductive type based on the\nnatural number type `Nat` featuring two constructors: \"a natural\nnumber is an integer\", and \"the negation of a successor of a natural\nnumber is an integer\". The former represents integers between `0`\n(inclusive) and `∞`, and the latter integers between `-∞` and `-1`\n(inclusive).\n\nThis type is special-cased by the compiler. The runtime has a special\nrepresentation for `Int` which stores \"small\" signed numbers directly,\nand larger numbers use an arbitrary precision \"bignum\" library\n(usually [GMP](https://gmplib.org/)). A \"small number\" is an integer\nthat can be encoded with 63 bits (31 bits on 32-bits architectures).\n\n***\n*import Init.Data.Int.Basic*"}
+{" : ": [[6, 37], [6, 60]], "hover_information": "```lean\nℤ√(-1)\n```\n***\nType ascription notation: `(0 : Int)` instructs Lean to process `0` as a value of type `Int`.\nAn empty type ascription `(e :)` elaborates `e` without the expected type.\nThis is occasionally useful when Lean's heuristics for filling arguments from the expected type\ndo not yield the right result.\n"}
+{" ∣ ": [[6, 37], [6, 70]], "hover_information": "```lean\nProp\n```\n***\nDivisibility. `a ∣ b` (typed as `\\|`) means that there is some `c` such that `b = a * c`. "}
+{" → ": [[6, 37], [6, 78]], "hover_information": "```lean\nProp\n```"}
+{"ofInt ": [[6, 38], [6, 45]], "hover_information": "```lean\nZsqrtd.ofInt {d : ℤ} (n : ℤ) : ℤ√d\n```\n***\nConvert an integer to a `ℤ√d` \n***\n*import Mathlib.NumberTheory.Zsqrtd.Basic*```lean\nℤ√(-1)\n```"}
+{"a": [[6, 44], [6, 45]], "hover_information": "```lean\na : ℤ\n```"}
+{"GaussianInt": [[6, 48], [6, 59]], "hover_information": "```lean\nGaussianInt : Type\n```\n***\nThe Gaussian integers, defined as `ℤ√(-1)`. \n***\n*import Mathlib.NumberTheory.Zsqrtd.GaussianInt*"}
+{"ofInt ": [[6, 63], [6, 70]], "hover_information": "```lean\nZsqrtd.ofInt {d : ℤ} (n : ℤ) : ℤ√d\n```\n***\nConvert an integer to a `ℤ√d` \n***\n*import Mathlib.NumberTheory.Zsqrtd.Basic*```lean\nℤ√(-1)\n```"}
+{"b": [[6, 69], [6, 70]], "hover_information": "```lean\nb : ℤ\n```"}
+{"a": [[6, 73], [6, 74]], "hover_information": "```lean\na : ℤ\n```"}
+{" ∣ ": [[6, 73], [6, 78]], "hover_information": "```lean\nProp\n```\n***\nDivisibility. `a ∣ b` (typed as `\\|`) means that there is some `c` such that `b = a * c`. "}
+{"b": [[6, 77], [6, 78]], "hover_information": "```lean\nb : ℤ\n```"}

@@ -1,0 +1,90 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\n\n",
+        "formal_statement": "theorem isUnit_one_add_of_isNilpotent (x : R) [Ring R] (hx : IsNilpotent x) : IsUnit (1 + x) := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> <SLOT> <SLOT> : <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "x",
+                        "hover_information": "```lean\nx : R\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "R",
+                        "hover_information": "```lean\nR : Type u_1\n```",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "Ring <SLOT>",
+                        "hover_information": "```lean\nRing.{u} (R : Type u) : Type u\n```\n***\nA `Ring` is a `Semiring` with negation making it an additive group. \n***\n*import Mathlib.Algebra.Ring.Defs*```lean\nType u_1\n```",
+                        "children": [
+                            {
+                                "formal_content": "R",
+                                "hover_information": "```lean\nR : Type u_1\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hx",
+                        "hover_information": "```lean\nhx : IsNilpotent x\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "IsNilpotent <SLOT>",
+                        "hover_information": "```lean\nIsNilpotent.{u_1} {R : Type u_1} [Zero R] [Pow R ℕ] (x : R) : Prop\n```\n***\nAn element is said to be nilpotent if some natural-number-power of it equals zero.\n\nNote that we require only the bare minimum assumptions for the definition to make sense. Even\n`MonoidWithZero` is too strong since nilpotency is important in the study of rings that are only\npower-associative. \n***\n*import Mathlib.RingTheory.Nilpotent.Defs*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "x",
+                                "hover_information": "```lean\nx : R\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "IsUnit <SLOT>",
+                "hover_information": "```lean\nIsUnit.{u_1} {M : Type u_1} [Monoid M] (a : M) : Prop\n```\n***\nAn element `a : M` of a `Monoid` is a unit if it has a two-sided inverse.\nThe actual definition says that `a` is equal to some `u : Mˣ`, where\n`Mˣ` is a bundled version of `IsUnit`. \n***\n*import Mathlib.Algebra.Group.Units*```lean\nProp\n```",
+                "children": [
+                    {
+                        "formal_content": "<SLOT> + <SLOT>",
+                        "hover_information": "```lean\nR\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                        "children": [
+                            {
+                                "formal_content": "1",
+                                "hover_information": "```lean\n1 : R\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "x",
+                                "hover_information": "```lean\nx : R\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

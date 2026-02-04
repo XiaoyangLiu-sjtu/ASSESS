@@ -1,0 +1,12 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\n\nopen Fintype Subgroup Set Polynomial Ideal\nopen scoped BigOperators\n\n",
+        "formal_statement": "noncomputable def exercise_1_6_11 {A B : Type*} [Group A] [Group B] : A × B ≃* B × A := by sorry"
+    },
+    {
+        "formal_content": "exercise_1_6_11",
+        "hover_information": "```lean\nexercise_1_6_11.{u_2, u_1} {A : Type u_1} {B : Type u_2} [Group A] [Group B] : A × B ≃* B × A\n```",
+        "children": []
+    }
+]

@@ -1,0 +1,67 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\nimport Aesop\n\nset_option maxHeartbeats 0\n\nopen BigOperators Real Nat Topology Rat\n\n",
+        "formal_statement": "theorem test_problem : (24 * 116 : ℤ) ≡ 1 [ZMOD 11^2] := by sorry"
+    },
+    {
+        "formal_content": ": <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "<SLOT> ≡ <SLOT> [ZMOD <SLOT>]",
+                "hover_information": "```lean\nProp\n```\n***\n`a ≡ b [ZMOD n]` when `a % n = b % n`. ",
+                "children": [
+                    {
+                        "formal_content": "<SLOT> : <SLOT>",
+                        "hover_information": "```lean\nℤ\n```\n***\nType ascription notation: `(0 : Int)` instructs Lean to process `0` as a value of type `Int`.\nAn empty type ascription `(e :)` elaborates `e` without the expected type.\nThis is occasionally useful when Lean's heuristics for filling arguments from the expected type\ndo not yield the right result.\n",
+                        "children": [
+                            {
+                                "formal_content": "<SLOT> * <SLOT>",
+                                "hover_information": "```lean\nℤ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                "children": [
+                                    {
+                                        "formal_content": "24",
+                                        "hover_information": "```lean\n24 : ℤ\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "116",
+                                        "hover_information": "```lean\n116 : ℤ\n```",
+                                        "children": []
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "ℤ",
+                                "hover_information": "```lean\nInt : Type\n```\n***\nThe type of integers. It is defined as an inductive type based on the\nnatural number type `Nat` featuring two constructors: \"a natural\nnumber is an integer\", and \"the negation of a successor of a natural\nnumber is an integer\". The former represents integers between `0`\n(inclusive) and `∞`, and the latter integers between `-∞` and `-1`\n(inclusive).\n\nThis type is special-cased by the compiler. The runtime has a special\nrepresentation for `Int` which stores \"small\" signed numbers directly,\nand larger numbers use an arbitrary precision \"bignum\" library\n(usually [GMP](https://gmplib.org/)). A \"small number\" is an integer\nthat can be encoded with 63 bits (31 bits on 32-bits architectures).\n\n***\n*import Init.Data.Int.Basic*",
+                                "children": []
+                            }
+                        ]
+                    },
+                    {
+                        "formal_content": "1",
+                        "hover_information": "```lean\n1 : ℤ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT>^<SLOT>",
+                        "hover_information": "```lean\nℤ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. ",
+                        "children": [
+                            {
+                                "formal_content": "11",
+                                "hover_information": "```lean\n11 : ℤ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "2",
+                                "hover_information": "```lean\n2 : ℕ\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

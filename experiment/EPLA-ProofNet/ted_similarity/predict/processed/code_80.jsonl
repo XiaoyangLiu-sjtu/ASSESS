@@ -1,0 +1,23 @@
+{"{:}": [[4, 50], [4, 61]], "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n"}
+{":": [[4, 50], [4, 144]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"f": [[4, 51], [4, 52]], "hover_information": "```lean\nf : ℝ → ℝ\n```"}
+{"ℝ": [[4, 55], [4, 56]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{" → ": [[4, 55], [4, 60]], "hover_information": "```lean\nType\n```"}
+{"ℝ": [[4, 59], [4, 60]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{"{:}": [[4, 62], [4, 73]], "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n"}
+{"E": [[4, 63], [4, 64]], "hover_information": "```lean\nE : Set ℝ\n```"}
+{"Set ": [[4, 67], [4, 72]], "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType\n```"}
+{"ℝ": [[4, 71], [4, 72]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{":": [[4, 74], [4, 104]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hf": [[4, 75], [4, 77]], "hover_information": "```lean\nhf : UniformContinuousOn f E\n```"}
+{"UniformContinuousOn  ": [[4, 80], [4, 103]], "hover_information": "```lean\nUniformContinuousOn.{ua, ub} {α : Type ua} {β : Type ub} [UniformSpace α] [UniformSpace β] (f : α → β) (s : Set α) :\n  Prop\n```\n***\nA function `f : α → β` is *uniformly continuous* on `s : Set α` if `(f x, f y)` tends to\nthe diagonal as `(x, y)` tends to the diagonal while remaining in `s ×ˢ s`.\nIn other words, if `x` is sufficiently close to `y`, then `f x` is close to\n`f y` no matter where `x` and `y` are located in `s`. \n***\n*import Mathlib.Topology.UniformSpace.Basic*```lean\nProp\n```"}
+{"f": [[4, 100], [4, 101]], "hover_information": "```lean\nf : ℝ → ℝ\n```"}
+{"E": [[4, 102], [4, 103]], "hover_information": "```lean\nE : Set ℝ\n```"}
+{":": [[4, 105], [4, 123]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hE": [[4, 106], [4, 108]], "hover_information": "```lean\nhE : Bornology.IsBounded E\n```"}
+{"IsBounded ": [[4, 111], [4, 122]], "hover_information": "```lean\nBornology.IsBounded.{u_2} {α : Type u_2} [Bornology α] (s : Set α) : Prop\n```\n***\n`IsBounded` is the predicate that `s` is bounded relative to the ambient bornology on `α`. \n***\n*import Mathlib.Topology.Bornology.Basic*```lean\nProp\n```"}
+{"E": [[4, 121], [4, 122]], "hover_information": "```lean\nE : Set ℝ\n```"}
+{"IsBounded ": [[4, 126], [4, 144]], "hover_information": "```lean\nBornology.IsBounded.{u_2} {α : Type u_2} [Bornology α] (s : Set α) : Prop\n```\n***\n`IsBounded` is the predicate that `s` is bounded relative to the ambient bornology on `α`. \n***\n*import Mathlib.Topology.Bornology.Basic*```lean\nProp\n```"}
+{"f": [[4, 137], [4, 138]], "hover_information": "```lean\nf : ℝ → ℝ\n```"}
+{" '' ": [[4, 137], [4, 143]], "hover_information": "```lean\nSet ℝ\n```\n***\n`f '' s` denotes the image of `s : Set α` under the function `f : α → β`. "}
+{"E": [[4, 142], [4, 143]], "hover_information": "```lean\nE : Set ℝ\n```"}

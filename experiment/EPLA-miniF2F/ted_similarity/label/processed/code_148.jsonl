@@ -1,0 +1,76 @@
+{":": [[8, 22], [8, 35]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{":": [[8, 22], [8, 190]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"a": [[8, 23], [8, 24]], "hover_information": "```lean\na : ℝ\n```"}
+{"b": [[8, 25], [8, 26]], "hover_information": "```lean\nb : ℝ\n```"}
+{"x": [[8, 27], [8, 28]], "hover_information": "```lean\nx : ℝ\n```"}
+{"y": [[8, 29], [8, 30]], "hover_information": "```lean\ny : ℝ\n```"}
+{"ℝ": [[8, 33], [8, 34]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{":": [[8, 36], [8, 60]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"h₀": [[8, 37], [8, 39]], "hover_information": "```lean\nh₀ : a * x + b * y = 3\n```"}
+{"a": [[8, 42], [8, 43]], "hover_information": "```lean\na : ℝ\n```"}
+{" * ": [[8, 42], [8, 47]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[8, 42], [8, 55]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" = ": [[8, 42], [8, 59]], "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n"}
+{"x": [[8, 46], [8, 47]], "hover_information": "```lean\nx : ℝ\n```"}
+{"b": [[8, 50], [8, 51]], "hover_information": "```lean\nb : ℝ\n```"}
+{" * ": [[8, 50], [8, 55]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"y": [[8, 54], [8, 55]], "hover_information": "```lean\ny : ℝ\n```"}
+{"3": [[8, 58], [8, 59]], "hover_information": "```lean\n3 : ℝ\n```"}
+{":": [[8, 61], [8, 93]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"h₁": [[8, 62], [8, 64]], "hover_information": "```lean\nh₁ : a * x ^ 2 + b * y ^ 2 = 7\n```"}
+{"a": [[8, 67], [8, 68]], "hover_information": "```lean\na : ℝ\n```"}
+{" * ": [[8, 67], [8, 76]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[8, 67], [8, 88]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" = ": [[8, 67], [8, 92]], "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n"}
+{"x": [[8, 71], [8, 72]], "hover_information": "```lean\nx : ℝ\n```"}
+{" ^ ": [[8, 71], [8, 76]], "hover_information": "```lean\nℝ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{"2": [[8, 75], [8, 76]], "hover_information": "```lean\n2 : ℕ\n```"}
+{"b": [[8, 79], [8, 80]], "hover_information": "```lean\nb : ℝ\n```"}
+{" * ": [[8, 79], [8, 88]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"y": [[8, 83], [8, 84]], "hover_information": "```lean\ny : ℝ\n```"}
+{" ^ ": [[8, 83], [8, 88]], "hover_information": "```lean\nℝ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{"2": [[8, 87], [8, 88]], "hover_information": "```lean\n2 : ℕ\n```"}
+{"7": [[8, 91], [8, 92]], "hover_information": "```lean\n7 : ℝ\n```"}
+{":": [[8, 94], [8, 127]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"h₂": [[8, 95], [8, 97]], "hover_information": "```lean\nh₂ : a * x ^ 3 + b * y ^ 3 = 16\n```"}
+{"a": [[8, 100], [8, 101]], "hover_information": "```lean\na : ℝ\n```"}
+{" * ": [[8, 100], [8, 109]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[8, 100], [8, 121]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" = ": [[8, 100], [8, 126]], "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n"}
+{"x": [[8, 104], [8, 105]], "hover_information": "```lean\nx : ℝ\n```"}
+{" ^ ": [[8, 104], [8, 109]], "hover_information": "```lean\nℝ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{"3": [[8, 108], [8, 109]], "hover_information": "```lean\n3 : ℕ\n```"}
+{"b": [[8, 112], [8, 113]], "hover_information": "```lean\nb : ℝ\n```"}
+{" * ": [[8, 112], [8, 121]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"y": [[8, 116], [8, 117]], "hover_information": "```lean\ny : ℝ\n```"}
+{" ^ ": [[8, 116], [8, 121]], "hover_information": "```lean\nℝ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{"3": [[8, 120], [8, 121]], "hover_information": "```lean\n3 : ℕ\n```"}
+{"16": [[8, 124], [8, 126]], "hover_information": "```lean\n16 : ℝ\n```"}
+{":": [[8, 128], [8, 161]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"h₃": [[8, 129], [8, 131]], "hover_information": "```lean\nh₃ : a * x ^ 4 + b * y ^ 4 = 42\n```"}
+{"a": [[8, 134], [8, 135]], "hover_information": "```lean\na : ℝ\n```"}
+{" * ": [[8, 134], [8, 143]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[8, 134], [8, 155]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" = ": [[8, 134], [8, 160]], "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n"}
+{"x": [[8, 138], [8, 139]], "hover_information": "```lean\nx : ℝ\n```"}
+{" ^ ": [[8, 138], [8, 143]], "hover_information": "```lean\nℝ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{"4": [[8, 142], [8, 143]], "hover_information": "```lean\n4 : ℕ\n```"}
+{"b": [[8, 146], [8, 147]], "hover_information": "```lean\nb : ℝ\n```"}
+{" * ": [[8, 146], [8, 155]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"y": [[8, 150], [8, 151]], "hover_information": "```lean\ny : ℝ\n```"}
+{" ^ ": [[8, 150], [8, 155]], "hover_information": "```lean\nℝ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{"4": [[8, 154], [8, 155]], "hover_information": "```lean\n4 : ℕ\n```"}
+{"42": [[8, 158], [8, 160]], "hover_information": "```lean\n42 : ℝ\n```"}
+{"a": [[8, 164], [8, 165]], "hover_information": "```lean\na : ℝ\n```"}
+{" * ": [[8, 164], [8, 173]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[8, 164], [8, 185]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" = ": [[8, 164], [8, 190]], "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n"}
+{"x": [[8, 168], [8, 169]], "hover_information": "```lean\nx : ℝ\n```"}
+{" ^ ": [[8, 168], [8, 173]], "hover_information": "```lean\nℝ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{"5": [[8, 172], [8, 173]], "hover_information": "```lean\n5 : ℕ\n```"}
+{"b": [[8, 176], [8, 177]], "hover_information": "```lean\nb : ℝ\n```"}
+{" * ": [[8, 176], [8, 185]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"y": [[8, 180], [8, 181]], "hover_information": "```lean\ny : ℝ\n```"}
+{" ^ ": [[8, 180], [8, 185]], "hover_information": "```lean\nℝ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{"5": [[8, 184], [8, 185]], "hover_information": "```lean\n5 : ℕ\n```"}
+{"20": [[8, 188], [8, 190]], "hover_information": "```lean\n20 : ℝ\n```"}

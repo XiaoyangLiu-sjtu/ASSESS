@@ -1,0 +1,89 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib",
+        "formal_statement": "theorem my_favorite_theorem : IsMinOn (fun x => x^2 - 14*x + 3) (Set.univ) 7 := by sorry"
+    },
+    {
+        "formal_content": ": <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "IsMinOn <SLOT> <SLOT> <SLOT>",
+                "hover_information": "```lean\nIsMinOn.{u, v} {α : Type u} {β : Type v} [Preorder β] (f : α → β) (s : Set α) (a : α) : Prop\n```\n***\n`IsMinOn f s a` means that `f a ≤ f x` for all `x ∈ s`. Note that we do not assume `a ∈ s`. \n***\n*import Mathlib.Order.Filter.Extr*```lean\nProp\n```",
+                "children": [
+                    {
+                        "formal_content": "fun <SLOT> => <SLOT>",
+                        "hover_information": "```lean\nℕ → ℕ\n```",
+                        "children": [
+                            {
+                                "formal_content": "x",
+                                "hover_information": "```lean\nx : ℕ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "<SLOT> + <SLOT>",
+                                "hover_information": "```lean\nℕ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                "children": [
+                                    {
+                                        "formal_content": "<SLOT> - <SLOT>",
+                                        "hover_information": "```lean\nℕ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. ",
+                                        "children": [
+                                            {
+                                                "formal_content": "<SLOT>^<SLOT>",
+                                                "hover_information": "```lean\nℕ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. ",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "x",
+                                                        "hover_information": "```lean\nx : ℕ\n```",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "2",
+                                                        "hover_information": "```lean\n2 : ℕ\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "formal_content": "<SLOT>*<SLOT>",
+                                                "hover_information": "```lean\nℕ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "14",
+                                                        "hover_information": "```lean\n14 : ℕ\n```",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "x",
+                                                        "hover_information": "```lean\nx : ℕ\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "3",
+                                        "hover_information": "```lean\n3 : ℕ\n```",
+                                        "children": []
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "formal_content": "Set.univ",
+                        "hover_information": "```lean\nSet.univ.{u_1} {α : Type u_1} : Set α\n```\n***\nThe universal set on a type `α` is the set containing all elements of `α`.\n\nThis is conceptually the \"same as\" `α` (in set theory, it is actually the same), but type theory\nmakes the distinction that `α` is a type while `Set.univ` is a term of type `Set α`. `Set.univ` can\nitself be coerced to a type `↥Set.univ` which is in bijection with (but distinct from) `α`. \n***\n*import Mathlib.Init.Set*",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "7",
+                        "hover_information": "```lean\n7 : ℕ\n```",
+                        "children": []
+                    }
+                ]
+            }
+        ]
+    }
+]

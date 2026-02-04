@@ -1,0 +1,56 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib.Tactic\nimport Mathlib.Data.Nat.ModEq\n",
+        "formal_statement": "theorem my_favorite_theorem : 121 * 122 * 123 ≡ 2 [MOD 4] := by sorry"
+    },
+    {
+        "formal_content": ": <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "<SLOT> ≡ <SLOT> [MOD <SLOT>]",
+                "hover_information": "```lean\nProp\n```\n***\nModular equality. `n.ModEq a b`, or `a ≡ b [MOD n]`, means that `a - b` is a multiple of `n`. ",
+                "children": [
+                    {
+                        "formal_content": "<SLOT> * <SLOT>",
+                        "hover_information": "```lean\nℕ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                        "children": [
+                            {
+                                "formal_content": "<SLOT> * <SLOT>",
+                                "hover_information": "```lean\nℕ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                "children": [
+                                    {
+                                        "formal_content": "121",
+                                        "hover_information": "```lean\n121 : ℕ\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "122",
+                                        "hover_information": "```lean\n122 : ℕ\n```",
+                                        "children": []
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "123",
+                                "hover_information": "```lean\n123 : ℕ\n```",
+                                "children": []
+                            }
+                        ]
+                    },
+                    {
+                        "formal_content": "2",
+                        "hover_information": "```lean\n2 : ℕ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "4",
+                        "hover_information": "```lean\n4 : ℕ\n```",
+                        "children": []
+                    }
+                ]
+            }
+        ]
+    }
+]

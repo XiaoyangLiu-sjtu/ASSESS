@@ -1,0 +1,20 @@
+{":": [[4, 37], [4, 44]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{":": [[4, 37], [4, 87]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"z": [[4, 38], [4, 39]], "hover_information": "```lean\nz : ℂ\n```"}
+{"ℂ": [[4, 42], [4, 43]], "hover_information": "```lean\nComplex : Type\n```\n***\nComplex numbers consist of two `Real`s: a real part `re` and an imaginary part `im`. \n***\n*import Mathlib.Data.Complex.Basic*"}
+{"¬": [[4, 47], [4, 55]], "hover_information": "```lean\nProp\n```\n***\n`Not p`, or `¬p`, is the negation of `p`. It is defined to be `p → False`,\nso if your goal is `¬p` you can use `intro h` to turn the goal into\n`h : p ⊢ False`, and if you have `hn : ¬p` and `h : p` then `hn h : False`\nand `(hn h).elim` will prove anything.\nFor more information: [Propositional Logic](https://lean-lang.org/theorem_proving_in_lean4/propositions_and_proofs.html#propositional-logic)\n"}
+{" → ": [[4, 47], [4, 87]], "hover_information": "```lean\nProp\n```"}
+{"‖‖": [[4, 48], [4, 51]], "hover_information": "```lean\nℝ\n```\n***\nthe `ℝ`-valued norm function. "}
+{" < ": [[4, 48], [4, 55]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{"z": [[4, 49], [4, 50]], "hover_information": "```lean\nz : ℂ\n```"}
+{"1": [[4, 54], [4, 55]], "hover_information": "```lean\n1 : ℝ\n```"}
+{"¬": [[4, 58], [4, 87]], "hover_information": "```lean\nProp\n```\n***\n`Not p`, or `¬p`, is the negation of `p`. It is defined to be `p → False`,\nso if your goal is `¬p` you can use `intro h` to turn the goal into\n`h : p ⊢ False`, and if you have `hn : ¬p` and `h : p` then `hn h : False`\nand `(hn h).elim` will prove anything.\nFor more information: [Propositional Logic](https://lean-lang.org/theorem_proving_in_lean4/propositions_and_proofs.html#propositional-logic)\n"}
+{"Summable ": [[4, 59], [4, 87]], "hover_information": "```lean\nSummable.{u_2, u_1} {α : Type u_1} {β : Type u_2} [AddCommMonoid α] [TopologicalSpace α] (f : β → α) : Prop\n```\n***\n`Summable f` means that `f` has some (infinite) sum. Use `tsum` to get the value.\n***\n*import Mathlib.Topology.Algebra.InfiniteSum.Defs*```lean\nProp\n```"}
+{"fun  => ": [[4, 68], [4, 87]], "hover_information": "```lean\nℂ → ℂ\n```"}
+{"n": [[4, 72], [4, 73]], "hover_information": "```lean\nn : ℂ\n```"}
+{"↑": [[4, 77], [4, 79]], "hover_information": "```lean\nn : ℂ\n```\n***\n`↑x` represents a coercion, which converts `x` of type `α` to type `β`, using\ntypeclasses to resolve a suitable conversion function. You can often leave the\n`↑` off entirely, since coercion is triggered implicitly whenever there is a\ntype error, but in ambiguous cases it can be useful to use `↑` to disambiguate\nbetween e.g. `↑x + ↑y` and `↑(x + y)`.\n"}
+{" * ": [[4, 77], [4, 87]], "hover_information": "```lean\nℂ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"n": [[4, 78], [4, 79]], "hover_information": "```lean\nn : ℂ\n```"}
+{"z": [[4, 82], [4, 83]], "hover_information": "```lean\nz : ℂ\n```"}
+{" ^ ": [[4, 82], [4, 87]], "hover_information": "```lean\nℂ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{"n": [[4, 86], [4, 87]], "hover_information": "```lean\nn : ℂ\n```"}

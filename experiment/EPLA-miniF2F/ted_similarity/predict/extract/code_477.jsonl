@@ -1,0 +1,213 @@
+{"character": "t", "row": 2, "column": 1}
+{"character": "h", "row": 2, "column": 2}
+{"character": "e", "row": 2, "column": 3}
+{"character": "o", "row": 2, "column": 4}
+{"character": "r", "row": 2, "column": 5}
+{"character": "e", "row": 2, "column": 6}
+{"character": "m", "row": 2, "column": 7}
+{"character": " ", "row": 2, "column": 8}
+{"character": "m", "row": 2, "column": 9, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : let morning_mean := 84;\nsorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "y", "row": 2, "column": 10, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : let morning_mean := 84;\nsorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "_", "row": 2, "column": 11, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : let morning_mean := 84;\nsorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "f", "row": 2, "column": 12, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : let morning_mean := 84;\nsorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "a", "row": 2, "column": 13, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : let morning_mean := 84;\nsorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "v", "row": 2, "column": 14, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : let morning_mean := 84;\nsorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "o", "row": 2, "column": 15, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : let morning_mean := 84;\nsorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "r", "row": 2, "column": 16, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : let morning_mean := 84;\nsorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "i", "row": 2, "column": 17, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : let morning_mean := 84;\nsorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "t", "row": 2, "column": 18, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : let morning_mean := 84;\nsorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "e", "row": 2, "column": 19, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : let morning_mean := 84;\nsorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "_", "row": 2, "column": 20, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : let morning_mean := 84;\nsorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "t", "row": 2, "column": 21, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : let morning_mean := 84;\nsorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "h", "row": 2, "column": 22, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : let morning_mean := 84;\nsorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "e", "row": 2, "column": 23, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : let morning_mean := 84;\nsorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "o", "row": 2, "column": 24, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : let morning_mean := 84;\nsorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "r", "row": 2, "column": 25, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : let morning_mean := 84;\nsorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "e", "row": 2, "column": 26, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : let morning_mean := 84;\nsorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "m", "row": 2, "column": 27, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : let morning_mean := 84;\nsorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": " ", "row": 2, "column": 28}
+{"character": ":", "row": 2, "column": 29, "range": {"start": {"line": 2, "character": 28}, "end": {"line": 2, "character": 52}}, "contents": {"value": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ", "kind": "markdown"}}
+{"character": " ", "row": 2, "column": 30}
+{"character": "l", "row": 2, "column": 31, "range": {"start": {"line": 2, "character": 30}, "end": {"line": 2, "character": 52}}, "contents": {"value": "```lean\nSort u_1\n```\n***\n`let` is used to declare a local definition. Example:\n```\nlet x := 1\nlet y := x + 1\nx + y\n```\nSince functions are first class citizens in Lean, you can use `let` to declare\nlocal functions too.\n```\nlet double := fun x => 2*x\ndouble (double 3)\n```\nFor recursive definitions, you should use `let rec`.\nYou can also perform pattern matching using `let`. For example,\nassume `p` has type `Nat × Nat`, then you can write\n```\nlet (x, y) := p\nx + y\n```\n", "kind": "markdown"}}
+{"character": "e", "row": 2, "column": 32, "range": {"start": {"line": 2, "character": 30}, "end": {"line": 2, "character": 52}}, "contents": {"value": "```lean\nSort u_1\n```\n***\n`let` is used to declare a local definition. Example:\n```\nlet x := 1\nlet y := x + 1\nx + y\n```\nSince functions are first class citizens in Lean, you can use `let` to declare\nlocal functions too.\n```\nlet double := fun x => 2*x\ndouble (double 3)\n```\nFor recursive definitions, you should use `let rec`.\nYou can also perform pattern matching using `let`. For example,\nassume `p` has type `Nat × Nat`, then you can write\n```\nlet (x, y) := p\nx + y\n```\n", "kind": "markdown"}}
+{"character": "t", "row": 2, "column": 33, "range": {"start": {"line": 2, "character": 30}, "end": {"line": 2, "character": 52}}, "contents": {"value": "```lean\nSort u_1\n```\n***\n`let` is used to declare a local definition. Example:\n```\nlet x := 1\nlet y := x + 1\nx + y\n```\nSince functions are first class citizens in Lean, you can use `let` to declare\nlocal functions too.\n```\nlet double := fun x => 2*x\ndouble (double 3)\n```\nFor recursive definitions, you should use `let rec`.\nYou can also perform pattern matching using `let`. For example,\nassume `p` has type `Nat × Nat`, then you can write\n```\nlet (x, y) := p\nx + y\n```\n", "kind": "markdown"}}
+{"character": " ", "row": 2, "column": 34, "range": {"start": {"line": 2, "character": 30}, "end": {"line": 2, "character": 52}}, "contents": {"value": "```lean\nSort u_1\n```\n***\n`let` is used to declare a local definition. Example:\n```\nlet x := 1\nlet y := x + 1\nx + y\n```\nSince functions are first class citizens in Lean, you can use `let` to declare\nlocal functions too.\n```\nlet double := fun x => 2*x\ndouble (double 3)\n```\nFor recursive definitions, you should use `let rec`.\nYou can also perform pattern matching using `let`. For example,\nassume `p` has type `Nat × Nat`, then you can write\n```\nlet (x, y) := p\nx + y\n```\n", "kind": "markdown"}}
+{"character": "m", "row": 2, "column": 35, "range": {"start": {"line": 2, "character": 34}, "end": {"line": 2, "character": 46}}, "contents": {"value": "```lean\nmorning_mean : ℕ\n```", "kind": "markdown"}}
+{"character": "o", "row": 2, "column": 36, "range": {"start": {"line": 2, "character": 34}, "end": {"line": 2, "character": 46}}, "contents": {"value": "```lean\nmorning_mean : ℕ\n```", "kind": "markdown"}}
+{"character": "r", "row": 2, "column": 37, "range": {"start": {"line": 2, "character": 34}, "end": {"line": 2, "character": 46}}, "contents": {"value": "```lean\nmorning_mean : ℕ\n```", "kind": "markdown"}}
+{"character": "n", "row": 2, "column": 38, "range": {"start": {"line": 2, "character": 34}, "end": {"line": 2, "character": 46}}, "contents": {"value": "```lean\nmorning_mean : ℕ\n```", "kind": "markdown"}}
+{"character": "i", "row": 2, "column": 39, "range": {"start": {"line": 2, "character": 34}, "end": {"line": 2, "character": 46}}, "contents": {"value": "```lean\nmorning_mean : ℕ\n```", "kind": "markdown"}}
+{"character": "n", "row": 2, "column": 40, "range": {"start": {"line": 2, "character": 34}, "end": {"line": 2, "character": 46}}, "contents": {"value": "```lean\nmorning_mean : ℕ\n```", "kind": "markdown"}}
+{"character": "g", "row": 2, "column": 41, "range": {"start": {"line": 2, "character": 34}, "end": {"line": 2, "character": 46}}, "contents": {"value": "```lean\nmorning_mean : ℕ\n```", "kind": "markdown"}}
+{"character": "_", "row": 2, "column": 42, "range": {"start": {"line": 2, "character": 34}, "end": {"line": 2, "character": 46}}, "contents": {"value": "```lean\nmorning_mean : ℕ\n```", "kind": "markdown"}}
+{"character": "m", "row": 2, "column": 43, "range": {"start": {"line": 2, "character": 34}, "end": {"line": 2, "character": 46}}, "contents": {"value": "```lean\nmorning_mean : ℕ\n```", "kind": "markdown"}}
+{"character": "e", "row": 2, "column": 44, "range": {"start": {"line": 2, "character": 34}, "end": {"line": 2, "character": 46}}, "contents": {"value": "```lean\nmorning_mean : ℕ\n```", "kind": "markdown"}}
+{"character": "a", "row": 2, "column": 45, "range": {"start": {"line": 2, "character": 34}, "end": {"line": 2, "character": 46}}, "contents": {"value": "```lean\nmorning_mean : ℕ\n```", "kind": "markdown"}}
+{"character": "n", "row": 2, "column": 46, "range": {"start": {"line": 2, "character": 34}, "end": {"line": 2, "character": 46}}, "contents": {"value": "```lean\nmorning_mean : ℕ\n```", "kind": "markdown"}}
+{"character": " ", "row": 2, "column": 47, "range": {"start": {"line": 2, "character": 30}, "end": {"line": 2, "character": 52}}, "contents": {"value": "```lean\nSort u_1\n```\n***\n`let` is used to declare a local definition. Example:\n```\nlet x := 1\nlet y := x + 1\nx + y\n```\nSince functions are first class citizens in Lean, you can use `let` to declare\nlocal functions too.\n```\nlet double := fun x => 2*x\ndouble (double 3)\n```\nFor recursive definitions, you should use `let rec`.\nYou can also perform pattern matching using `let`. For example,\nassume `p` has type `Nat × Nat`, then you can write\n```\nlet (x, y) := p\nx + y\n```\n", "kind": "markdown"}}
+{"character": ":", "row": 2, "column": 48, "range": {"start": {"line": 2, "character": 34}, "end": {"line": 2, "character": 52}}, "contents": {"value": "`letDecl` matches the body of a let declaration `let f x1 x2 := e`,\n`let pat := e` (where `pat` is an arbitrary term) or `let f | pat1 => e1 | pat2 => e2 ...`\n(a pattern matching declaration), except for the `let` keyword itself.\n`let rec` declarations are not handled here. ", "kind": "markdown"}}
+{"character": "=", "row": 2, "column": 49, "range": {"start": {"line": 2, "character": 34}, "end": {"line": 2, "character": 52}}, "contents": {"value": "`letDecl` matches the body of a let declaration `let f x1 x2 := e`,\n`let pat := e` (where `pat` is an arbitrary term) or `let f | pat1 => e1 | pat2 => e2 ...`\n(a pattern matching declaration), except for the `let` keyword itself.\n`let rec` declarations are not handled here. ", "kind": "markdown"}}
+{"character": " ", "row": 2, "column": 50, "range": {"start": {"line": 2, "character": 30}, "end": {"line": 2, "character": 52}}, "contents": {"value": "```lean\nSort u_1\n```\n***\n`let` is used to declare a local definition. Example:\n```\nlet x := 1\nlet y := x + 1\nx + y\n```\nSince functions are first class citizens in Lean, you can use `let` to declare\nlocal functions too.\n```\nlet double := fun x => 2*x\ndouble (double 3)\n```\nFor recursive definitions, you should use `let rec`.\nYou can also perform pattern matching using `let`. For example,\nassume `p` has type `Nat × Nat`, then you can write\n```\nlet (x, y) := p\nx + y\n```\n", "kind": "markdown"}}
+{"character": "8", "row": 2, "column": 51, "range": {"start": {"line": 2, "character": 50}, "end": {"line": 2, "character": 52}}, "contents": {"value": "```lean\n84 : ℕ\n```", "kind": "markdown"}}
+{"character": "4", "row": 2, "column": 52, "range": {"start": {"line": 2, "character": 50}, "end": {"line": 2, "character": 52}}, "contents": {"value": "```lean\n84 : ℕ\n```", "kind": "markdown"}}
+{"character": " ", "row": 2, "column": 53}
+{"character": "l", "row": 2, "column": 54}
+{"character": "e", "row": 2, "column": 55}
+{"character": "t", "row": 2, "column": 56}
+{"character": " ", "row": 2, "column": 57}
+{"character": "a", "row": 2, "column": 58}
+{"character": "f", "row": 2, "column": 59}
+{"character": "t", "row": 2, "column": 60}
+{"character": "e", "row": 2, "column": 61}
+{"character": "r", "row": 2, "column": 62}
+{"character": "n", "row": 2, "column": 63}
+{"character": "o", "row": 2, "column": 64}
+{"character": "o", "row": 2, "column": 65}
+{"character": "n", "row": 2, "column": 66}
+{"character": "_", "row": 2, "column": 67}
+{"character": "m", "row": 2, "column": 68}
+{"character": "e", "row": 2, "column": 69}
+{"character": "a", "row": 2, "column": 70}
+{"character": "n", "row": 2, "column": 71}
+{"character": " ", "row": 2, "column": 72}
+{"character": ":", "row": 2, "column": 73}
+{"character": "=", "row": 2, "column": 74}
+{"character": " ", "row": 2, "column": 75}
+{"character": "7", "row": 2, "column": 76}
+{"character": "0", "row": 2, "column": 77}
+{"character": " ", "row": 2, "column": 78}
+{"character": "l", "row": 2, "column": 79}
+{"character": "e", "row": 2, "column": 80}
+{"character": "t", "row": 2, "column": 81}
+{"character": " ", "row": 2, "column": 82}
+{"character": "r", "row": 2, "column": 83}
+{"character": "a", "row": 2, "column": 84}
+{"character": "t", "row": 2, "column": 85}
+{"character": "i", "row": 2, "column": 86}
+{"character": "o", "row": 2, "column": 87}
+{"character": "_", "row": 2, "column": 88}
+{"character": "m", "row": 2, "column": 89}
+{"character": "o", "row": 2, "column": 90}
+{"character": "r", "row": 2, "column": 91}
+{"character": "n", "row": 2, "column": 92}
+{"character": "i", "row": 2, "column": 93}
+{"character": "n", "row": 2, "column": 94}
+{"character": "g", "row": 2, "column": 95}
+{"character": "_", "row": 2, "column": 96}
+{"character": "t", "row": 2, "column": 97}
+{"character": "o", "row": 2, "column": 98}
+{"character": "_", "row": 2, "column": 99}
+{"character": "a", "row": 2, "column": 100}
+{"character": "f", "row": 2, "column": 101}
+{"character": "t", "row": 2, "column": 102}
+{"character": "e", "row": 2, "column": 103}
+{"character": "r", "row": 2, "column": 104}
+{"character": "n", "row": 2, "column": 105}
+{"character": "o", "row": 2, "column": 106}
+{"character": "o", "row": 2, "column": 107}
+{"character": "n", "row": 2, "column": 108}
+{"character": " ", "row": 2, "column": 109}
+{"character": ":", "row": 2, "column": 110}
+{"character": "=", "row": 2, "column": 111}
+{"character": " ", "row": 2, "column": 112}
+{"character": "3", "row": 2, "column": 113}
+{"character": " ", "row": 2, "column": 114}
+{"character": "/", "row": 2, "column": 115}
+{"character": " ", "row": 2, "column": 116}
+{"character": "4", "row": 2, "column": 117}
+{"character": " ", "row": 2, "column": 118}
+{"character": "l", "row": 2, "column": 119}
+{"character": "e", "row": 2, "column": 120}
+{"character": "t", "row": 2, "column": 121}
+{"character": " ", "row": 2, "column": 122}
+{"character": "t", "row": 2, "column": 123}
+{"character": "o", "row": 2, "column": 124}
+{"character": "t", "row": 2, "column": 125}
+{"character": "a", "row": 2, "column": 126}
+{"character": "l", "row": 2, "column": 127}
+{"character": "_", "row": 2, "column": 128}
+{"character": "m", "row": 2, "column": 129}
+{"character": "e", "row": 2, "column": 130}
+{"character": "a", "row": 2, "column": 131}
+{"character": "n", "row": 2, "column": 132}
+{"character": " ", "row": 2, "column": 133}
+{"character": ":", "row": 2, "column": 134}
+{"character": "=", "row": 2, "column": 135}
+{"character": " ", "row": 2, "column": 136}
+{"character": "(", "row": 2, "column": 137}
+{"character": "m", "row": 2, "column": 138}
+{"character": "o", "row": 2, "column": 139}
+{"character": "r", "row": 2, "column": 140}
+{"character": "n", "row": 2, "column": 141}
+{"character": "i", "row": 2, "column": 142}
+{"character": "n", "row": 2, "column": 143}
+{"character": "g", "row": 2, "column": 144}
+{"character": "_", "row": 2, "column": 145}
+{"character": "m", "row": 2, "column": 146}
+{"character": "e", "row": 2, "column": 147}
+{"character": "a", "row": 2, "column": 148}
+{"character": "n", "row": 2, "column": 149}
+{"character": " ", "row": 2, "column": 150}
+{"character": "*", "row": 2, "column": 151}
+{"character": " ", "row": 2, "column": 152}
+{"character": "3", "row": 2, "column": 153}
+{"character": " ", "row": 2, "column": 154}
+{"character": "+", "row": 2, "column": 155}
+{"character": " ", "row": 2, "column": 156}
+{"character": "a", "row": 2, "column": 157}
+{"character": "f", "row": 2, "column": 158}
+{"character": "t", "row": 2, "column": 159}
+{"character": "e", "row": 2, "column": 160}
+{"character": "r", "row": 2, "column": 161}
+{"character": "n", "row": 2, "column": 162}
+{"character": "o", "row": 2, "column": 163}
+{"character": "o", "row": 2, "column": 164}
+{"character": "n", "row": 2, "column": 165}
+{"character": "_", "row": 2, "column": 166}
+{"character": "m", "row": 2, "column": 167}
+{"character": "e", "row": 2, "column": 168}
+{"character": "a", "row": 2, "column": 169}
+{"character": "n", "row": 2, "column": 170}
+{"character": " ", "row": 2, "column": 171}
+{"character": "*", "row": 2, "column": 172}
+{"character": " ", "row": 2, "column": 173}
+{"character": "4", "row": 2, "column": 174}
+{"character": ")", "row": 2, "column": 175}
+{"character": " ", "row": 2, "column": 176}
+{"character": "/", "row": 2, "column": 177}
+{"character": " ", "row": 2, "column": 178}
+{"character": "(", "row": 2, "column": 179}
+{"character": "3", "row": 2, "column": 180}
+{"character": " ", "row": 2, "column": 181}
+{"character": "+", "row": 2, "column": 182}
+{"character": " ", "row": 2, "column": 183}
+{"character": "4", "row": 2, "column": 184}
+{"character": ")", "row": 2, "column": 185}
+{"character": " ", "row": 2, "column": 186}
+{"character": "t", "row": 2, "column": 187}
+{"character": "o", "row": 2, "column": 188}
+{"character": "t", "row": 2, "column": 189}
+{"character": "a", "row": 2, "column": 190}
+{"character": "l", "row": 2, "column": 191}
+{"character": "_", "row": 2, "column": 192}
+{"character": "m", "row": 2, "column": 193}
+{"character": "e", "row": 2, "column": 194}
+{"character": "a", "row": 2, "column": 195}
+{"character": "n", "row": 2, "column": 196}
+{"character": " ", "row": 2, "column": 197}
+{"character": "=", "row": 2, "column": 198}
+{"character": " ", "row": 2, "column": 199}
+{"character": "7", "row": 2, "column": 200}
+{"character": "6", "row": 2, "column": 201}
+{"character": " ", "row": 2, "column": 202}
+{"character": ":", "row": 2, "column": 203}
+{"character": "=", "row": 2, "column": 204}
+{"character": " ", "row": 2, "column": 205}
+{"character": "b", "row": 2, "column": 206}
+{"character": "y", "row": 2, "column": 207}
+{"character": " ", "row": 2, "column": 208}
+{"character": "s", "row": 2, "column": 209}
+{"character": "o", "row": 2, "column": 210}
+{"character": "r", "row": 2, "column": 211}
+{"character": "r", "row": 2, "column": 212}
+{"character": "y", "row": 2, "column": 213}

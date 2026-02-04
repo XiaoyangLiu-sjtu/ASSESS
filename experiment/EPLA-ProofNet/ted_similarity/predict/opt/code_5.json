@@ -1,0 +1,127 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\n",
+        "formal_statement": "theorem my_favorite_theorem {r : ℚ} {x : ℝ} (hr_nonzero : r ≠ 0) (hx_irrational : Irrational x) : Irrational ((r : ℝ) * x) := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> <SLOT> <SLOT> <SLOT> : <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "{<SLOT> : <SLOT>}",
+                "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n",
+                "children": [
+                    {
+                        "formal_content": "r",
+                        "hover_information": "```lean\nr : ℚ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "ℚ",
+                        "hover_information": "```lean\nRat : Type\n```\n***\nRational numbers, implemented as a pair of integers `num / den` such that the\ndenominator is positive and the numerator and denominator are coprime.\n\n***\n*import Batteries.Data.Rat.Basic*",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "formal_content": "{<SLOT> : <SLOT>}",
+                "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n",
+                "children": [
+                    {
+                        "formal_content": "x",
+                        "hover_information": "```lean\nx : ℝ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "ℝ",
+                        "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hr_nonzero",
+                        "hover_information": "```lean\nhr_nonzero : r ≠ 0\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> ≠ <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\n`a ≠ b`, or `Ne a b` is defined as `¬ (a = b)` or `a = b → False`,\nand asserts that `a` and `b` are not equal.\n",
+                        "children": [
+                            {
+                                "formal_content": "r",
+                                "hover_information": "```lean\nr : ℚ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "0",
+                                "hover_information": "```lean\n0 : ℚ\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hx_irrational",
+                        "hover_information": "```lean\nhx_irrational : Irrational x\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Irrational <SLOT>",
+                        "hover_information": "```lean\nIrrational (x : ℝ) : Prop\n```\n***\nA real number is irrational if it is not equal to any rational number. \n***\n*import Mathlib.Data.Real.Irrational*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "x",
+                                "hover_information": "```lean\nx : ℝ\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "Irrational <SLOT>",
+                "hover_information": "```lean\nIrrational (x : ℝ) : Prop\n```\n***\nA real number is irrational if it is not equal to any rational number. \n***\n*import Mathlib.Data.Real.Irrational*```lean\nProp\n```",
+                "children": [
+                    {
+                        "formal_content": "<SLOT> * <SLOT>",
+                        "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                        "children": [
+                            {
+                                "formal_content": "<SLOT> : <SLOT>",
+                                "hover_information": "```lean\nℝ\n```\n***\nType ascription notation: `(0 : Int)` instructs Lean to process `0` as a value of type `Int`.\nAn empty type ascription `(e :)` elaborates `e` without the expected type.\nThis is occasionally useful when Lean's heuristics for filling arguments from the expected type\ndo not yield the right result.\n",
+                                "children": [
+                                    {
+                                        "formal_content": "r",
+                                        "hover_information": "```lean\nr : ℚ\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "ℝ",
+                                        "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                                        "children": []
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "x",
+                                "hover_information": "```lean\nx : ℝ\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

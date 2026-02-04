@@ -1,0 +1,15 @@
+{":": [[8, 38], [8, 96]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"∃  , ": [[8, 40], [8, 96]], "hover_information": "```lean\nProp\n```"}
+{"a": [[8, 42], [8, 43]], "hover_information": "```lean\na : ℝ\n```"}
+{"b": [[8, 44], [8, 45]], "hover_information": "```lean\nb : ℝ\n```"}
+{"Irrational ": [[8, 47], [8, 59]], "hover_information": "```lean\nIrrational (x : ℝ) : Prop\n```\n***\nA real number is irrational if it is not equal to any rational number. \n***\n*import Mathlib.Data.Real.Irrational*```lean\nProp\n```"}
+{" ∧ ": [[8, 47], [8, 96]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"a": [[8, 58], [8, 59]], "hover_information": "```lean\na : ℝ\n```"}
+{"Irrational ": [[8, 62], [8, 74]], "hover_information": "```lean\nIrrational (x : ℝ) : Prop\n```\n***\nA real number is irrational if it is not equal to any rational number. \n***\n*import Mathlib.Data.Real.Irrational*```lean\nProp\n```"}
+{" ∧ ": [[8, 62], [8, 96]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"b": [[8, 73], [8, 74]], "hover_information": "```lean\nb : ℝ\n```"}
+{"¬": [[8, 77], [8, 96]], "hover_information": "```lean\nProp\n```\n***\n`Not p`, or `¬p`, is the negation of `p`. It is defined to be `p → False`,\nso if your goal is `¬p` you can use `intro h` to turn the goal into\n`h : p ⊢ False`, and if you have `hn : ¬p` and `h : p` then `hn h : False`\nand `(hn h).elim` will prove anything.\nFor more information: [Propositional Logic](https://lean-lang.org/theorem_proving_in_lean4/propositions_and_proofs.html#propositional-logic)\n"}
+{"Irrational ": [[8, 78], [8, 96]], "hover_information": "```lean\nIrrational (x : ℝ) : Prop\n```\n***\nA real number is irrational if it is not equal to any rational number. \n***\n*import Mathlib.Data.Real.Irrational*```lean\nProp\n```"}
+{"a": [[8, 90], [8, 91]], "hover_information": "```lean\na : ℝ\n```"}
+{" ^ ": [[8, 90], [8, 95]], "hover_information": "```lean\nℝ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{"b": [[8, 94], [8, 95]], "hover_information": "```lean\nb : ℝ\n```"}

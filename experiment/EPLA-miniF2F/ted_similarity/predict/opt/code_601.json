@@ -1,0 +1,140 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\nimport Aesop\n\nset_option maxHeartbeats 0\n\nopen BigOperators Real Nat Topology Rat\n\n",
+        "formal_statement": "theorem test_problem : (Finset.filter (fun n => n % 2 = 1) (Finset.range 10000)).prod id = Nat.factorial 10000 / (2^5000 * Nat.factorial 5000) := by sorry"
+    },
+    {
+        "formal_content": ": <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "<SLOT> = <SLOT>",
+                "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n",
+                "children": [
+                    {
+                        "formal_content": "<SLOT>.<SLOT> <SLOT>",
+                        "hover_information": "The *extended field notation* `e.f` is roughly short for `T.f e` where `T` is the type of `e`.\nMore precisely,\n* if `e` is of a function type, `e.f` is translated to `Function.f (p := e)`\n  where `p` is the first explicit parameter of function type\n* if `e` is of a named type `T ...` and there is a declaration `T.f` (possibly from `export`),\n  `e.f` is translated to `T.f (p := e)` where `p` is the first explicit parameter of type `T ...`\n* otherwise, if `e` is of a structure type,\n  the above is repeated for every base type of the structure.\n\nThe field index notation `e.i`, where `i` is a positive number,\nis short for accessing the `i`-th field (1-indexed) of `e` if it is of a structure type. ```lean\nℕ\n```",
+                        "children": [
+                            {
+                                "formal_content": "Finset.filter <SLOT> <SLOT>",
+                                "hover_information": "```lean\nFinset.filter.{u_1} {α : Type u_1} (p : α → Prop) [DecidablePred p] (s : Finset α) : Finset α\n```\n***\n`Finset.filter p s` is the set of elements of `s` that satisfy `p`.\n\nFor example, one can use `s.filter (· ∈ t)` to get the intersection of `s` with `t : Set α`\nas a `Finset α` (when a `DecidablePred (· ∈ t)` instance is available). \n***\n*import Mathlib.Data.Finset.Basic*```lean\nFinset ℕ\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "fun <SLOT> => <SLOT>",
+                                        "hover_information": "```lean\nℕ → Prop\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "n",
+                                                "hover_information": "```lean\nn : ℕ\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "<SLOT> = <SLOT>",
+                                                "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "<SLOT> % <SLOT>",
+                                                        "hover_information": "```lean\nℕ\n```\n***\n`a % b` computes the remainder upon dividing `a` by `b`.\nThe meaning of this notation is type-dependent.\n* For `Nat` and `Int` it satisfies `a % b + b * (a / b) = a`,\n  and `a % 0` is defined to be `a`. ",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "n",
+                                                                "hover_information": "```lean\nn : ℕ\n```",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "formal_content": "2",
+                                                                "hover_information": "```lean\n2 : ℕ\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "formal_content": "1",
+                                                        "hover_information": "```lean\n1 : ℕ\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "Finset.range <SLOT>",
+                                        "hover_information": "```lean\nFinset.range (n : ℕ) : Finset ℕ\n```\n***\n`range n` is the set of natural numbers less than `n`. \n***\n*import Mathlib.Data.Finset.Basic*```lean\nFinset ℕ\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "10000",
+                                                "hover_information": "```lean\n10000 : ℕ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "prod",
+                                "hover_information": "```lean\nFinset.prod.{u_4, u_3} {α : Type u_3} {β : Type u_4} [CommMonoid β] (s : Finset α) (f : α → β) : β\n```\n***\n`∏ x ∈ s, f x` is the product of `f x`\nas `x` ranges over the elements of the finite set `s`.\n\n***\n*import Mathlib.Algebra.BigOperators.Group.Finset*",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "id",
+                                "hover_information": "```lean\nid.{u} {α : Sort u} (a : α) : α\n```\n***\nThe identity function. `id` takes an implicit argument `α : Sort u`\n(a type in any universe), and an argument `a : α`, and returns `a`.\n\nAlthough this may look like a useless function, one application of the identity\nfunction is to explicitly put a type on an expression. If `e` has type `T`,\nand `T'` is definitionally equal to `T`, then `@id T' e` typechecks, and Lean\nknows that this expression has type `T'` rather than `T`. This can make a\ndifference for typeclass inference, since `T` and `T'` may have different\ntypeclass instances on them. `show T' from e` is sugar for an `@id T' e`\nexpression.\n\n***\n*import Init.Prelude*",
+                                "children": []
+                            }
+                        ]
+                    },
+                    {
+                        "formal_content": "<SLOT> / <SLOT>",
+                        "hover_information": "```lean\nℕ\n```\n***\n`a / b` computes the result of dividing `a` by `b`.\nThe meaning of this notation is type-dependent.\n* For most types like `Nat`, `Int`, `Rat`, `Real`, `a / 0` is defined to be `0`.\n* For `Nat`, `a / b` rounds downwards.\n* For `Int`, `a / b` rounds downwards if `b` is positive or upwards if `b` is negative.\n  It is implemented as `Int.ediv`, the unique function satisfiying\n  `a % b + b * (a / b) = a` and `0 ≤ a % b < natAbs b` for `b ≠ 0`.\n  Other rounding conventions are available using the functions\n  `Int.fdiv` (floor rounding) and `Int.div` (truncation rounding).\n* For `Float`, `a / 0` follows the IEEE 754 semantics for division,\n  usually resulting in `inf` or `nan`. ",
+                        "children": [
+                            {
+                                "formal_content": "Nat.factorial <SLOT>",
+                                "hover_information": "```lean\nNat.factorial : ℕ → ℕ\n```\n***\n`Nat.factorial n` is the factorial of `n`. \n***\n*import Mathlib.Data.Nat.Factorial.Basic*```lean\nℕ\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "10000",
+                                        "hover_information": "```lean\n10000 : ℕ\n```",
+                                        "children": []
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "<SLOT> * <SLOT>",
+                                "hover_information": "```lean\nℕ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                "children": [
+                                    {
+                                        "formal_content": "<SLOT>^<SLOT>",
+                                        "hover_information": "```lean\nℕ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. ",
+                                        "children": [
+                                            {
+                                                "formal_content": "2",
+                                                "hover_information": "```lean\n2 : ℕ\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "5000",
+                                                "hover_information": "```lean\n5000 : ℕ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "Nat.factorial <SLOT>",
+                                        "hover_information": "```lean\nNat.factorial : ℕ → ℕ\n```\n***\n`Nat.factorial n` is the factorial of `n`. \n***\n*import Mathlib.Data.Nat.Factorial.Basic*```lean\nℕ\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "5000",
+                                                "hover_information": "```lean\n5000 : ℕ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

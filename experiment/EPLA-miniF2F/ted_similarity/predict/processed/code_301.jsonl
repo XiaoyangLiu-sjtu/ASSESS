@@ -1,0 +1,5 @@
+{":": [[5, 28], [5, 51]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"123456": [[5, 30], [5, 36]], "hover_information": "```lean\n123456 : ℕ\n```"}
+{" ≡  [MOD ]": [[5, 30], [5, 51]], "hover_information": "```lean\nProp\n```\n***\nModular equality. `n.ModEq a b`, or `a ≡ b [MOD n]`, means that `a - b` is a multiple of `n`. "}
+{"34": [[5, 39], [5, 41]], "hover_information": "```lean\n34 : ℕ\n```"}
+{"101": [[5, 47], [5, 50]], "hover_information": "```lean\n101 : ℕ\n```"}

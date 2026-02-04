@@ -1,0 +1,9 @@
+{":": [[5, 61], [5, 85]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"5": [[5, 63], [5, 64]], "hover_information": "```lean\n5 : ℤ\n```"}
+{" ^ ": [[5, 63], [5, 68]], "hover_information": "```lean\nℤ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{" - ": [[5, 63], [5, 72]], "hover_information": "```lean\nℤ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. "}
+{" ≡  [ZMOD ]": [[5, 63], [5, 85]], "hover_information": "```lean\nProp\n```\n***\n`a ≡ b [ZMOD n]` when `a % n = b % n`. "}
+{"9": [[5, 67], [5, 68]], "hover_information": "```lean\n9 : ℕ\n```"}
+{"1": [[5, 71], [5, 72]], "hover_information": "```lean\n1 : ℤ\n```"}
+{"0": [[5, 75], [5, 76]], "hover_information": "```lean\n0 : ℤ\n```"}
+{"7": [[5, 83], [5, 84]], "hover_information": "```lean\n7 : ℤ\n```"}

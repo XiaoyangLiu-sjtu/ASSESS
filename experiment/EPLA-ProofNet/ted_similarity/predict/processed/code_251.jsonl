@@ -1,0 +1,23 @@
+{"{:}": [[2, 28], [2, 40]], "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n"}
+{":": [[2, 28], [2, 126]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"X": [[2, 29], [2, 30]], "hover_information": "```lean\nX : Type u_1\n```"}
+{"Type _": [[2, 33], [2, 39]], "hover_information": "A type universe. `Type ≡ Type 0`, `Type u ≡ Sort (u + 1)`. "}
+{"{:}": [[2, 41], [2, 53]], "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n"}
+{"ι": [[2, 42], [2, 43]], "hover_information": "```lean\nι : Type u_2\n```"}
+{"Type _": [[2, 46], [2, 52]], "hover_information": "A type universe. `Type ≡ Type 0`, `Type u ≡ Sort (u + 1)`. "}
+{":": [[2, 54], [2, 82]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"T": [[2, 55], [2, 56]], "hover_information": "```lean\nT : ι → TopologicalSpace X\n```"}
+{"ι": [[2, 59], [2, 60]], "hover_information": "```lean\nι : Type u_2\n```"}
+{" → ": [[2, 59], [2, 81]], "hover_information": "```lean\nType (max u_1 u_2)\n```"}
+{"TopologicalSpace ": [[2, 63], [2, 81]], "hover_information": "```lean\nTopologicalSpace.{u} (X : Type u) : Type u\n```\n***\nA topology on `X`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nType u_1\n```"}
+{"X": [[2, 80], [2, 81]], "hover_information": "```lean\nX : Type u_1\n```"}
+{"∃!  : , ": [[2, 85], [2, 126]], "hover_information": "```lean\nProp\n```\n***\n`∃! x : α, p x` means that there exists a unique `x` in `α` such that `p x`.\nThis is notation for `ExistsUnique (fun (x : α) ↦ p x)`.\n\nThis notation does not allow multiple binders like `∃! (x : α) (y : β), p x y`\nas a shorthand for `∃! (x : α), ∃! (y : β), p x y` since it is liable to be misunderstood.\nOften, the intended meaning is instead `∃! q : α × β, p q.1 q.2`.\n"}
+{"τ": [[2, 89], [2, 90]], "hover_information": "```lean\nτ : TopologicalSpace X\n```"}
+{"TopologicalSpace ": [[2, 93], [2, 111]], "hover_information": "```lean\nTopologicalSpace.{u} (X : Type u) : Type u\n```\n***\nA topology on `X`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nType u_1\n```"}
+{"X": [[2, 110], [2, 111]], "hover_information": "```lean\nX : Type u_1\n```"}
+{"∀ , ": [[2, 114], [2, 126]], "hover_information": "```lean\nProp\n```"}
+{"i": [[2, 116], [2, 117]], "hover_information": "```lean\ni : ι\n```"}
+{"τ": [[2, 119], [2, 120]], "hover_information": "```lean\nτ : TopologicalSpace X\n```"}
+{" ≤ ": [[2, 119], [2, 126]], "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` "}
+{"T ": [[2, 123], [2, 126]], "hover_information": "```lean\nT : ι → TopologicalSpace X\n``````lean\nTopologicalSpace X\n```"}
+{"i": [[2, 125], [2, 126]], "hover_information": "```lean\ni : ι\n```"}

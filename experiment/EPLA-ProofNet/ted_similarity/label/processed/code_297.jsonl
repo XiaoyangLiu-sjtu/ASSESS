@@ -1,0 +1,12 @@
+{":": [[6, 21], [6, 64]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"¬ ": [[6, 23], [6, 64]], "hover_information": "```lean\nProp\n```\n***\n`Not p`, or `¬p`, is the negation of `p`. It is defined to be `p → False`,\nso if your goal is `¬p` you can use `intro h` to turn the goal into\n`h : p ⊢ False`, and if you have `hn : ¬p` and `h : p` then `hn h : False`\nand `(hn h).elim` will prove anything.\nFor more information: [Propositional Logic](https://lean-lang.org/theorem_proving_in_lean4/propositions_and_proofs.html#propositional-logic)\n"}
+{"∃  : , ": [[6, 25], [6, 64]], "hover_information": "```lean\nProp\n```"}
+{"r": [[6, 28], [6, 29]], "hover_information": "```lean\nr : ℂ → ℂ → Prop\n```"}
+{"ℂ": [[6, 32], [6, 33]], "hover_information": "```lean\nComplex : Type\n```\n***\nComplex numbers consist of two `Real`s: a real part `re` and an imaginary part `im`. \n***\n*import Mathlib.Data.Complex.Basic*"}
+{" → ": [[6, 32], [6, 44]], "hover_information": "```lean\nType\n```"}
+{"ℂ": [[6, 36], [6, 37]], "hover_information": "```lean\nComplex : Type\n```\n***\nComplex numbers consist of two `Real`s: a real part `re` and an imaginary part `im`. \n***\n*import Mathlib.Data.Complex.Basic*"}
+{" → ": [[6, 36], [6, 44]], "hover_information": "```lean\nType\n```"}
+{"Prop": [[6, 40], [6, 44]], "hover_information": "The universe of propositions. `Prop ≡ Sort 0`. "}
+{"IsLinearOrder  ": [[6, 47], [6, 64]], "hover_information": "```lean\nIsLinearOrder.{u} (α : Sort u) (r : α → α → Prop) : Prop\n```\n***\n`IsLinearOrder X r` means that the binary relation `r` on `X` is a linear order, that is,\n`IsPartialOrder X r` and `IsTotal X r`. \n***\n*import Mathlib.Init.Algebra.Classes*```lean\nProp\n```"}
+{"ℂ": [[6, 61], [6, 62]], "hover_information": "```lean\nComplex : Type\n```\n***\nComplex numbers consist of two `Real`s: a real part `re` and an imaginary part `im`. \n***\n*import Mathlib.Data.Complex.Basic*"}
+{"r": [[6, 63], [6, 64]], "hover_information": "```lean\nr : ℂ → ℂ → Prop\n```"}

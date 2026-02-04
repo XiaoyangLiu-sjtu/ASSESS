@@ -1,0 +1,61 @@
+{":": [[2, 28], [2, 39]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{":": [[2, 28], [2, 200]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"a": [[2, 29], [2, 30]], "hover_information": "```lean\na : ℝ\n```"}
+{"b": [[2, 31], [2, 32]], "hover_information": "```lean\nb : ℝ\n```"}
+{"c": [[2, 33], [2, 34]], "hover_information": "```lean\nc : ℝ\n```"}
+{"ℝ": [[2, 37], [2, 38]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{":": [[2, 40], [2, 52]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"ha": [[2, 41], [2, 43]], "hover_information": "```lean\nha : 0 < a\n```"}
+{"0": [[2, 46], [2, 47]], "hover_information": "```lean\n0 : ℝ\n```"}
+{" < ": [[2, 46], [2, 51]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{"a": [[2, 50], [2, 51]], "hover_information": "```lean\na : ℝ\n```"}
+{":": [[2, 53], [2, 65]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hb": [[2, 54], [2, 56]], "hover_information": "```lean\nhb : 0 < b\n```"}
+{"0": [[2, 59], [2, 60]], "hover_information": "```lean\n0 : ℝ\n```"}
+{" < ": [[2, 59], [2, 64]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{"b": [[2, 63], [2, 64]], "hover_information": "```lean\nb : ℝ\n```"}
+{":": [[2, 66], [2, 78]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hc": [[2, 67], [2, 69]], "hover_information": "```lean\nhc : 0 < c\n```"}
+{"0": [[2, 72], [2, 73]], "hover_information": "```lean\n0 : ℝ\n```"}
+{" < ": [[2, 72], [2, 77]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{"c": [[2, 76], [2, 77]], "hover_information": "```lean\nc : ℝ\n```"}
+{":": [[2, 79], [2, 110]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"h": [[2, 80], [2, 81]], "hover_information": "```lean\nh : 3 ≤ a * b + b * c + c * a\n```"}
+{"3": [[2, 84], [2, 85]], "hover_information": "```lean\n3 : ℝ\n```"}
+{" ≤ ": [[2, 84], [2, 109]], "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` "}
+{"a": [[2, 88], [2, 89]], "hover_information": "```lean\na : ℝ\n```"}
+{" * ": [[2, 88], [2, 93]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[2, 88], [2, 101]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[2, 88], [2, 109]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"b": [[2, 92], [2, 93]], "hover_information": "```lean\nb : ℝ\n```"}
+{"b": [[2, 96], [2, 97]], "hover_information": "```lean\nb : ℝ\n```"}
+{" * ": [[2, 96], [2, 101]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"c": [[2, 100], [2, 101]], "hover_information": "```lean\nc : ℝ\n```"}
+{"c": [[2, 104], [2, 105]], "hover_information": "```lean\nc : ℝ\n```"}
+{" * ": [[2, 104], [2, 109]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"a": [[2, 108], [2, 109]], "hover_information": "```lean\na : ℝ\n```"}
+{"3": [[2, 113], [2, 114]], "hover_information": "```lean\n3 : ℝ\n```"}
+{" / ": [[2, 113], [2, 128]], "hover_information": "```lean\nℝ\n```\n***\n`a / b` computes the result of dividing `a` by `b`.\nThe meaning of this notation is type-dependent.\n* For most types like `Nat`, `Int`, `Rat`, `Real`, `a / 0` is defined to be `0`.\n* For `Nat`, `a / b` rounds downwards.\n* For `Int`, `a / b` rounds downwards if `b` is positive or upwards if `b` is negative.\n  It is implemented as `Int.ediv`, the unique function satisfiying\n  `a % b + b * (a / b) = a` and `0 ≤ a % b < natAbs b` for `b ≠ 0`.\n  Other rounding conventions are available using the functions\n  `Int.fdiv` (floor rounding) and `Int.div` (truncation rounding).\n* For `Float`, `a / 0` follows the IEEE 754 semantics for division,\n  usually resulting in `inf` or `nan`. "}
+{" ≤ ": [[2, 113], [2, 200]], "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` "}
+{"Real.sqrt ": [[2, 117], [2, 128]], "hover_information": "```lean\nReal.sqrt (x : ℝ) : ℝ\n```\n***\nThe square root of a real number. This returns 0 for negative inputs.\n\nThis has notation `√x`. Note that `√x⁻¹` is parsed as `√(x⁻¹)`. \n***\n*import Mathlib.Data.Real.Sqrt*```lean\nℝ\n```"}
+{"2": [[2, 127], [2, 128]], "hover_information": "```lean\n2 : ℝ\n```"}
+{"a": [[2, 131], [2, 132]], "hover_information": "```lean\na : ℝ\n```"}
+{" / ": [[2, 131], [2, 152]], "hover_information": "```lean\nℝ\n```\n***\n`a / b` computes the result of dividing `a` by `b`.\nThe meaning of this notation is type-dependent.\n* For most types like `Nat`, `Int`, `Rat`, `Real`, `a / 0` is defined to be `0`.\n* For `Nat`, `a / b` rounds downwards.\n* For `Int`, `a / b` rounds downwards if `b` is positive or upwards if `b` is negative.\n  It is implemented as `Int.ediv`, the unique function satisfiying\n  `a % b + b * (a / b) = a` and `0 ≤ a % b < natAbs b` for `b ≠ 0`.\n  Other rounding conventions are available using the functions\n  `Int.fdiv` (floor rounding) and `Int.div` (truncation rounding).\n* For `Float`, `a / 0` follows the IEEE 754 semantics for division,\n  usually resulting in `inf` or `nan`. "}
+{" + ": [[2, 131], [2, 176]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[2, 131], [2, 200]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"Real.sqrt ": [[2, 135], [2, 152]], "hover_information": "```lean\nReal.sqrt (x : ℝ) : ℝ\n```\n***\nThe square root of a real number. This returns 0 for negative inputs.\n\nThis has notation `√x`. Note that `√x⁻¹` is parsed as `√(x⁻¹)`. \n***\n*import Mathlib.Data.Real.Sqrt*```lean\nℝ\n```"}
+{"a": [[2, 146], [2, 147]], "hover_information": "```lean\na : ℝ\n```"}
+{" + ": [[2, 146], [2, 151]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"b": [[2, 150], [2, 151]], "hover_information": "```lean\nb : ℝ\n```"}
+{"b": [[2, 155], [2, 156]], "hover_information": "```lean\nb : ℝ\n```"}
+{" / ": [[2, 155], [2, 176]], "hover_information": "```lean\nℝ\n```\n***\n`a / b` computes the result of dividing `a` by `b`.\nThe meaning of this notation is type-dependent.\n* For most types like `Nat`, `Int`, `Rat`, `Real`, `a / 0` is defined to be `0`.\n* For `Nat`, `a / b` rounds downwards.\n* For `Int`, `a / b` rounds downwards if `b` is positive or upwards if `b` is negative.\n  It is implemented as `Int.ediv`, the unique function satisfiying\n  `a % b + b * (a / b) = a` and `0 ≤ a % b < natAbs b` for `b ≠ 0`.\n  Other rounding conventions are available using the functions\n  `Int.fdiv` (floor rounding) and `Int.div` (truncation rounding).\n* For `Float`, `a / 0` follows the IEEE 754 semantics for division,\n  usually resulting in `inf` or `nan`. "}
+{"Real.sqrt ": [[2, 159], [2, 176]], "hover_information": "```lean\nReal.sqrt (x : ℝ) : ℝ\n```\n***\nThe square root of a real number. This returns 0 for negative inputs.\n\nThis has notation `√x`. Note that `√x⁻¹` is parsed as `√(x⁻¹)`. \n***\n*import Mathlib.Data.Real.Sqrt*```lean\nℝ\n```"}
+{"b": [[2, 170], [2, 171]], "hover_information": "```lean\nb : ℝ\n```"}
+{" + ": [[2, 170], [2, 175]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"c": [[2, 174], [2, 175]], "hover_information": "```lean\nc : ℝ\n```"}
+{"c": [[2, 179], [2, 180]], "hover_information": "```lean\nc : ℝ\n```"}
+{" / ": [[2, 179], [2, 200]], "hover_information": "```lean\nℝ\n```\n***\n`a / b` computes the result of dividing `a` by `b`.\nThe meaning of this notation is type-dependent.\n* For most types like `Nat`, `Int`, `Rat`, `Real`, `a / 0` is defined to be `0`.\n* For `Nat`, `a / b` rounds downwards.\n* For `Int`, `a / b` rounds downwards if `b` is positive or upwards if `b` is negative.\n  It is implemented as `Int.ediv`, the unique function satisfiying\n  `a % b + b * (a / b) = a` and `0 ≤ a % b < natAbs b` for `b ≠ 0`.\n  Other rounding conventions are available using the functions\n  `Int.fdiv` (floor rounding) and `Int.div` (truncation rounding).\n* For `Float`, `a / 0` follows the IEEE 754 semantics for division,\n  usually resulting in `inf` or `nan`. "}
+{"Real.sqrt ": [[2, 183], [2, 200]], "hover_information": "```lean\nReal.sqrt (x : ℝ) : ℝ\n```\n***\nThe square root of a real number. This returns 0 for negative inputs.\n\nThis has notation `√x`. Note that `√x⁻¹` is parsed as `√(x⁻¹)`. \n***\n*import Mathlib.Data.Real.Sqrt*```lean\nℝ\n```"}
+{"c": [[2, 194], [2, 195]], "hover_information": "```lean\nc : ℝ\n```"}
+{" + ": [[2, 194], [2, 199]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"a": [[2, 198], [2, 199]], "hover_information": "```lean\na : ℝ\n```"}

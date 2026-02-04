@@ -1,0 +1,322 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\nopen BigOperators\nopen Real Nat Topology\n\n",
+        "formal_statement": "theorem my_favorite_theorem {a b c d : ℝ} (ha : 0 < a) (hb : 0 < b) (hc : 0 < c) (hd : 0 < d) : a^2 / b + b^2 / c + c^2 / d + d^2 / a ≥ a + b + c + d := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> <SLOT> <SLOT> <SLOT> <SLOT> : <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "{<SLOT> <SLOT> <SLOT> <SLOT> : <SLOT>}",
+                "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n",
+                "children": [
+                    {
+                        "formal_content": "a",
+                        "hover_information": "```lean\na : ℝ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "b",
+                        "hover_information": "```lean\nb : ℝ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "c",
+                        "hover_information": "```lean\nc : ℝ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "d",
+                        "hover_information": "```lean\nd : ℝ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "ℝ",
+                        "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "ha",
+                        "hover_information": "```lean\nha : 0 < a\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> < <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` ",
+                        "children": [
+                            {
+                                "formal_content": "0",
+                                "hover_information": "```lean\n0 : ℝ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "a",
+                                "hover_information": "```lean\na : ℝ\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hb",
+                        "hover_information": "```lean\nhb : 0 < b\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> < <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` ",
+                        "children": [
+                            {
+                                "formal_content": "0",
+                                "hover_information": "```lean\n0 : ℝ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "b",
+                                "hover_information": "```lean\nb : ℝ\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hc",
+                        "hover_information": "```lean\nhc : 0 < c\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> < <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` ",
+                        "children": [
+                            {
+                                "formal_content": "0",
+                                "hover_information": "```lean\n0 : ℝ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "c",
+                                "hover_information": "```lean\nc : ℝ\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "hd",
+                        "hover_information": "```lean\nhd : 0 < d\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> < <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` ",
+                        "children": [
+                            {
+                                "formal_content": "0",
+                                "hover_information": "```lean\n0 : ℝ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "d",
+                                "hover_information": "```lean\nd : ℝ\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> ≥ <SLOT>",
+                "hover_information": "```lean\nProp\n```\n***\n`a ≥ b` is an abbreviation for `b ≤ a`. ",
+                "children": [
+                    {
+                        "formal_content": "<SLOT> + <SLOT>",
+                        "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                        "children": [
+                            {
+                                "formal_content": "<SLOT> + <SLOT>",
+                                "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                "children": [
+                                    {
+                                        "formal_content": "<SLOT> + <SLOT>",
+                                        "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                        "children": [
+                                            {
+                                                "formal_content": "<SLOT> / <SLOT>",
+                                                "hover_information": "```lean\nℝ\n```\n***\n`a / b` computes the result of dividing `a` by `b`.\nThe meaning of this notation is type-dependent.\n* For most types like `Nat`, `Int`, `Rat`, `Real`, `a / 0` is defined to be `0`.\n* For `Nat`, `a / b` rounds downwards.\n* For `Int`, `a / b` rounds downwards if `b` is positive or upwards if `b` is negative.\n  It is implemented as `Int.ediv`, the unique function satisfiying\n  `a % b + b * (a / b) = a` and `0 ≤ a % b < natAbs b` for `b ≠ 0`.\n  Other rounding conventions are available using the functions\n  `Int.fdiv` (floor rounding) and `Int.div` (truncation rounding).\n* For `Float`, `a / 0` follows the IEEE 754 semantics for division,\n  usually resulting in `inf` or `nan`. ",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "<SLOT>^<SLOT>",
+                                                        "hover_information": "```lean\nℝ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. ",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "a",
+                                                                "hover_information": "```lean\na : ℝ\n```",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "formal_content": "2",
+                                                                "hover_information": "```lean\n2 : ℕ\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "formal_content": "b",
+                                                        "hover_information": "```lean\nb : ℝ\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "formal_content": "<SLOT> / <SLOT>",
+                                                "hover_information": "```lean\nℝ\n```\n***\n`a / b` computes the result of dividing `a` by `b`.\nThe meaning of this notation is type-dependent.\n* For most types like `Nat`, `Int`, `Rat`, `Real`, `a / 0` is defined to be `0`.\n* For `Nat`, `a / b` rounds downwards.\n* For `Int`, `a / b` rounds downwards if `b` is positive or upwards if `b` is negative.\n  It is implemented as `Int.ediv`, the unique function satisfiying\n  `a % b + b * (a / b) = a` and `0 ≤ a % b < natAbs b` for `b ≠ 0`.\n  Other rounding conventions are available using the functions\n  `Int.fdiv` (floor rounding) and `Int.div` (truncation rounding).\n* For `Float`, `a / 0` follows the IEEE 754 semantics for division,\n  usually resulting in `inf` or `nan`. ",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "<SLOT>^<SLOT>",
+                                                        "hover_information": "```lean\nℝ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. ",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "b",
+                                                                "hover_information": "```lean\nb : ℝ\n```",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "formal_content": "2",
+                                                                "hover_information": "```lean\n2 : ℕ\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "formal_content": "c",
+                                                        "hover_information": "```lean\nc : ℝ\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "<SLOT> / <SLOT>",
+                                        "hover_information": "```lean\nℝ\n```\n***\n`a / b` computes the result of dividing `a` by `b`.\nThe meaning of this notation is type-dependent.\n* For most types like `Nat`, `Int`, `Rat`, `Real`, `a / 0` is defined to be `0`.\n* For `Nat`, `a / b` rounds downwards.\n* For `Int`, `a / b` rounds downwards if `b` is positive or upwards if `b` is negative.\n  It is implemented as `Int.ediv`, the unique function satisfiying\n  `a % b + b * (a / b) = a` and `0 ≤ a % b < natAbs b` for `b ≠ 0`.\n  Other rounding conventions are available using the functions\n  `Int.fdiv` (floor rounding) and `Int.div` (truncation rounding).\n* For `Float`, `a / 0` follows the IEEE 754 semantics for division,\n  usually resulting in `inf` or `nan`. ",
+                                        "children": [
+                                            {
+                                                "formal_content": "<SLOT>^<SLOT>",
+                                                "hover_information": "```lean\nℝ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. ",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "c",
+                                                        "hover_information": "```lean\nc : ℝ\n```",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "2",
+                                                        "hover_information": "```lean\n2 : ℕ\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "formal_content": "d",
+                                                "hover_information": "```lean\nd : ℝ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "<SLOT> / <SLOT>",
+                                "hover_information": "```lean\nℝ\n```\n***\n`a / b` computes the result of dividing `a` by `b`.\nThe meaning of this notation is type-dependent.\n* For most types like `Nat`, `Int`, `Rat`, `Real`, `a / 0` is defined to be `0`.\n* For `Nat`, `a / b` rounds downwards.\n* For `Int`, `a / b` rounds downwards if `b` is positive or upwards if `b` is negative.\n  It is implemented as `Int.ediv`, the unique function satisfiying\n  `a % b + b * (a / b) = a` and `0 ≤ a % b < natAbs b` for `b ≠ 0`.\n  Other rounding conventions are available using the functions\n  `Int.fdiv` (floor rounding) and `Int.div` (truncation rounding).\n* For `Float`, `a / 0` follows the IEEE 754 semantics for division,\n  usually resulting in `inf` or `nan`. ",
+                                "children": [
+                                    {
+                                        "formal_content": "<SLOT>^<SLOT>",
+                                        "hover_information": "```lean\nℝ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. ",
+                                        "children": [
+                                            {
+                                                "formal_content": "d",
+                                                "hover_information": "```lean\nd : ℝ\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "2",
+                                                "hover_information": "```lean\n2 : ℕ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "a",
+                                        "hover_information": "```lean\na : ℝ\n```",
+                                        "children": []
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "formal_content": "<SLOT> + <SLOT>",
+                        "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                        "children": [
+                            {
+                                "formal_content": "<SLOT> + <SLOT>",
+                                "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                "children": [
+                                    {
+                                        "formal_content": "<SLOT> + <SLOT>",
+                                        "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                        "children": [
+                                            {
+                                                "formal_content": "a",
+                                                "hover_information": "```lean\na : ℝ\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "b",
+                                                "hover_information": "```lean\nb : ℝ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "c",
+                                        "hover_information": "```lean\nc : ℝ\n```",
+                                        "children": []
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "d",
+                                "hover_information": "```lean\nd : ℝ\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

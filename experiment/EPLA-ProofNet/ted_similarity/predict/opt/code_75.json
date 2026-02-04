@@ -1,0 +1,222 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\nopen Set Filter Metric TopologicalSpace Topology\nopen scoped ENNReal\n",
+        "formal_statement": "theorem limsup_add_le_add_limsup {α} {f g : Filter α} {a b : α → ℝ} (h : ¬(IsBot f ∧ IsTop g)) : limsup (fun x => a x + b x) f ≤ limsup a f + limsup b g := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> <SLOT> <SLOT> <SLOT> : <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "{<SLOT>}",
+                "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n",
+                "children": [
+                    {
+                        "formal_content": "α",
+                        "hover_information": "```lean\nα : Type u_1\n```",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "formal_content": "{<SLOT> <SLOT> : <SLOT>}",
+                "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n",
+                "children": [
+                    {
+                        "formal_content": "f",
+                        "hover_information": "```lean\nf : Filter α\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "g",
+                        "hover_information": "```lean\ng : Filter α\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Filter <SLOT>",
+                        "hover_information": "```lean\nFilter.{u_1} (α : Type u_1) : Type u_1\n```\n***\nA filter `F` on a type `α` is a collection of sets of `α` which contains the whole `α`,\nis upwards-closed, and is stable under intersection. We do not forbid this collection to be\nall sets of `α`. \n***\n*import Mathlib.Order.Filter.Basic*```lean\nType u_1\n```",
+                        "children": [
+                            {
+                                "formal_content": "α",
+                                "hover_information": "```lean\nα : Type u_1\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "{<SLOT> <SLOT> : <SLOT>}",
+                "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n",
+                "children": [
+                    {
+                        "formal_content": "a",
+                        "hover_information": "```lean\na : α → ℝ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "b",
+                        "hover_information": "```lean\nb : α → ℝ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> → <SLOT>",
+                        "hover_information": "```lean\nType u_1\n```",
+                        "children": [
+                            {
+                                "formal_content": "α",
+                                "hover_information": "```lean\nα : Type u_1\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "ℝ",
+                                "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "h",
+                        "hover_information": "```lean\nh : ¬(IsBot f ∧ IsTop g)\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "¬<SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\n`Not p`, or `¬p`, is the negation of `p`. It is defined to be `p → False`,\nso if your goal is `¬p` you can use `intro h` to turn the goal into\n`h : p ⊢ False`, and if you have `hn : ¬p` and `h : p` then `hn h : False`\nand `(hn h).elim` will prove anything.\nFor more information: [Propositional Logic](https://lean-lang.org/theorem_proving_in_lean4/propositions_and_proofs.html#propositional-logic)\n",
+                        "children": [
+                            {
+                                "formal_content": "<SLOT> ∧ <SLOT>",
+                                "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n",
+                                "children": [
+                                    {
+                                        "formal_content": "IsBot <SLOT>",
+                                        "hover_information": "```lean\nIsBot.{u_1} {α : Type u_1} [LE α] (a : α) : Prop\n```\n***\n`a : α` is a bottom element of `α` if it is less than or equal to any other element of `α`.\nThis predicate is roughly an unbundled version of `OrderBot`, except that a preorder may have\nseveral bottom elements. When `α` is linear, this is useful to make a case disjunction on\n`NoMinOrder α` within a proof. \n***\n*import Mathlib.Order.Max*```lean\nProp\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "f",
+                                                "hover_information": "```lean\nf : Filter α\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "IsTop <SLOT>",
+                                        "hover_information": "```lean\nIsTop.{u_1} {α : Type u_1} [LE α] (a : α) : Prop\n```\n***\n`a : α` is a top element of `α` if it is greater than or equal to any other element of `α`.\nThis predicate is roughly an unbundled version of `OrderBot`, except that a preorder may have\nseveral top elements. When `α` is linear, this is useful to make a case disjunction on\n`NoMaxOrder α` within a proof. \n***\n*import Mathlib.Order.Max*```lean\nProp\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "g",
+                                                "hover_information": "```lean\ng : Filter α\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> ≤ <SLOT>",
+                "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` ",
+                "children": [
+                    {
+                        "formal_content": "limsup <SLOT> <SLOT>",
+                        "hover_information": "```lean\nFilter.limsup.{u_2, u_1} {α : Type u_1} {β : Type u_2} [ConditionallyCompleteLattice α] (u : β → α) (f : Filter β) : α\n```\n***\nThe `limsup` of a function `u` along a filter `f` is the infimum of the `a` such that,\neventually for `f`, holds `u x ≤ a`. \n***\n*import Mathlib.Order.LiminfLimsup*```lean\nℝ\n```",
+                        "children": [
+                            {
+                                "formal_content": "fun <SLOT> => <SLOT>",
+                                "hover_information": "```lean\nα → ℝ\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "x",
+                                        "hover_information": "```lean\nx : α\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "<SLOT> + <SLOT>",
+                                        "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                        "children": [
+                                            {
+                                                "formal_content": "a <SLOT>",
+                                                "hover_information": "```lean\na : α → ℝ\n``````lean\nℝ\n```",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "x",
+                                                        "hover_information": "```lean\nx : α\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "formal_content": "b <SLOT>",
+                                                "hover_information": "```lean\nb : α → ℝ\n``````lean\nℝ\n```",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "x",
+                                                        "hover_information": "```lean\nx : α\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "f",
+                                "hover_information": "```lean\nf : Filter α\n```",
+                                "children": []
+                            }
+                        ]
+                    },
+                    {
+                        "formal_content": "<SLOT> + <SLOT>",
+                        "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                        "children": [
+                            {
+                                "formal_content": "limsup <SLOT> <SLOT>",
+                                "hover_information": "```lean\nFilter.limsup.{u_2, u_1} {α : Type u_1} {β : Type u_2} [ConditionallyCompleteLattice α] (u : β → α) (f : Filter β) : α\n```\n***\nThe `limsup` of a function `u` along a filter `f` is the infimum of the `a` such that,\neventually for `f`, holds `u x ≤ a`. \n***\n*import Mathlib.Order.LiminfLimsup*```lean\nℝ\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "a",
+                                        "hover_information": "```lean\na : α → ℝ\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "f",
+                                        "hover_information": "```lean\nf : Filter α\n```",
+                                        "children": []
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "limsup <SLOT> <SLOT>",
+                                "hover_information": "```lean\nFilter.limsup.{u_2, u_1} {α : Type u_1} {β : Type u_2} [ConditionallyCompleteLattice α] (u : β → α) (f : Filter β) : α\n```\n***\nThe `limsup` of a function `u` along a filter `f` is the infimum of the `a` such that,\neventually for `f`, holds `u x ≤ a`. \n***\n*import Mathlib.Order.LiminfLimsup*```lean\nℝ\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "b",
+                                        "hover_information": "```lean\nb : α → ℝ\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "g",
+                                        "hover_information": "```lean\ng : Filter α\n```",
+                                        "children": []
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

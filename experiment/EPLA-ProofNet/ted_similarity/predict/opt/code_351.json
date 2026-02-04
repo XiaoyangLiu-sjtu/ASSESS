@@ -1,0 +1,99 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\nimport Aesop\n\nset_option maxHeartbeats 0\n\nopen BigOperators Real Nat Topology Rat\n\n",
+        "formal_statement": "theorem test_problem (a b : ℤ) (h : (a : GaussianInt) ∣ (b : GaussianInt)) : a ∣ b := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> <SLOT> : <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "<SLOT> <SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "a",
+                        "hover_information": "```lean\na : ℤ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "b",
+                        "hover_information": "```lean\nb : ℤ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "ℤ",
+                        "hover_information": "```lean\nInt : Type\n```\n***\nThe type of integers. It is defined as an inductive type based on the\nnatural number type `Nat` featuring two constructors: \"a natural\nnumber is an integer\", and \"the negation of a successor of a natural\nnumber is an integer\". The former represents integers between `0`\n(inclusive) and `∞`, and the latter integers between `-∞` and `-1`\n(inclusive).\n\nThis type is special-cased by the compiler. The runtime has a special\nrepresentation for `Int` which stores \"small\" signed numbers directly,\nand larger numbers use an arbitrary precision \"bignum\" library\n(usually [GMP](https://gmplib.org/)). A \"small number\" is an integer\nthat can be encoded with 63 bits (31 bits on 32-bits architectures).\n\n***\n*import Init.Data.Int.Basic*",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "h",
+                        "hover_information": "```lean\nh : ↑a ∣ ↑b\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "<SLOT> ∣ <SLOT>",
+                        "hover_information": "```lean\nProp\n```\n***\nDivisibility. `a ∣ b` (typed as `\\|`) means that there is some `c` such that `b = a * c`. ",
+                        "children": [
+                            {
+                                "formal_content": "<SLOT> : <SLOT>",
+                                "hover_information": "```lean\nGaussianInt\n```\n***\nType ascription notation: `(0 : Int)` instructs Lean to process `0` as a value of type `Int`.\nAn empty type ascription `(e :)` elaborates `e` without the expected type.\nThis is occasionally useful when Lean's heuristics for filling arguments from the expected type\ndo not yield the right result.\n",
+                                "children": [
+                                    {
+                                        "formal_content": "a",
+                                        "hover_information": "```lean\na : ℤ\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "GaussianInt",
+                                        "hover_information": "```lean\nGaussianInt : Type\n```\n***\nThe Gaussian integers, defined as `ℤ√(-1)`. \n***\n*import Mathlib.NumberTheory.Zsqrtd.GaussianInt*",
+                                        "children": []
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "<SLOT> : <SLOT>",
+                                "hover_information": "```lean\nGaussianInt\n```\n***\nType ascription notation: `(0 : Int)` instructs Lean to process `0` as a value of type `Int`.\nAn empty type ascription `(e :)` elaborates `e` without the expected type.\nThis is occasionally useful when Lean's heuristics for filling arguments from the expected type\ndo not yield the right result.\n",
+                                "children": [
+                                    {
+                                        "formal_content": "b",
+                                        "hover_information": "```lean\nb : ℤ\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "GaussianInt",
+                                        "hover_information": "```lean\nGaussianInt : Type\n```\n***\nThe Gaussian integers, defined as `ℤ√(-1)`. \n***\n*import Mathlib.NumberTheory.Zsqrtd.GaussianInt*",
+                                        "children": []
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> ∣ <SLOT>",
+                "hover_information": "```lean\nProp\n```\n***\nDivisibility. `a ∣ b` (typed as `\\|`) means that there is some `c` such that `b = a * c`. ",
+                "children": [
+                    {
+                        "formal_content": "a",
+                        "hover_information": "```lean\na : ℤ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "b",
+                        "hover_information": "```lean\nb : ℤ\n```",
+                        "children": []
+                    }
+                ]
+            }
+        ]
+    }
+]

@@ -1,0 +1,139 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib",
+        "formal_statement": "theorem my_favorite_theorem : (∑ x in Finset.filter (λ x => 0 < x) (Finset.range 1000), Nat.gcd (12 * x + 7) (5 * x + 2)) = 12 := by sorry"
+    },
+    {
+        "formal_content": ": <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "<SLOT> = <SLOT>",
+                "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n",
+                "children": [
+                    {
+                        "formal_content": "∑ <SLOT> in <SLOT>, <SLOT>",
+                        "hover_information": "```lean\nℕ\n```\n***\n(Deprecated, use `∑ x ∈ s, f x`)\n`∑ x in s, f x` is notation for `Finset.sum s f`. It is the sum of `f x`,\nwhere `x` ranges over the finite set `s`. ",
+                        "children": [
+                            {
+                                "formal_content": "x",
+                                "hover_information": "```lean\nx : ℕ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "Finset.filter <SLOT> <SLOT>",
+                                "hover_information": "```lean\nFinset.filter.{u_1} {α : Type u_1} (p : α → Prop) [DecidablePred p] (s : Finset α) : Finset α\n```\n***\n`Finset.filter p s` is the set of elements of `s` that satisfy `p`.\n\nFor example, one can use `s.filter (· ∈ t)` to get the intersection of `s` with `t : Set α`\nas a `Finset α` (when a `DecidablePred (· ∈ t)` instance is available). \n***\n*import Mathlib.Data.Finset.Basic*```lean\nFinset ℕ\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "λ <SLOT> => <SLOT>",
+                                        "hover_information": "```lean\nℕ → Prop\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "x",
+                                                "hover_information": "```lean\nx : ℕ\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "<SLOT> < <SLOT>",
+                                                "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` ",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "0",
+                                                        "hover_information": "```lean\n0 : ℕ\n```",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "x",
+                                                        "hover_information": "```lean\nx : ℕ\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "Finset.range <SLOT>",
+                                        "hover_information": "```lean\nFinset.range (n : ℕ) : Finset ℕ\n```\n***\n`range n` is the set of natural numbers less than `n`. \n***\n*import Mathlib.Data.Finset.Basic*```lean\nFinset ℕ\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "1000",
+                                                "hover_information": "```lean\n1000 : ℕ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "Nat.gcd <SLOT> <SLOT>",
+                                "hover_information": "```lean\nNat.gcd (m n : ℕ) : ℕ\n```\n***\nComputes the greatest common divisor of two natural numbers.\n\nThis reference implementation via the Euclidean algorithm\nis overridden in both the kernel and the compiler to efficiently\nevaluate using the \"bignum\" representation (see `Nat`).\nThe definition provided here is the logical model\n(and it is soundness-critical that they coincide).\n\nThe GCD of two natural numbers is the largest natural number\nthat divides both arguments.\nIn particular, the GCD of a number and `0` is the number itself:\n```\nexample : Nat.gcd 10 15 = 5 := rfl\nexample : Nat.gcd 0 5 = 5 := rfl\nexample : Nat.gcd 7 0 = 7 := rfl\n```\n\n***\n*import Init.Data.Nat.Gcd*```lean\nℕ\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "<SLOT> + <SLOT>",
+                                        "hover_information": "```lean\nℕ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                        "children": [
+                                            {
+                                                "formal_content": "<SLOT> * <SLOT>",
+                                                "hover_information": "```lean\nℕ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "12",
+                                                        "hover_information": "```lean\n12 : ℕ\n```",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "x",
+                                                        "hover_information": "```lean\nx : ℕ\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "formal_content": "7",
+                                                "hover_information": "```lean\n7 : ℕ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "<SLOT> + <SLOT>",
+                                        "hover_information": "```lean\nℕ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                        "children": [
+                                            {
+                                                "formal_content": "<SLOT> * <SLOT>",
+                                                "hover_information": "```lean\nℕ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "5",
+                                                        "hover_information": "```lean\n5 : ℕ\n```",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "x",
+                                                        "hover_information": "```lean\nx : ℕ\n```",
+                                                        "children": []
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "formal_content": "2",
+                                                "hover_information": "```lean\n2 : ℕ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "formal_content": "12",
+                        "hover_information": "```lean\n12 : ℕ\n```",
+                        "children": []
+                    }
+                ]
+            }
+        ]
+    }
+]

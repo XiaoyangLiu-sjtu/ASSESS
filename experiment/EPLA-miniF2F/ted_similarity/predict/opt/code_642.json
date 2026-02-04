@@ -1,0 +1,45 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\nimport Aesop\n\nset_option maxHeartbeats 0\n\nopen BigOperators Real Nat Topology Rat\n\n",
+        "formal_statement": "theorem test_problem : 5^999999 ≡ 6 [MOD 7] := by sorry"
+    },
+    {
+        "formal_content": ": <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "<SLOT> ≡ <SLOT> [MOD <SLOT>]",
+                "hover_information": "```lean\nProp\n```\n***\nModular equality. `n.ModEq a b`, or `a ≡ b [MOD n]`, means that `a - b` is a multiple of `n`. ",
+                "children": [
+                    {
+                        "formal_content": "<SLOT>^<SLOT>",
+                        "hover_information": "```lean\nℕ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. ",
+                        "children": [
+                            {
+                                "formal_content": "5",
+                                "hover_information": "```lean\n5 : ℕ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "999999",
+                                "hover_information": "```lean\n999999 : ℕ\n```",
+                                "children": []
+                            }
+                        ]
+                    },
+                    {
+                        "formal_content": "6",
+                        "hover_information": "```lean\n6 : ℕ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "7",
+                        "hover_information": "```lean\n7 : ℕ\n```",
+                        "children": []
+                    }
+                ]
+            }
+        ]
+    }
+]

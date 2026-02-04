@@ -1,0 +1,14 @@
+{":": [[6, 22], [6, 75]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"Tendsto   ": [[6, 24], [6, 75]], "hover_information": "```lean\nFilter.Tendsto.{u, v} {α : Type u} {β : Type v} (f : α → β) (l₁ : Filter α) (l₂ : Filter β) : Prop\n```\n***\n`Filter.Tendsto` is the generic \"limit of a function\" predicate.\n`Tendsto f l₁ l₂` asserts that for every `l₂` neighborhood `a`,\nthe `f`-preimage of `a` is an `l₁` neighborhood. \n***\n*import Mathlib.Order.Filter.Basic*```lean\nProp\n```"}
+{"λ    => ": [[6, 33], [6, 66]], "hover_information": "```lean\nℝ → ℝ\n```"}
+{":": [[6, 35], [6, 42]], "hover_information": "Type ascription notation: `(0 : Int)` instructs Lean to process `0` as a value of type `Int`.\nAn empty type ascription `(e :)` elaborates `e` without the expected type.\nThis is occasionally useful when Lean's heuristics for filling arguments from the expected type\ndo not yield the right result.\n"}
+{"n": [[6, 36], [6, 37]], "hover_information": "```lean\nn : ℝ\n```"}
+{"ℝ": [[6, 40], [6, 41]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{"sqrt ": [[6, 47], [6, 61]], "hover_information": "```lean\nReal.sqrt (x : ℝ) : ℝ\n```\n***\nThe square root of a real number. This returns 0 for negative inputs.\n\nThis has notation `√x`. Note that `√x⁻¹` is parsed as `√(x⁻¹)`. \n***\n*import Mathlib.Data.Real.Sqrt*```lean\nℝ\n```"}
+{" - ": [[6, 47], [6, 65]], "hover_information": "```lean\nℝ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. "}
+{"n": [[6, 53], [6, 54]], "hover_information": "```lean\nn : ℝ\n```"}
+{"^": [[6, 53], [6, 56]], "hover_information": "```lean\nℝ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[6, 53], [6, 60]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"2": [[6, 55], [6, 56]], "hover_information": "```lean\n2 : ℕ\n```"}
+{"n": [[6, 59], [6, 60]], "hover_information": "```lean\nn : ℝ\n```"}
+{"n": [[6, 64], [6, 65]], "hover_information": "```lean\nn : ℝ\n```"}

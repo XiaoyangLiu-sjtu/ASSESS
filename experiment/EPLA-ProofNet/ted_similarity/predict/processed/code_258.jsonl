@@ -1,0 +1,45 @@
+{"{:}": [[2, 28], [2, 40]], "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n"}
+{":": [[2, 28], [2, 204]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"X": [[2, 29], [2, 30]], "hover_information": "```lean\nX : Type u_2\n```"}
+{"Type _": [[2, 33], [2, 39]], "hover_information": "A type universe. `Type ≡ Type 0`, `Type u ≡ Sort (u + 1)`. "}
+{"[]": [[2, 41], [2, 61]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"TopologicalSpace ": [[2, 42], [2, 60]], "hover_information": "```lean\nTopologicalSpace.{u} (X : Type u) : Type u\n```\n***\nA topology on `X`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nType u_2\n```"}
+{"X": [[2, 59], [2, 60]], "hover_information": "```lean\nX : Type u_2\n```"}
+{":": [[2, 62], [2, 73]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"A": [[2, 63], [2, 64]], "hover_information": "```lean\nA : Set X\n```"}
+{"Set ": [[2, 67], [2, 72]], "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType u_2\n```"}
+{"X": [[2, 71], [2, 72]], "hover_information": "```lean\nX : Type u_2\n```"}
+{":": [[2, 74], [2, 94]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hA": [[2, 75], [2, 77]], "hover_information": "```lean\nhA : IsConnected A\n```"}
+{"IsConnected ": [[2, 80], [2, 93]], "hover_information": "```lean\nIsConnected.{u} {α : Type u} [TopologicalSpace α] (s : Set α) : Prop\n```\n***\nA connected set is one that is nonempty and where there is no non-trivial open partition. \n***\n*import Mathlib.Topology.Connected.Basic*```lean\nProp\n```"}
+{"A": [[2, 92], [2, 93]], "hover_information": "```lean\nA : Set X\n```"}
+{":": [[2, 95], [2, 111]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"Aα": [[2, 96], [2, 98]], "hover_information": "```lean\nAα : ι → Set X\n```"}
+{"ι": [[2, 101], [2, 102]], "hover_information": "```lean\nι : Sort u_1\n```"}
+{" → ": [[2, 101], [2, 110]], "hover_information": "```lean\nSort (max (u_2 + 1) u_1)\n```"}
+{"Set ": [[2, 105], [2, 110]], "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType u_2\n```"}
+{"X": [[2, 109], [2, 110]], "hover_information": "```lean\nX : Type u_2\n```"}
+{":": [[2, 112], [2, 143]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hAα": [[2, 113], [2, 116]], "hover_information": "```lean\nhAα : ∀ (α : ι), IsConnected (Aα α)\n```"}
+{"∀ , ": [[2, 119], [2, 142]], "hover_information": "```lean\nProp\n```"}
+{"α": [[2, 121], [2, 122]], "hover_information": "```lean\nα : ι\n```"}
+{"IsConnected ": [[2, 124], [2, 142]], "hover_information": "```lean\nIsConnected.{u} {α : Type u} [TopologicalSpace α] (s : Set α) : Prop\n```\n***\nA connected set is one that is nonempty and where there is no non-trivial open partition. \n***\n*import Mathlib.Topology.Connected.Basic*```lean\nProp\n```"}
+{"Aα ": [[2, 137], [2, 141]], "hover_information": "```lean\nAα : ι → Set X\n``````lean\nSet X\n```"}
+{"α": [[2, 140], [2, 141]], "hover_information": "```lean\nα : ι\n```"}
+{":": [[2, 144], [2, 174]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"h": [[2, 145], [2, 146]], "hover_information": "```lean\nh : ∀ (α : ι), (A ∩ Aα α).Nonempty\n```"}
+{"∀ , ": [[2, 149], [2, 173]], "hover_information": "```lean\nProp\n```"}
+{"α": [[2, 151], [2, 152]], "hover_information": "```lean\nα : ι\n```"}
+{".": [[2, 154], [2, 173]], "hover_information": "```lean\nProp\n```\n***\nThe *extended field notation* `e.f` is roughly short for `T.f e` where `T` is the type of `e`.\nMore precisely,\n* if `e` is of a function type, `e.f` is translated to `Function.f (p := e)`\n  where `p` is the first explicit parameter of function type\n* if `e` is of a named type `T ...` and there is a declaration `T.f` (possibly from `export`),\n  `e.f` is translated to `T.f (p := e)` where `p` is the first explicit parameter of type `T ...`\n* otherwise, if `e` is of a structure type,\n  the above is repeated for every base type of the structure.\n\nThe field index notation `e.i`, where `i` is a positive number,\nis short for accessing the `i`-th field (1-indexed) of `e` if it is of a structure type. "}
+{"A": [[2, 155], [2, 156]], "hover_information": "```lean\nA : Set X\n```"}
+{" ∩ ": [[2, 155], [2, 163]], "hover_information": "```lean\nSet X\n```\n***\n`a ∩ b` is the intersection of`a` and `b`. "}
+{"Aα ": [[2, 159], [2, 163]], "hover_information": "```lean\nAα : ι → Set X\n``````lean\nSet X\n```"}
+{"α": [[2, 162], [2, 163]], "hover_information": "```lean\nα : ι\n```"}
+{"Nonempty": [[2, 165], [2, 173]], "hover_information": "```lean\nSet.Nonempty.{u_1} {α : Type u_1} (s : Set α) : Prop\n```\n***\nThe property `s.Nonempty` expresses the fact that the set `s` is not empty. It should be used\nin theorem assumptions instead of `∃ x, x ∈ s` or `s ≠ ∅` as it gives access to a nice API thanks\nto the dot notation. \n***\n*import Mathlib.Init.Set*"}
+{"IsConnected ": [[2, 177], [2, 204]], "hover_information": "```lean\nIsConnected.{u} {α : Type u} [TopologicalSpace α] (s : Set α) : Prop\n```\n***\nA connected set is one that is nonempty and where there is no non-trivial open partition. \n***\n*import Mathlib.Topology.Connected.Basic*```lean\nProp\n```"}
+{"A": [[2, 190], [2, 191]], "hover_information": "```lean\nA : Set X\n```"}
+{" ∪ ": [[2, 190], [2, 203]], "hover_information": "```lean\nSet X\n```\n***\n`a ∪ b` is the union of`a` and `b`. "}
+{"⋃ , ": [[2, 194], [2, 203]], "hover_information": "```lean\nSet X\n```\n***\nNotation for `Set.iUnion`. Indexed union of a family of sets "}
+{"α": [[2, 196], [2, 197]], "hover_information": "```lean\nα : ι\n```"}
+{"Aα ": [[2, 199], [2, 203]], "hover_information": "```lean\nAα : ι → Set X\n``````lean\nSet X\n```"}
+{"α": [[2, 202], [2, 203]], "hover_information": "```lean\nα : ι\n```"}

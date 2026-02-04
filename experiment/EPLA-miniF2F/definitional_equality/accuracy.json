@@ -1,0 +1,13 @@
+{
+    "definitional_equality": {
+        "true_positive": 200,
+        "true_negative": 211,
+        "false_positive": 6,
+        "false_negative": 414,
+        "total": 831,
+        "precision": 0.970873786407767,
+        "recall": 0.3257328990228013,
+        "accuracy": 0.49458483754512633,
+        "kappa": 0.18539299618160254
+    }
+}

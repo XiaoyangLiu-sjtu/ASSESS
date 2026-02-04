@@ -1,0 +1,89 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\nopen BigOperators\nopen Real Nat Topology\n\n",
+        "formal_statement": "theorem my_favorite_theorem : 16 ^ 17 * 17 ^ 18 * 18 ^ 19 ≡ 8 [ZMOD 10] := by sorry"
+    },
+    {
+        "formal_content": ": <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "<SLOT> ≡ <SLOT> [ZMOD <SLOT>]",
+                "hover_information": "```lean\nProp\n```\n***\n`a ≡ b [ZMOD n]` when `a % n = b % n`. ",
+                "children": [
+                    {
+                        "formal_content": "<SLOT> * <SLOT>",
+                        "hover_information": "```lean\nℤ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                        "children": [
+                            {
+                                "formal_content": "<SLOT> * <SLOT>",
+                                "hover_information": "```lean\nℤ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                                "children": [
+                                    {
+                                        "formal_content": "<SLOT> ^ <SLOT>",
+                                        "hover_information": "```lean\nℤ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. ",
+                                        "children": [
+                                            {
+                                                "formal_content": "16",
+                                                "hover_information": "```lean\n16 : ℤ\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "17",
+                                                "hover_information": "```lean\n17 : ℕ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "<SLOT> ^ <SLOT>",
+                                        "hover_information": "```lean\nℤ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. ",
+                                        "children": [
+                                            {
+                                                "formal_content": "17",
+                                                "hover_information": "```lean\n17 : ℤ\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "18",
+                                                "hover_information": "```lean\n18 : ℕ\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "<SLOT> ^ <SLOT>",
+                                "hover_information": "```lean\nℤ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. ",
+                                "children": [
+                                    {
+                                        "formal_content": "18",
+                                        "hover_information": "```lean\n18 : ℤ\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "19",
+                                        "hover_information": "```lean\n19 : ℕ\n```",
+                                        "children": []
+                                    }
+                                ]
+                            }
+                        ]
+                    },
+                    {
+                        "formal_content": "8",
+                        "hover_information": "```lean\n8 : ℤ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "10",
+                        "hover_information": "```lean\n10 : ℤ\n```",
+                        "children": []
+                    }
+                ]
+            }
+        ]
+    }
+]

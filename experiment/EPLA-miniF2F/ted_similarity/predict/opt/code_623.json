@@ -1,0 +1,29 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\nimport Aesop\n\nset_option maxHeartbeats 0\n\nopen BigOperators Real Nat Topology Rat\n\n",
+        "formal_statement": "theorem test_problem : ∃ (A B C : ℕ), -- A, B, C are digits from 1 to 9 1 ≤ A ∧ A ≤ 9 ∧ 1 ≤ B ∧ B ≤ 9 ∧ 1 ≤ C ∧ C ≤ 9 ∧ -- A, B, C are distinct A ≠ B ∧ B ≠ C ∧ A ≠ C ∧ -- The equations A + B = C ∧ 11 * A - B = 2 * C ∧ C * B = 11 * A + A ∧ -- The sum equals 8 A + B + C = 8 := by sorry"
+    },
+    {
+        "formal_content": ": <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "∃ <SLOT> <SLOT> C : ℕ,",
+                "hover_information": "```lean\nProp\n```",
+                "children": [
+                    {
+                        "formal_content": "A",
+                        "hover_information": "```lean\nA : ℕ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "B",
+                        "hover_information": "```lean\nB : ℕ\n```",
+                        "children": []
+                    }
+                ]
+            }
+        ]
+    }
+]

@@ -1,0 +1,32 @@
+{":": [[8, 51], [8, 60]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{":": [[8, 51], [8, 138]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"a": [[8, 52], [8, 53]], "hover_information": "```lean\na : ℝ\n```"}
+{"b": [[8, 54], [8, 55]], "hover_information": "```lean\nb : ℝ\n```"}
+{"ℝ": [[8, 58], [8, 59]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{"abs ": [[8, 63], [8, 74]], "hover_information": "```lean\nabs.{u_1} {α : Type u_1} [Lattice α] [AddGroup α] (a : α) : α\n```\n***\n`abs a` is the absolute value of `a`\n***\n*import Mathlib.Algebra.Order.Group.Abs*```lean\nℝ\n```"}
+{" / ": [[8, 63], [8, 94]], "hover_information": "```lean\nℝ\n```\n***\n`a / b` computes the result of dividing `a` by `b`.\nThe meaning of this notation is type-dependent.\n* For most types like `Nat`, `Int`, `Rat`, `Real`, `a / 0` is defined to be `0`.\n* For `Nat`, `a / b` rounds downwards.\n* For `Int`, `a / b` rounds downwards if `b` is positive or upwards if `b` is negative.\n  It is implemented as `Int.ediv`, the unique function satisfiying\n  `a % b + b * (a / b) = a` and `0 ≤ a % b < natAbs b` for `b ≠ 0`.\n  Other rounding conventions are available using the functions\n  `Int.fdiv` (floor rounding) and `Int.div` (truncation rounding).\n* For `Float`, `a / 0` follows the IEEE 754 semantics for division,\n  usually resulting in `inf` or `nan`. "}
+{" ≤ ": [[8, 63], [8, 138]], "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` "}
+{"a": [[8, 68], [8, 69]], "hover_information": "```lean\na : ℝ\n```"}
+{" + ": [[8, 68], [8, 73]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"b": [[8, 72], [8, 73]], "hover_information": "```lean\nb : ℝ\n```"}
+{"1": [[8, 78], [8, 79]], "hover_information": "```lean\n1 : ℝ\n```"}
+{" + ": [[8, 78], [8, 93]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"abs ": [[8, 82], [8, 93]], "hover_information": "```lean\nabs.{u_1} {α : Type u_1} [Lattice α] [AddGroup α] (a : α) : α\n```\n***\n`abs a` is the absolute value of `a`\n***\n*import Mathlib.Algebra.Order.Group.Abs*```lean\nℝ\n```"}
+{"a": [[8, 87], [8, 88]], "hover_information": "```lean\na : ℝ\n```"}
+{" + ": [[8, 87], [8, 92]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"b": [[8, 91], [8, 92]], "hover_information": "```lean\nb : ℝ\n```"}
+{"abs ": [[8, 97], [8, 102]], "hover_information": "```lean\nabs.{u_1} {α : Type u_1} [Lattice α] [AddGroup α] (a : α) : α\n```\n***\n`abs a` is the absolute value of `a`\n***\n*import Mathlib.Algebra.Order.Group.Abs*```lean\nℝ\n```"}
+{" / ": [[8, 97], [8, 116]], "hover_information": "```lean\nℝ\n```\n***\n`a / b` computes the result of dividing `a` by `b`.\nThe meaning of this notation is type-dependent.\n* For most types like `Nat`, `Int`, `Rat`, `Real`, `a / 0` is defined to be `0`.\n* For `Nat`, `a / b` rounds downwards.\n* For `Int`, `a / b` rounds downwards if `b` is positive or upwards if `b` is negative.\n  It is implemented as `Int.ediv`, the unique function satisfiying\n  `a % b + b * (a / b) = a` and `0 ≤ a % b < natAbs b` for `b ≠ 0`.\n  Other rounding conventions are available using the functions\n  `Int.fdiv` (floor rounding) and `Int.div` (truncation rounding).\n* For `Float`, `a / 0` follows the IEEE 754 semantics for division,\n  usually resulting in `inf` or `nan`. "}
+{" + ": [[8, 97], [8, 138]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"a": [[8, 101], [8, 102]], "hover_information": "```lean\na : ℝ\n```"}
+{"1": [[8, 106], [8, 107]], "hover_information": "```lean\n1 : ℝ\n```"}
+{" + ": [[8, 106], [8, 115]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"abs ": [[8, 110], [8, 115]], "hover_information": "```lean\nabs.{u_1} {α : Type u_1} [Lattice α] [AddGroup α] (a : α) : α\n```\n***\n`abs a` is the absolute value of `a`\n***\n*import Mathlib.Algebra.Order.Group.Abs*```lean\nℝ\n```"}
+{"a": [[8, 114], [8, 115]], "hover_information": "```lean\na : ℝ\n```"}
+{"abs ": [[8, 119], [8, 124]], "hover_information": "```lean\nabs.{u_1} {α : Type u_1} [Lattice α] [AddGroup α] (a : α) : α\n```\n***\n`abs a` is the absolute value of `a`\n***\n*import Mathlib.Algebra.Order.Group.Abs*```lean\nℝ\n```"}
+{" / ": [[8, 119], [8, 138]], "hover_information": "```lean\nℝ\n```\n***\n`a / b` computes the result of dividing `a` by `b`.\nThe meaning of this notation is type-dependent.\n* For most types like `Nat`, `Int`, `Rat`, `Real`, `a / 0` is defined to be `0`.\n* For `Nat`, `a / b` rounds downwards.\n* For `Int`, `a / b` rounds downwards if `b` is positive or upwards if `b` is negative.\n  It is implemented as `Int.ediv`, the unique function satisfiying\n  `a % b + b * (a / b) = a` and `0 ≤ a % b < natAbs b` for `b ≠ 0`.\n  Other rounding conventions are available using the functions\n  `Int.fdiv` (floor rounding) and `Int.div` (truncation rounding).\n* For `Float`, `a / 0` follows the IEEE 754 semantics for division,\n  usually resulting in `inf` or `nan`. "}
+{"b": [[8, 123], [8, 124]], "hover_information": "```lean\nb : ℝ\n```"}
+{"1": [[8, 128], [8, 129]], "hover_information": "```lean\n1 : ℝ\n```"}
+{" + ": [[8, 128], [8, 137]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"abs ": [[8, 132], [8, 137]], "hover_information": "```lean\nabs.{u_1} {α : Type u_1} [Lattice α] [AddGroup α] (a : α) : α\n```\n***\n`abs a` is the absolute value of `a`\n***\n*import Mathlib.Algebra.Order.Group.Abs*```lean\nℝ\n```"}
+{"b": [[8, 136], [8, 137]], "hover_information": "```lean\nb : ℝ\n```"}

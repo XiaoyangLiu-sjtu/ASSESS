@@ -1,0 +1,35 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\nimport Aesop\n\nset_option maxHeartbeats 0\n\nopen BigOperators Real Nat Topology Rat\n\n",
+        "formal_statement": "theorem test_problem : let R := MvPolynomial ℕ ℤ let I : Ideal R := Ideal.span {p | ∃ k : ℕ, k ≥ 1 ∧ p = MvPolynomial.X (2*k-1) * MvPolynomial.X (2*k)} let S := R ⧸ I Set.Infinite {q : Ideal S | q.IsPrime ∧ ∀ p : Ideal S, p.IsPrime → q ≤ p → p = q ∨ q < p} := by sorry"
+    },
+    {
+        "formal_content": ": <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "let <SLOT>",
+                "hover_information": "```lean\nSort u_1\n```\n***\n`let` is used to declare a local definition. Example:\n```\nlet x := 1\nlet y := x + 1\nx + y\n```\nSince functions are first class citizens in Lean, you can use `let` to declare\nlocal functions too.\n```\nlet double := fun x => 2*x\ndouble (double 3)\n```\nFor recursive definitions, you should use `let rec`.\nYou can also perform pattern matching using `let`. For example,\nassume `p` has type `Nat × Nat`, then you can write\n```\nlet (x, y) := p\nx + y\n```\n",
+                "children": [
+                    {
+                        "formal_content": "<SLOT> := <SLOT>",
+                        "hover_information": "`letDecl` matches the body of a let declaration `let f x1 x2 := e`,\n`let pat := e` (where `pat` is an arbitrary term) or `let f | pat1 => e1 | pat2 => e2 ...`\n(a pattern matching declaration), except for the `let` keyword itself.\n`let rec` declarations are not handled here. ",
+                        "children": [
+                            {
+                                "formal_content": "R",
+                                "hover_information": "```lean\nR : Type\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "MvPolynomial  ",
+                                "hover_information": "```lean\nMvPolynomial.{u_2, u_1} (σ : Type u_1) (R : Type u_2) [CommSemiring R] : Type (max u_1 u_2)\n```\n***\nMultivariate polynomial, where `σ` is the index set of the variables and\n`R` is the coefficient ring \n***\n*import Mathlib.Algebra.MvPolynomial.Basic*```lean\nType\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

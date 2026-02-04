@@ -1,0 +1,4 @@
+{":": [[8, 21], [8, 37]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"∃    : ,": [[8, 23], [8, 37]], "hover_information": "```lean\nProp\n```"}
+{"A": [[8, 26], [8, 27]], "hover_information": "```lean\nA : ℕ\n```"}
+{"B": [[8, 28], [8, 29]], "hover_information": "```lean\nB : ℕ\n```"}

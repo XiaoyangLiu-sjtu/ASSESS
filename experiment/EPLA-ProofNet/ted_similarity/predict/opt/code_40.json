@@ -1,0 +1,30 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib.GroupTheory.Perm.Basic\nimport Mathlib.Data.PNat.Basic\n",
+        "formal_statement": "theorem my_favorite_theorem : Infinite (Equiv.Perm ℕ+) := by sorry"
+    },
+    {
+        "formal_content": ": <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "Infinite <SLOT>",
+                "hover_information": "```lean\nInfinite.{u_3} (α : Sort u_3) : Prop\n```\n***\nA type is said to be infinite if it is not finite. Note that `Infinite α` is equivalent to\n`IsEmpty (Fintype α)` or `IsEmpty (Finite α)`. \n***\n*import Mathlib.Data.Finite.Defs*```lean\nProp\n```",
+                "children": [
+                    {
+                        "formal_content": "Equiv.Perm <SLOT>",
+                        "hover_information": "```lean\nEquiv.Perm.{u_1} (α : Sort u_1) : Sort (max 1 u_1)\n```\n***\n`Perm α` is the type of bijections from `α` to itself. \n***\n*import Mathlib.Logic.Equiv.Defs*```lean\nType\n```",
+                        "children": [
+                            {
+                                "formal_content": "ℕ+",
+                                "hover_information": "```lean\nPNat : Type\n```\n***\n`ℕ+` is the type of positive natural numbers. It is defined as a subtype,\nand the VM representation of `ℕ+` is the same as `ℕ` because the proof\nis not stored. \n***\n*import Mathlib.Data.PNat.Defs*",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

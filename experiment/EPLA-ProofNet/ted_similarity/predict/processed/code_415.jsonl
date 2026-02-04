@@ -1,0 +1,72 @@
+{":": [[8, 21], [8, 32]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{":": [[8, 21], [8, 275]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"f": [[8, 22], [8, 23]], "hover_information": "```lean\nf : ℝ → ℝ\n```"}
+{"ℝ": [[8, 26], [8, 27]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{" → ": [[8, 26], [8, 31]], "hover_information": "```lean\nType\n```"}
+{"ℝ": [[8, 30], [8, 31]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{":": [[8, 33], [8, 57]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hcont": [[8, 34], [8, 39]], "hover_information": "```lean\nhcont : ContDiff ℝ 3 f\n```"}
+{"ContDiff   ": [[8, 42], [8, 56]], "hover_information": "```lean\nContDiff.{u, uE, uF} (𝕜 : Type u) [NontriviallyNormedField 𝕜] {E : Type uE} [NormedAddCommGroup E] [NormedSpace 𝕜 E]\n  {F : Type uF} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (n : ℕ∞) (f : E → F) : Prop\n```\n***\nA function is continuously differentiable up to `n` if it admits derivatives up to\norder `n`, which are continuous. Contrary to the case of definitions in domains (where derivatives\nmight not be unique) we do not need to localize the definition in space or time.\n\n***\n*import Mathlib.Analysis.Calculus.ContDiff.Defs*```lean\nProp\n```"}
+{"ℝ": [[8, 51], [8, 52]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{"3": [[8, 53], [8, 54]], "hover_information": "```lean\n3 : ℕ∞\n```"}
+{"f": [[8, 55], [8, 56]], "hover_information": "```lean\nf : ℝ → ℝ\n```"}
+{":": [[8, 58], [8, 81]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hpos_f": [[8, 59], [8, 65]], "hover_information": "```lean\nhpos_f : ∀ (x : ℝ), 0 < f x\n```"}
+{"∀ , ": [[8, 68], [8, 80]], "hover_information": "```lean\nProp\n```"}
+{"x": [[8, 70], [8, 71]], "hover_information": "```lean\nx : ℝ\n```"}
+{"0": [[8, 73], [8, 74]], "hover_information": "```lean\n0 : ℝ\n```"}
+{" < ": [[8, 73], [8, 80]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{"f ": [[8, 77], [8, 80]], "hover_information": "```lean\nf : ℝ → ℝ\n``````lean\nℝ\n```"}
+{"x": [[8, 79], [8, 80]], "hover_information": "```lean\nx : ℝ\n```"}
+{":": [[8, 82], [8, 112]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hpos_f'": [[8, 83], [8, 90]], "hover_information": "```lean\nhpos_f' : ∀ (x : ℝ), 0 < deriv f x\n```"}
+{"∀ , ": [[8, 93], [8, 111]], "hover_information": "```lean\nProp\n```"}
+{"x": [[8, 95], [8, 96]], "hover_information": "```lean\nx : ℝ\n```"}
+{"0": [[8, 98], [8, 99]], "hover_information": "```lean\n0 : ℝ\n```"}
+{" < ": [[8, 98], [8, 111]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{"deriv  ": [[8, 102], [8, 111]], "hover_information": "```lean\nderiv.{u, v} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {F : Type v} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : 𝕜 → F)\n  (x : 𝕜) : F\n```\n***\nDerivative of `f` at the point `x`, if it exists.  Zero otherwise.\n\nIf the derivative exists (i.e., `∃ f', HasDerivAt f f' x`), then\n`f x' = f x + (x' - x) • deriv f x + o(x' - x)` where `x'` converges to `x`.\n\n***\n*import Mathlib.Analysis.Calculus.Deriv.Basic*```lean\nℝ\n```"}
+{"f": [[8, 108], [8, 109]], "hover_information": "```lean\nf : ℝ → ℝ\n```"}
+{"x": [[8, 110], [8, 111]], "hover_information": "```lean\nx : ℝ\n```"}
+{":": [[8, 113], [8, 152]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hpos_f''": [[8, 114], [8, 122]], "hover_information": "```lean\nhpos_f'' : ∀ (x : ℝ), 0 < deriv (deriv f) x\n```"}
+{"∀ , ": [[8, 125], [8, 151]], "hover_information": "```lean\nProp\n```"}
+{"x": [[8, 127], [8, 128]], "hover_information": "```lean\nx : ℝ\n```"}
+{"0": [[8, 130], [8, 131]], "hover_information": "```lean\n0 : ℝ\n```"}
+{" < ": [[8, 130], [8, 151]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{"deriv  ": [[8, 134], [8, 151]], "hover_information": "```lean\nderiv.{u, v} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {F : Type v} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : 𝕜 → F)\n  (x : 𝕜) : F\n```\n***\nDerivative of `f` at the point `x`, if it exists.  Zero otherwise.\n\nIf the derivative exists (i.e., `∃ f', HasDerivAt f f' x`), then\n`f x' = f x + (x' - x) • deriv f x + o(x' - x)` where `x'` converges to `x`.\n\n***\n*import Mathlib.Analysis.Calculus.Deriv.Basic*```lean\nℝ\n```"}
+{"deriv ": [[8, 141], [8, 148]], "hover_information": "```lean\nderiv.{u, v} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {F : Type v} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : 𝕜 → F)\n  (x : 𝕜) : F\n```\n***\nDerivative of `f` at the point `x`, if it exists.  Zero otherwise.\n\nIf the derivative exists (i.e., `∃ f', HasDerivAt f f' x`), then\n`f x' = f x + (x' - x) • deriv f x + o(x' - x)` where `x'` converges to `x`.\n\n***\n*import Mathlib.Analysis.Calculus.Deriv.Basic*```lean\nℝ → ℝ\n```"}
+{"f": [[8, 147], [8, 148]], "hover_information": "```lean\nf : ℝ → ℝ\n```"}
+{"x": [[8, 150], [8, 151]], "hover_information": "```lean\nx : ℝ\n```"}
+{":": [[8, 153], [8, 201]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hpos_f'''": [[8, 154], [8, 163]], "hover_information": "```lean\nhpos_f''' : ∀ (x : ℝ), 0 < deriv (deriv (deriv f)) x\n```"}
+{"∀ , ": [[8, 166], [8, 200]], "hover_information": "```lean\nProp\n```"}
+{"x": [[8, 168], [8, 169]], "hover_information": "```lean\nx : ℝ\n```"}
+{"0": [[8, 171], [8, 172]], "hover_information": "```lean\n0 : ℝ\n```"}
+{" < ": [[8, 171], [8, 200]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{"deriv  ": [[8, 175], [8, 200]], "hover_information": "```lean\nderiv.{u, v} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {F : Type v} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : 𝕜 → F)\n  (x : 𝕜) : F\n```\n***\nDerivative of `f` at the point `x`, if it exists.  Zero otherwise.\n\nIf the derivative exists (i.e., `∃ f', HasDerivAt f f' x`), then\n`f x' = f x + (x' - x) • deriv f x + o(x' - x)` where `x'` converges to `x`.\n\n***\n*import Mathlib.Analysis.Calculus.Deriv.Basic*```lean\nℝ\n```"}
+{"deriv ": [[8, 182], [8, 197]], "hover_information": "```lean\nderiv.{u, v} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {F : Type v} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : 𝕜 → F)\n  (x : 𝕜) : F\n```\n***\nDerivative of `f` at the point `x`, if it exists.  Zero otherwise.\n\nIf the derivative exists (i.e., `∃ f', HasDerivAt f f' x`), then\n`f x' = f x + (x' - x) • deriv f x + o(x' - x)` where `x'` converges to `x`.\n\n***\n*import Mathlib.Analysis.Calculus.Deriv.Basic*```lean\nℝ → ℝ\n```"}
+{"deriv ": [[8, 189], [8, 196]], "hover_information": "```lean\nderiv.{u, v} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {F : Type v} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : 𝕜 → F)\n  (x : 𝕜) : F\n```\n***\nDerivative of `f` at the point `x`, if it exists.  Zero otherwise.\n\nIf the derivative exists (i.e., `∃ f', HasDerivAt f f' x`), then\n`f x' = f x + (x' - x) • deriv f x + o(x' - x)` where `x'` converges to `x`.\n\n***\n*import Mathlib.Analysis.Calculus.Deriv.Basic*```lean\nℝ → ℝ\n```"}
+{"f": [[8, 195], [8, 196]], "hover_information": "```lean\nf : ℝ → ℝ\n```"}
+{"x": [[8, 199], [8, 200]], "hover_information": "```lean\nx : ℝ\n```"}
+{":": [[8, 202], [8, 248]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hineq": [[8, 203], [8, 208]], "hover_information": "```lean\nhineq : ∀ (x : ℝ), deriv (deriv (deriv f)) x ≤ f x\n```"}
+{"∀ , ": [[8, 211], [8, 247]], "hover_information": "```lean\nProp\n```"}
+{"x": [[8, 213], [8, 214]], "hover_information": "```lean\nx : ℝ\n```"}
+{"deriv  ": [[8, 216], [8, 241]], "hover_information": "```lean\nderiv.{u, v} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {F : Type v} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : 𝕜 → F)\n  (x : 𝕜) : F\n```\n***\nDerivative of `f` at the point `x`, if it exists.  Zero otherwise.\n\nIf the derivative exists (i.e., `∃ f', HasDerivAt f f' x`), then\n`f x' = f x + (x' - x) • deriv f x + o(x' - x)` where `x'` converges to `x`.\n\n***\n*import Mathlib.Analysis.Calculus.Deriv.Basic*```lean\nℝ\n```"}
+{" ≤ ": [[8, 216], [8, 247]], "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` "}
+{"deriv ": [[8, 223], [8, 238]], "hover_information": "```lean\nderiv.{u, v} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {F : Type v} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : 𝕜 → F)\n  (x : 𝕜) : F\n```\n***\nDerivative of `f` at the point `x`, if it exists.  Zero otherwise.\n\nIf the derivative exists (i.e., `∃ f', HasDerivAt f f' x`), then\n`f x' = f x + (x' - x) • deriv f x + o(x' - x)` where `x'` converges to `x`.\n\n***\n*import Mathlib.Analysis.Calculus.Deriv.Basic*```lean\nℝ → ℝ\n```"}
+{"deriv ": [[8, 230], [8, 237]], "hover_information": "```lean\nderiv.{u, v} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {F : Type v} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : 𝕜 → F)\n  (x : 𝕜) : F\n```\n***\nDerivative of `f` at the point `x`, if it exists.  Zero otherwise.\n\nIf the derivative exists (i.e., `∃ f', HasDerivAt f f' x`), then\n`f x' = f x + (x' - x) • deriv f x + o(x' - x)` where `x'` converges to `x`.\n\n***\n*import Mathlib.Analysis.Calculus.Deriv.Basic*```lean\nℝ → ℝ\n```"}
+{"f": [[8, 236], [8, 237]], "hover_information": "```lean\nf : ℝ → ℝ\n```"}
+{"x": [[8, 240], [8, 241]], "hover_information": "```lean\nx : ℝ\n```"}
+{"f ": [[8, 244], [8, 247]], "hover_information": "```lean\nf : ℝ → ℝ\n``````lean\nℝ\n```"}
+{"x": [[8, 246], [8, 247]], "hover_information": "```lean\nx : ℝ\n```"}
+{"∀ , ": [[8, 251], [8, 275]], "hover_information": "```lean\nProp\n```"}
+{"x": [[8, 253], [8, 254]], "hover_information": "```lean\nx : ℝ\n```"}
+{"deriv  ": [[8, 256], [8, 265]], "hover_information": "```lean\nderiv.{u, v} {𝕜 : Type u} [NontriviallyNormedField 𝕜] {F : Type v} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : 𝕜 → F)\n  (x : 𝕜) : F\n```\n***\nDerivative of `f` at the point `x`, if it exists.  Zero otherwise.\n\nIf the derivative exists (i.e., `∃ f', HasDerivAt f f' x`), then\n`f x' = f x + (x' - x) • deriv f x + o(x' - x)` where `x'` converges to `x`.\n\n***\n*import Mathlib.Analysis.Calculus.Deriv.Basic*```lean\nℝ\n```"}
+{" < ": [[8, 256], [8, 275]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{"f": [[8, 262], [8, 263]], "hover_information": "```lean\nf : ℝ → ℝ\n```"}
+{"x": [[8, 264], [8, 265]], "hover_information": "```lean\nx : ℝ\n```"}
+{"2": [[8, 268], [8, 269]], "hover_information": "```lean\n2 : ℝ\n```"}
+{" * ": [[8, 268], [8, 275]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"f ": [[8, 272], [8, 275]], "hover_information": "```lean\nf : ℝ → ℝ\n``````lean\nℝ\n```"}
+{"x": [[8, 274], [8, 275]], "hover_information": "```lean\nx : ℝ\n```"}

@@ -1,0 +1,169 @@
+{"character": "t", "row": 2, "column": 1}
+{"character": "h", "row": 2, "column": 2}
+{"character": "e", "row": 2, "column": 3}
+{"character": "o", "row": 2, "column": 4}
+{"character": "r", "row": 2, "column": 5}
+{"character": "e", "row": 2, "column": 6}
+{"character": "m", "row": 2, "column": 7}
+{"character": " ", "row": 2, "column": 8}
+{"character": "m", "row": 2, "column": 9, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : (x : ℤ) →\n  ℕ →\n    let a1 := 2 * x - 3;\n    sorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "y", "row": 2, "column": 10, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : (x : ℤ) →\n  ℕ →\n    let a1 := 2 * x - 3;\n    sorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "_", "row": 2, "column": 11, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : (x : ℤ) →\n  ℕ →\n    let a1 := 2 * x - 3;\n    sorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "f", "row": 2, "column": 12, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : (x : ℤ) →\n  ℕ →\n    let a1 := 2 * x - 3;\n    sorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "a", "row": 2, "column": 13, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : (x : ℤ) →\n  ℕ →\n    let a1 := 2 * x - 3;\n    sorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "v", "row": 2, "column": 14, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : (x : ℤ) →\n  ℕ →\n    let a1 := 2 * x - 3;\n    sorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "o", "row": 2, "column": 15, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : (x : ℤ) →\n  ℕ →\n    let a1 := 2 * x - 3;\n    sorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "r", "row": 2, "column": 16, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : (x : ℤ) →\n  ℕ →\n    let a1 := 2 * x - 3;\n    sorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "i", "row": 2, "column": 17, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : (x : ℤ) →\n  ℕ →\n    let a1 := 2 * x - 3;\n    sorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "t", "row": 2, "column": 18, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : (x : ℤ) →\n  ℕ →\n    let a1 := 2 * x - 3;\n    sorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "e", "row": 2, "column": 19, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : (x : ℤ) →\n  ℕ →\n    let a1 := 2 * x - 3;\n    sorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "_", "row": 2, "column": 20, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : (x : ℤ) →\n  ℕ →\n    let a1 := 2 * x - 3;\n    sorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "t", "row": 2, "column": 21, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : (x : ℤ) →\n  ℕ →\n    let a1 := 2 * x - 3;\n    sorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "h", "row": 2, "column": 22, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : (x : ℤ) →\n  ℕ →\n    let a1 := 2 * x - 3;\n    sorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "e", "row": 2, "column": 23, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : (x : ℤ) →\n  ℕ →\n    let a1 := 2 * x - 3;\n    sorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "o", "row": 2, "column": 24, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : (x : ℤ) →\n  ℕ →\n    let a1 := 2 * x - 3;\n    sorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "r", "row": 2, "column": 25, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : (x : ℤ) →\n  ℕ →\n    let a1 := 2 * x - 3;\n    sorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "e", "row": 2, "column": 26, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : (x : ℤ) →\n  ℕ →\n    let a1 := 2 * x - 3;\n    sorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": "m", "row": 2, "column": 27, "range": {"start": {"line": 2, "character": 8}, "end": {"line": 2, "character": 27}}, "contents": {"value": "```lean\nmy_favorite_theorem : (x : ℤ) →\n  ℕ →\n    let a1 := 2 * x - 3;\n    sorryAx (Sort u_1) true\n```\n***\n`declId` matches `foo` or `foo.{u,v}`: an identifier possibly followed by a list of universe names ", "kind": "markdown"}}
+{"character": " ", "row": 2, "column": 28}
+{"character": "(", "row": 2, "column": 29, "range": {"start": {"line": 2, "character": 28}, "end": {"line": 2, "character": 35}}, "contents": {"value": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n", "kind": "markdown"}}
+{"character": "x", "row": 2, "column": 30, "range": {"start": {"line": 2, "character": 29}, "end": {"line": 2, "character": 30}}, "contents": {"value": "```lean\nx : ℤ\n```", "kind": "markdown"}}
+{"character": " ", "row": 2, "column": 31}
+{"character": ":", "row": 2, "column": 32, "range": {"start": {"line": 2, "character": 28}, "end": {"line": 2, "character": 35}}, "contents": {"value": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n", "kind": "markdown"}}
+{"character": " ", "row": 2, "column": 33}
+{"character": "ℤ", "row": 2, "column": 34, "range": {"start": {"line": 2, "character": 33}, "end": {"line": 2, "character": 34}}, "contents": {"value": "```lean\nInt : Type\n```\n***\nThe type of integers. It is defined as an inductive type based on the\nnatural number type `Nat` featuring two constructors: \"a natural\nnumber is an integer\", and \"the negation of a successor of a natural\nnumber is an integer\". The former represents integers between `0`\n(inclusive) and `∞`, and the latter integers between `-∞` and `-1`\n(inclusive).\n\nThis type is special-cased by the compiler. The runtime has a special\nrepresentation for `Int` which stores \"small\" signed numbers directly,\nand larger numbers use an arbitrary precision \"bignum\" library\n(usually [GMP](https://gmplib.org/)). A \"small number\" is an integer\nthat can be encoded with 63 bits (31 bits on 32-bits architectures).\n\n***\n*import Init.Data.Int.Basic*", "kind": "markdown"}}
+{"character": ")", "row": 2, "column": 35, "range": {"start": {"line": 2, "character": 28}, "end": {"line": 2, "character": 35}}, "contents": {"value": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n", "kind": "markdown"}}
+{"character": " ", "row": 2, "column": 36}
+{"character": "(", "row": 2, "column": 37, "range": {"start": {"line": 2, "character": 36}, "end": {"line": 2, "character": 43}}, "contents": {"value": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n", "kind": "markdown"}}
+{"character": "n", "row": 2, "column": 38, "range": {"start": {"line": 2, "character": 37}, "end": {"line": 2, "character": 38}}, "contents": {"value": "```lean\nn : ℕ\n```", "kind": "markdown"}}
+{"character": " ", "row": 2, "column": 39}
+{"character": ":", "row": 2, "column": 40, "range": {"start": {"line": 2, "character": 36}, "end": {"line": 2, "character": 43}}, "contents": {"value": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n", "kind": "markdown"}}
+{"character": " ", "row": 2, "column": 41}
+{"character": "ℕ", "row": 2, "column": 42, "range": {"start": {"line": 2, "character": 41}, "end": {"line": 2, "character": 42}}, "contents": {"value": "```lean\nNat : Type\n```\n***\nThe type of natural numbers, starting at zero. It is defined as an\ninductive type freely generated by \"zero is a natural number\" and\n\"the successor of a natural number is a natural number\".\n\nYou can prove a theorem `P n` about `n : Nat` by `induction n`, which will\nexpect a proof of the theorem for `P 0`, and a proof of `P (succ i)` assuming\na proof of `P i`. The same method also works to define functions by recursion\non natural numbers: induction and recursion are two expressions of the same\noperation from Lean's point of view.\n\n```\nopen Nat\nexample (n : Nat) : n < succ n := by\n  induction n with\n  | zero =>\n    show 0 < 1\n    decide\n  | succ i ih => -- ih : i < succ i\n    show succ i < succ (succ i)\n    exact Nat.succ_lt_succ ih\n```\n\nThis type is special-cased by both the kernel and the compiler:\n* The type of expressions contains \"`Nat` literals\" as a primitive constructor,\n  and the kernel knows how to reduce zero/succ expressions to nat literals.\n* If implemented naively, this type would represent a numeral `n` in unary as a\n  linked list with `n` links, which is horribly inefficient. Instead, the\n  runtime itself has a special representation for `Nat` which stores numbers up\n  to 2^63 directly and larger numbers use an arbitrary precision \"bignum\"\n  library (usually [GMP](https://gmplib.org/)).\n\n***\n*import Init.Prelude*", "kind": "markdown"}}
+{"character": ")", "row": 2, "column": 43, "range": {"start": {"line": 2, "character": 36}, "end": {"line": 2, "character": 43}}, "contents": {"value": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n", "kind": "markdown"}}
+{"character": " ", "row": 2, "column": 44}
+{"character": ":", "row": 2, "column": 45, "range": {"start": {"line": 2, "character": 28}, "end": {"line": 2, "character": 65}}, "contents": {"value": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ", "kind": "markdown"}}
+{"character": " ", "row": 2, "column": 46}
+{"character": "l", "row": 2, "column": 47, "range": {"start": {"line": 2, "character": 46}, "end": {"line": 2, "character": 65}}, "contents": {"value": "```lean\nSort u_1\n```\n***\n`let` is used to declare a local definition. Example:\n```\nlet x := 1\nlet y := x + 1\nx + y\n```\nSince functions are first class citizens in Lean, you can use `let` to declare\nlocal functions too.\n```\nlet double := fun x => 2*x\ndouble (double 3)\n```\nFor recursive definitions, you should use `let rec`.\nYou can also perform pattern matching using `let`. For example,\nassume `p` has type `Nat × Nat`, then you can write\n```\nlet (x, y) := p\nx + y\n```\n", "kind": "markdown"}}
+{"character": "e", "row": 2, "column": 48, "range": {"start": {"line": 2, "character": 46}, "end": {"line": 2, "character": 65}}, "contents": {"value": "```lean\nSort u_1\n```\n***\n`let` is used to declare a local definition. Example:\n```\nlet x := 1\nlet y := x + 1\nx + y\n```\nSince functions are first class citizens in Lean, you can use `let` to declare\nlocal functions too.\n```\nlet double := fun x => 2*x\ndouble (double 3)\n```\nFor recursive definitions, you should use `let rec`.\nYou can also perform pattern matching using `let`. For example,\nassume `p` has type `Nat × Nat`, then you can write\n```\nlet (x, y) := p\nx + y\n```\n", "kind": "markdown"}}
+{"character": "t", "row": 2, "column": 49, "range": {"start": {"line": 2, "character": 46}, "end": {"line": 2, "character": 65}}, "contents": {"value": "```lean\nSort u_1\n```\n***\n`let` is used to declare a local definition. Example:\n```\nlet x := 1\nlet y := x + 1\nx + y\n```\nSince functions are first class citizens in Lean, you can use `let` to declare\nlocal functions too.\n```\nlet double := fun x => 2*x\ndouble (double 3)\n```\nFor recursive definitions, you should use `let rec`.\nYou can also perform pattern matching using `let`. For example,\nassume `p` has type `Nat × Nat`, then you can write\n```\nlet (x, y) := p\nx + y\n```\n", "kind": "markdown"}}
+{"character": " ", "row": 2, "column": 50, "range": {"start": {"line": 2, "character": 46}, "end": {"line": 2, "character": 65}}, "contents": {"value": "```lean\nSort u_1\n```\n***\n`let` is used to declare a local definition. Example:\n```\nlet x := 1\nlet y := x + 1\nx + y\n```\nSince functions are first class citizens in Lean, you can use `let` to declare\nlocal functions too.\n```\nlet double := fun x => 2*x\ndouble (double 3)\n```\nFor recursive definitions, you should use `let rec`.\nYou can also perform pattern matching using `let`. For example,\nassume `p` has type `Nat × Nat`, then you can write\n```\nlet (x, y) := p\nx + y\n```\n", "kind": "markdown"}}
+{"character": "a", "row": 2, "column": 51, "range": {"start": {"line": 2, "character": 50}, "end": {"line": 2, "character": 52}}, "contents": {"value": "```lean\na1 : ℤ\n```", "kind": "markdown"}}
+{"character": "1", "row": 2, "column": 52, "range": {"start": {"line": 2, "character": 50}, "end": {"line": 2, "character": 52}}, "contents": {"value": "```lean\na1 : ℤ\n```", "kind": "markdown"}}
+{"character": " ", "row": 2, "column": 53, "range": {"start": {"line": 2, "character": 46}, "end": {"line": 2, "character": 65}}, "contents": {"value": "```lean\nSort u_1\n```\n***\n`let` is used to declare a local definition. Example:\n```\nlet x := 1\nlet y := x + 1\nx + y\n```\nSince functions are first class citizens in Lean, you can use `let` to declare\nlocal functions too.\n```\nlet double := fun x => 2*x\ndouble (double 3)\n```\nFor recursive definitions, you should use `let rec`.\nYou can also perform pattern matching using `let`. For example,\nassume `p` has type `Nat × Nat`, then you can write\n```\nlet (x, y) := p\nx + y\n```\n", "kind": "markdown"}}
+{"character": ":", "row": 2, "column": 54, "range": {"start": {"line": 2, "character": 50}, "end": {"line": 2, "character": 65}}, "contents": {"value": "`letDecl` matches the body of a let declaration `let f x1 x2 := e`,\n`let pat := e` (where `pat` is an arbitrary term) or `let f | pat1 => e1 | pat2 => e2 ...`\n(a pattern matching declaration), except for the `let` keyword itself.\n`let rec` declarations are not handled here. ", "kind": "markdown"}}
+{"character": "=", "row": 2, "column": 55, "range": {"start": {"line": 2, "character": 50}, "end": {"line": 2, "character": 65}}, "contents": {"value": "`letDecl` matches the body of a let declaration `let f x1 x2 := e`,\n`let pat := e` (where `pat` is an arbitrary term) or `let f | pat1 => e1 | pat2 => e2 ...`\n(a pattern matching declaration), except for the `let` keyword itself.\n`let rec` declarations are not handled here. ", "kind": "markdown"}}
+{"character": " ", "row": 2, "column": 56, "range": {"start": {"line": 2, "character": 46}, "end": {"line": 2, "character": 65}}, "contents": {"value": "```lean\nSort u_1\n```\n***\n`let` is used to declare a local definition. Example:\n```\nlet x := 1\nlet y := x + 1\nx + y\n```\nSince functions are first class citizens in Lean, you can use `let` to declare\nlocal functions too.\n```\nlet double := fun x => 2*x\ndouble (double 3)\n```\nFor recursive definitions, you should use `let rec`.\nYou can also perform pattern matching using `let`. For example,\nassume `p` has type `Nat × Nat`, then you can write\n```\nlet (x, y) := p\nx + y\n```\n", "kind": "markdown"}}
+{"character": "2", "row": 2, "column": 57, "range": {"start": {"line": 2, "character": 56}, "end": {"line": 2, "character": 57}}, "contents": {"value": "```lean\n2 : ℤ\n```", "kind": "markdown"}}
+{"character": " ", "row": 2, "column": 58, "range": {"start": {"line": 2, "character": 56}, "end": {"line": 2, "character": 61}}, "contents": {"value": "```lean\nℤ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ", "kind": "markdown"}}
+{"character": "*", "row": 2, "column": 59, "range": {"start": {"line": 2, "character": 56}, "end": {"line": 2, "character": 61}}, "contents": {"value": "```lean\nℤ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ", "kind": "markdown"}}
+{"character": " ", "row": 2, "column": 60, "range": {"start": {"line": 2, "character": 56}, "end": {"line": 2, "character": 61}}, "contents": {"value": "```lean\nℤ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ", "kind": "markdown"}}
+{"character": "x", "row": 2, "column": 61, "range": {"start": {"line": 2, "character": 60}, "end": {"line": 2, "character": 61}}, "contents": {"value": "```lean\nx : ℤ\n```", "kind": "markdown"}}
+{"character": " ", "row": 2, "column": 62, "range": {"start": {"line": 2, "character": 56}, "end": {"line": 2, "character": 65}}, "contents": {"value": "```lean\nℤ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. ", "kind": "markdown"}}
+{"character": "-", "row": 2, "column": 63, "range": {"start": {"line": 2, "character": 56}, "end": {"line": 2, "character": 65}}, "contents": {"value": "```lean\nℤ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. ", "kind": "markdown"}}
+{"character": " ", "row": 2, "column": 64, "range": {"start": {"line": 2, "character": 56}, "end": {"line": 2, "character": 65}}, "contents": {"value": "```lean\nℤ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. ", "kind": "markdown"}}
+{"character": "3", "row": 2, "column": 65, "range": {"start": {"line": 2, "character": 64}, "end": {"line": 2, "character": 65}}, "contents": {"value": "```lean\n3 : ℤ\n```", "kind": "markdown"}}
+{"character": " ", "row": 2, "column": 66}
+{"character": "l", "row": 2, "column": 67}
+{"character": "e", "row": 2, "column": 68}
+{"character": "t", "row": 2, "column": 69}
+{"character": " ", "row": 2, "column": 70}
+{"character": "a", "row": 2, "column": 71}
+{"character": "2", "row": 2, "column": 72}
+{"character": " ", "row": 2, "column": 73}
+{"character": ":", "row": 2, "column": 74}
+{"character": "=", "row": 2, "column": 75}
+{"character": " ", "row": 2, "column": 76}
+{"character": "5", "row": 2, "column": 77}
+{"character": " ", "row": 2, "column": 78}
+{"character": "*", "row": 2, "column": 79}
+{"character": " ", "row": 2, "column": 80}
+{"character": "x", "row": 2, "column": 81}
+{"character": " ", "row": 2, "column": 82}
+{"character": "-", "row": 2, "column": 83}
+{"character": " ", "row": 2, "column": 84}
+{"character": "1", "row": 2, "column": 85}
+{"character": "1", "row": 2, "column": 86}
+{"character": " ", "row": 2, "column": 87}
+{"character": "l", "row": 2, "column": 88}
+{"character": "e", "row": 2, "column": 89}
+{"character": "t", "row": 2, "column": 90}
+{"character": " ", "row": 2, "column": 91}
+{"character": "a", "row": 2, "column": 92}
+{"character": "3", "row": 2, "column": 93}
+{"character": " ", "row": 2, "column": 94}
+{"character": ":", "row": 2, "column": 95}
+{"character": "=", "row": 2, "column": 96}
+{"character": " ", "row": 2, "column": 97}
+{"character": "3", "row": 2, "column": 98}
+{"character": " ", "row": 2, "column": 99}
+{"character": "*", "row": 2, "column": 100}
+{"character": " ", "row": 2, "column": 101}
+{"character": "x", "row": 2, "column": 102}
+{"character": " ", "row": 2, "column": 103}
+{"character": "+", "row": 2, "column": 104}
+{"character": " ", "row": 2, "column": 105}
+{"character": "1", "row": 2, "column": 106}
+{"character": " ", "row": 2, "column": 107}
+{"character": "l", "row": 2, "column": 108}
+{"character": "e", "row": 2, "column": 109}
+{"character": "t", "row": 2, "column": 110}
+{"character": " ", "row": 2, "column": 111}
+{"character": "d", "row": 2, "column": 112}
+{"character": " ", "row": 2, "column": 113}
+{"character": ":", "row": 2, "column": 114}
+{"character": "=", "row": 2, "column": 115}
+{"character": " ", "row": 2, "column": 116}
+{"character": "a", "row": 2, "column": 117}
+{"character": "2", "row": 2, "column": 118}
+{"character": " ", "row": 2, "column": 119}
+{"character": "-", "row": 2, "column": 120}
+{"character": " ", "row": 2, "column": 121}
+{"character": "a", "row": 2, "column": 122}
+{"character": "1", "row": 2, "column": 123}
+{"character": " ", "row": 2, "column": 124}
+{"character": "a", "row": 2, "column": 125}
+{"character": "1", "row": 2, "column": 126}
+{"character": " ", "row": 2, "column": 127}
+{"character": "+", "row": 2, "column": 128}
+{"character": " ", "row": 2, "column": 129}
+{"character": "(", "row": 2, "column": 130}
+{"character": "n", "row": 2, "column": 131}
+{"character": " ", "row": 2, "column": 132}
+{"character": "-", "row": 2, "column": 133}
+{"character": " ", "row": 2, "column": 134}
+{"character": "1", "row": 2, "column": 135}
+{"character": ")", "row": 2, "column": 136}
+{"character": " ", "row": 2, "column": 137}
+{"character": "*", "row": 2, "column": 138}
+{"character": " ", "row": 2, "column": 139}
+{"character": "d", "row": 2, "column": 140}
+{"character": " ", "row": 2, "column": 141}
+{"character": "=", "row": 2, "column": 142}
+{"character": " ", "row": 2, "column": 143}
+{"character": "2", "row": 2, "column": 144}
+{"character": "0", "row": 2, "column": 145}
+{"character": "0", "row": 2, "column": 146}
+{"character": "9", "row": 2, "column": 147}
+{"character": " ", "row": 2, "column": 148}
+{"character": "→", "row": 2, "column": 149}
+{"character": " ", "row": 2, "column": 150}
+{"character": "n", "row": 2, "column": 151}
+{"character": " ", "row": 2, "column": 152}
+{"character": "=", "row": 2, "column": 153}
+{"character": " ", "row": 2, "column": 154}
+{"character": "5", "row": 2, "column": 155}
+{"character": "0", "row": 2, "column": 156}
+{"character": "2", "row": 2, "column": 157}
+{"character": " ", "row": 2, "column": 158}
+{"character": ":", "row": 2, "column": 159}
+{"character": "=", "row": 2, "column": 160}
+{"character": " ", "row": 2, "column": 161}
+{"character": "b", "row": 2, "column": 162}
+{"character": "y", "row": 2, "column": 163}
+{"character": " ", "row": 2, "column": 164}
+{"character": "s", "row": 2, "column": 165}
+{"character": "o", "row": 2, "column": 166}
+{"character": "r", "row": 2, "column": 167}
+{"character": "r", "row": 2, "column": 168}
+{"character": "y", "row": 2, "column": 169}

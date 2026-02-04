@@ -1,0 +1,45 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\nopen Nat\nopen Multiplicative\n\n",
+        "formal_statement": "theorem tm_name : 35 * 40 ≡ 1 [MOD 1399] := by sorry"
+    },
+    {
+        "formal_content": ": <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "<SLOT> ≡ <SLOT> [MOD <SLOT>]",
+                "hover_information": "```lean\nProp\n```\n***\nModular equality. `n.ModEq a b`, or `a ≡ b [MOD n]`, means that `a - b` is a multiple of `n`. ",
+                "children": [
+                    {
+                        "formal_content": "<SLOT> * <SLOT>",
+                        "hover_information": "```lean\nℕ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. ",
+                        "children": [
+                            {
+                                "formal_content": "35",
+                                "hover_information": "```lean\n35 : ℕ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "40",
+                                "hover_information": "```lean\n40 : ℕ\n```",
+                                "children": []
+                            }
+                        ]
+                    },
+                    {
+                        "formal_content": "1",
+                        "hover_information": "```lean\n1 : ℕ\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "1399",
+                        "hover_information": "```lean\n1399 : ℕ\n```",
+                        "children": []
+                    }
+                ]
+            }
+        ]
+    }
+]

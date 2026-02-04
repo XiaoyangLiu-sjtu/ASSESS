@@ -1,0 +1,22 @@
+{":": [[3, 28], [3, 82]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"¬ ": [[3, 30], [3, 82]], "hover_information": "```lean\nProp\n```\n***\n`Not p`, or `¬p`, is the negation of `p`. It is defined to be `p → False`,\nso if your goal is `¬p` you can use `intro h` to turn the goal into\n`h : p ⊢ False`, and if you have `hn : ¬p` and `h : p` then `hn h : False`\nand `(hn h).elim` will prove anything.\nFor more information: [Propositional Logic](https://lean-lang.org/theorem_proving_in_lean4/propositions_and_proofs.html#propositional-logic)\n"}
+{"∀    , ": [[3, 33], [3, 81]], "hover_information": "```lean\nProp\n```"}
+{":": [[3, 35], [3, 44]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"a": [[3, 36], [3, 37]], "hover_information": "```lean\na : ℤ\n```"}
+{"b": [[3, 38], [3, 39]], "hover_information": "```lean\nb : ℤ\n```"}
+{"ℤ": [[3, 42], [3, 43]], "hover_information": "```lean\nInt : Type\n```\n***\nThe type of integers. It is defined as an inductive type based on the\nnatural number type `Nat` featuring two constructors: \"a natural\nnumber is an integer\", and \"the negation of a successor of a natural\nnumber is an integer\". The former represents integers between `0`\n(inclusive) and `∞`, and the latter integers between `-∞` and `-1`\n(inclusive).\n\nThis type is special-cased by the compiler. The runtime has a special\nrepresentation for `Int` which stores \"small\" signed numbers directly,\nand larger numbers use an arbitrary precision \"bignum\" library\n(usually [GMP](https://gmplib.org/)). A \"small number\" is an integer\nthat can be encoded with 63 bits (31 bits on 32-bits architectures).\n\n***\n*import Init.Data.Int.Basic*"}
+{" ↔ ": [[3, 46], [3, 81]], "hover_information": "```lean\nProp\n```\n***\nIf and only if, or logical bi-implication. `a ↔ b` means that `a` implies `b` and vice versa.\nBy `propext`, this implies that `a` and `b` are equal and hence any expression involving `a`\nis equivalent to the corresponding expression with `b` instead.\n"}
+{"Even ": [[3, 47], [3, 53]], "hover_information": "```lean\nEven.{u_2} {α : Type u_2} [Add α] (a : α) : Prop\n```\n***\nAn element `a` of a type `α` with addition satisfies `Even a` if `a = r + r`,\nfor some `r : α`.\n***\n*import Mathlib.Algebra.Group.Even*```lean\nProp\n```"}
+{" ∧ ": [[3, 47], [3, 62]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"a": [[3, 52], [3, 53]], "hover_information": "```lean\na : ℤ\n```"}
+{"Even ": [[3, 56], [3, 62]], "hover_information": "```lean\nEven.{u_2} {α : Type u_2} [Add α] (a : α) : Prop\n```\n***\nAn element `a` of a type `α` with addition satisfies `Even a` if `a = r + r`,\nfor some `r : α`.\n***\n*import Mathlib.Algebra.Group.Even*```lean\nProp\n```"}
+{"b": [[3, 61], [3, 62]], "hover_information": "```lean\nb : ℤ\n```"}
+{"8": [[3, 67], [3, 68]], "hover_information": "```lean\n8 : ℤ\n```"}
+{" ∣ ": [[3, 67], [3, 80]], "hover_information": "```lean\nProp\n```\n***\nDivisibility. `a ∣ b` (typed as `\\|`) means that there is some `c` such that `b = a * c`. "}
+{"a": [[3, 71], [3, 72]], "hover_information": "```lean\na : ℤ\n```"}
+{"^": [[3, 71], [3, 74]], "hover_information": "```lean\nℤ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[3, 71], [3, 80]], "hover_information": "```lean\nℤ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"2": [[3, 73], [3, 74]], "hover_information": "```lean\n2 : ℕ\n```"}
+{"b": [[3, 77], [3, 78]], "hover_information": "```lean\nb : ℤ\n```"}
+{"^": [[3, 77], [3, 80]], "hover_information": "```lean\nℤ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{"2": [[3, 79], [3, 80]], "hover_information": "```lean\n2 : ℕ\n```"}

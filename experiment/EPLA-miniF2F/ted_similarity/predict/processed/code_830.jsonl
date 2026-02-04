@@ -1,0 +1,22 @@
+{":": [[8, 21], [8, 28]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{":": [[8, 21], [8, 76]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"n": [[8, 22], [8, 23]], "hover_information": "```lean\nn : ℤ\n```"}
+{"ℤ": [[8, 26], [8, 27]], "hover_information": "```lean\nInt : Type\n```\n***\nThe type of integers. It is defined as an inductive type based on the\nnatural number type `Nat` featuring two constructors: \"a natural\nnumber is an integer\", and \"the negation of a successor of a natural\nnumber is an integer\". The former represents integers between `0`\n(inclusive) and `∞`, and the latter integers between `-∞` and `-1`\n(inclusive).\n\nThis type is special-cased by the compiler. The runtime has a special\nrepresentation for `Int` which stores \"small\" signed numbers directly,\nand larger numbers use an arbitrary precision \"bignum\" library\n(usually [GMP](https://gmplib.org/)). A \"small number\" is an integer\nthat can be encoded with 63 bits (31 bits on 32-bits architectures).\n\n***\n*import Init.Data.Int.Basic*"}
+{":": [[8, 29], [8, 40]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"h": [[8, 30], [8, 31]], "hover_information": "```lean\nh : 3 ∣ n\n```"}
+{"3": [[8, 34], [8, 35]], "hover_information": "```lean\n3 : ℤ\n```"}
+{" ∣ ": [[8, 34], [8, 39]], "hover_information": "```lean\nProp\n```\n***\nDivisibility. `a ∣ b` (typed as `\\|`) means that there is some `c` such that `b = a * c`. "}
+{"n": [[8, 38], [8, 39]], "hover_information": "```lean\nn : ℤ\n```"}
+{"9": [[8, 43], [8, 44]], "hover_information": "```lean\n9 : ℤ\n```"}
+{" ∣ ": [[8, 43], [8, 76]], "hover_information": "```lean\nProp\n```\n***\nDivisibility. `a ∣ b` (typed as `\\|`) means that there is some `c` such that `b = a * c`. "}
+{" + ": [[8, 48], [8, 65]], "hover_information": "```lean\nℤ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[8, 48], [8, 75]], "hover_information": "```lean\nℤ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"n": [[8, 49], [8, 50]], "hover_information": "```lean\nn : ℤ\n```"}
+{" + ": [[8, 49], [8, 54]], "hover_information": "```lean\nℤ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"4": [[8, 53], [8, 54]], "hover_information": "```lean\n4 : ℤ\n```"}
+{"n": [[8, 59], [8, 60]], "hover_information": "```lean\nn : ℤ\n```"}
+{" + ": [[8, 59], [8, 64]], "hover_information": "```lean\nℤ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"6": [[8, 63], [8, 64]], "hover_information": "```lean\n6 : ℤ\n```"}
+{"n": [[8, 69], [8, 70]], "hover_information": "```lean\nn : ℤ\n```"}
+{" + ": [[8, 69], [8, 74]], "hover_information": "```lean\nℤ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"8": [[8, 73], [8, 74]], "hover_information": "```lean\n8 : ℤ\n```"}

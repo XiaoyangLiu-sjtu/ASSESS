@@ -1,0 +1,23 @@
+{":": [[8, 21], [8, 63]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"∀  : , ": [[8, 23], [8, 63]], "hover_information": "```lean\nProp\n```"}
+{"y": [[8, 25], [8, 26]], "hover_information": "```lean\ny : ℝ\n```"}
+{"ℝ": [[8, 29], [8, 30]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{"7": [[8, 32], [8, 33]], "hover_information": "```lean\n7 : ℝ\n```"}
+{"^": [[8, 32], [8, 35]], "hover_information": "```lean\nℝ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{" - ": [[8, 32], [8, 42]], "hover_information": "```lean\nℝ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. "}
+{" + ": [[8, 32], [8, 46]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" ≤ ": [[8, 32], [8, 63]], "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` "}
+{"2": [[8, 34], [8, 35]], "hover_information": "```lean\n2 : ℕ\n```"}
+{"14": [[8, 38], [8, 40]], "hover_information": "```lean\n14 : ℝ\n```"}
+{"*": [[8, 38], [8, 42]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"7": [[8, 41], [8, 42]], "hover_information": "```lean\n7 : ℝ\n```"}
+{"3": [[8, 45], [8, 46]], "hover_information": "```lean\n3 : ℝ\n```"}
+{"y": [[8, 49], [8, 50]], "hover_information": "```lean\ny : ℝ\n```"}
+{"^": [[8, 49], [8, 52]], "hover_information": "```lean\nℝ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{" - ": [[8, 49], [8, 59]], "hover_information": "```lean\nℝ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. "}
+{" + ": [[8, 49], [8, 63]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"2": [[8, 51], [8, 52]], "hover_information": "```lean\n2 : ℕ\n```"}
+{"14": [[8, 55], [8, 57]], "hover_information": "```lean\n14 : ℝ\n```"}
+{"*": [[8, 55], [8, 59]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"y": [[8, 58], [8, 59]], "hover_information": "```lean\ny : ℝ\n```"}
+{"3": [[8, 62], [8, 63]], "hover_information": "```lean\n3 : ℝ\n```"}

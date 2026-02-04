@@ -1,0 +1,8 @@
+{":": [[5, 16], [5, 46]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"24": [[5, 18], [5, 20]], "hover_information": "```lean\n24 : ℤ\n```"}
+{" * ": [[5, 18], [5, 29]], "hover_information": "```lean\nℤ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" ≡  [ZMOD ]": [[5, 18], [5, 46]], "hover_information": "```lean\nProp\n```\n***\n`a ≡ b [ZMOD n]` when `a % n = b % n`. "}
+{"-": [[5, 24], [5, 28]], "hover_information": "```lean\nℤ\n```\n***\n`-a` computes the negative or opposite of `a`.\nThe meaning of this notation is type-dependent. "}
+{"449": [[5, 25], [5, 28]], "hover_information": "```lean\n449 : ℤ\n```"}
+{"15": [[5, 32], [5, 34]], "hover_information": "```lean\n15 : ℤ\n```"}
+{"1199": [[5, 41], [5, 45]], "hover_information": "```lean\n1199 : ℤ\n```"}

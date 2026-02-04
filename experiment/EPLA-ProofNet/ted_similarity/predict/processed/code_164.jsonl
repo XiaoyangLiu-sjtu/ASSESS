@@ -1,0 +1,28 @@
+{"{:}": [[2, 28], [2, 40]], "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n"}
+{":": [[2, 28], [2, 154]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"X": [[2, 29], [2, 30]], "hover_information": "```lean\nX : Type u_1\n```"}
+{"Type _": [[2, 33], [2, 39]], "hover_information": "A type universe. `Type ≡ Type 0`, `Type u ≡ Sort (u + 1)`. "}
+{"[]": [[2, 41], [2, 56]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"MetricSpace ": [[2, 42], [2, 55]], "hover_information": "```lean\nMetricSpace.{u} (α : Type u) : Type u\n```\n***\nWe now define `MetricSpace`, extending `PseudoMetricSpace`. \n***\n*import Mathlib.Topology.MetricSpace.Basic*```lean\nType u_1\n```"}
+{"X": [[2, 54], [2, 55]], "hover_information": "```lean\nX : Type u_1\n```"}
+{"{:}": [[2, 57], [2, 70]], "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n"}
+{"A": [[2, 58], [2, 59]], "hover_information": "```lean\nA : Set X\n```"}
+{"B": [[2, 60], [2, 61]], "hover_information": "```lean\nB : Set X\n```"}
+{"Set ": [[2, 64], [2, 69]], "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType u_1\n```"}
+{"X": [[2, 68], [2, 69]], "hover_information": "```lean\nX : Type u_1\n```"}
+{":": [[2, 71], [2, 98]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"h_disjoint": [[2, 72], [2, 82]], "hover_information": "```lean\nh_disjoint : Disjoint A B\n```"}
+{"Disjoint  ": [[2, 85], [2, 97]], "hover_information": "```lean\nDisjoint.{u_1} {α : Type u_1} [PartialOrder α] [OrderBot α] (a b : α) : Prop\n```\n***\nTwo elements of a lattice are disjoint if their inf is the bottom element.\n  (This generalizes disjoint sets, viewed as members of the subset lattice.)\n\nNote that we define this without reference to `⊓`, as this allows us to talk about orders where\nthe infimum is not unique, or where implementing `Inf` would require additional `Decidable`\narguments. \n***\n*import Mathlib.Order.Disjoint*```lean\nProp\n```"}
+{"A": [[2, 94], [2, 95]], "hover_information": "```lean\nA : Set X\n```"}
+{"B": [[2, 96], [2, 97]], "hover_information": "```lean\nB : Set X\n```"}
+{":": [[2, 99], [2, 116]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hA": [[2, 100], [2, 102]], "hover_information": "```lean\nhA : IsClosed A\n```"}
+{"IsClosed ": [[2, 105], [2, 115]], "hover_information": "```lean\nIsClosed.{u} {X : Type u} [TopologicalSpace X] (s : Set X) : Prop\n```\n***\nA set is closed if its complement is open \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```"}
+{"A": [[2, 114], [2, 115]], "hover_information": "```lean\nA : Set X\n```"}
+{":": [[2, 117], [2, 134]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hB": [[2, 118], [2, 120]], "hover_information": "```lean\nhB : IsClosed B\n```"}
+{"IsClosed ": [[2, 123], [2, 133]], "hover_information": "```lean\nIsClosed.{u} {X : Type u} [TopologicalSpace X] (s : Set X) : Prop\n```\n***\nA set is closed if its complement is open \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```"}
+{"B": [[2, 132], [2, 133]], "hover_information": "```lean\nB : Set X\n```"}
+{"SeparatedNhds  ": [[2, 137], [2, 154]], "hover_information": "```lean\nSeparatedNhds.{u_1} {X : Type u_1} [TopologicalSpace X] : Set X → Set X → Prop\n```\n***\n`SeparatedNhds` is a predicate on pairs of sub`Set`s of a topological space.  It holds if the two\nsub`Set`s are contained in disjoint open sets.\n\n***\n*import Mathlib.Topology.Separation*```lean\nProp\n```"}
+{"A": [[2, 151], [2, 152]], "hover_information": "```lean\nA : Set X\n```"}
+{"B": [[2, 153], [2, 154]], "hover_information": "```lean\nB : Set X\n```"}

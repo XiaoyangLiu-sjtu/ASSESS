@@ -1,0 +1,34 @@
+{":": [[6, 21], [6, 32]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{":": [[6, 21], [6, 151]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"α": [[6, 22], [6, 23]], "hover_information": "```lean\nα : Type u_1\n```"}
+{"Type*": [[6, 26], [6, 31]], "hover_information": "The syntax `variable (X Y ... Z : Type*)` creates a new distinct implicit universe variable\n`> 0` for each variable in the sequence. "}
+{"[]": [[6, 33], [6, 49]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"PartialOrder ": [[6, 34], [6, 48]], "hover_information": "```lean\nPartialOrder.{u} (α : Type u) : Type u\n```\n***\nA partial order is a reflexive, transitive, antisymmetric relation `≤`. \n***\n*import Mathlib.Init.Order.Defs*```lean\nType u_1\n```"}
+{"α": [[6, 47], [6, 48]], "hover_information": "```lean\nα : Type u_1\n```"}
+{":": [[6, 50], [6, 61]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"s": [[6, 51], [6, 52]], "hover_information": "```lean\ns : Set α\n```"}
+{"Set ": [[6, 55], [6, 60]], "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType u_1\n```"}
+{"α": [[6, 59], [6, 60]], "hover_information": "```lean\nα : Type u_1\n```"}
+{":": [[6, 62], [6, 71]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"x": [[6, 63], [6, 64]], "hover_information": "```lean\nx : α\n```"}
+{"y": [[6, 65], [6, 66]], "hover_information": "```lean\ny : α\n```"}
+{"α": [[6, 69], [6, 70]], "hover_information": "```lean\nα : Type u_1\n```"}
+{":": [[6, 72], [6, 93]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"h₀": [[6, 73], [6, 75]], "hover_information": "```lean\nh₀ : s.Nonempty\n```"}
+{"Set.Nonempty ": [[6, 78], [6, 92]], "hover_information": "```lean\nSet.Nonempty.{u_1} {α : Type u_1} (s : Set α) : Prop\n```\n***\nThe property `s.Nonempty` expresses the fact that the set `s` is not empty. It should be used\nin theorem assumptions instead of `∃ x, x ∈ s` or `s ≠ ∅` as it gives access to a nice API thanks\nto the dot notation. \n***\n*import Mathlib.Init.Set*```lean\nProp\n```"}
+{"s": [[6, 91], [6, 92]], "hover_information": "```lean\ns : Set α\n```"}
+{":": [[6, 94], [6, 118]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"h₁": [[6, 95], [6, 97]], "hover_information": "```lean\nh₁ : x ∈ lowerBounds s\n```"}
+{"x": [[6, 100], [6, 101]], "hover_information": "```lean\nx : α\n```"}
+{" ∈ ": [[6, 100], [6, 117]], "hover_information": "```lean\nProp\n```\n***\nThe membership relation `a ∈ s : Prop` where `a : α`, `s : γ`. "}
+{"lowerBounds ": [[6, 104], [6, 117]], "hover_information": "```lean\nlowerBounds.{u} {α : Type u} [Preorder α] (s : Set α) : Set α\n```\n***\nThe set of lower bounds of a set. \n***\n*import Mathlib.Order.Bounds.Basic*```lean\nSet α\n```"}
+{"s": [[6, 116], [6, 117]], "hover_information": "```lean\ns : Set α\n```"}
+{":": [[6, 119], [6, 143]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"h₂": [[6, 120], [6, 122]], "hover_information": "```lean\nh₂ : y ∈ upperBounds s\n```"}
+{"y": [[6, 125], [6, 126]], "hover_information": "```lean\ny : α\n```"}
+{" ∈ ": [[6, 125], [6, 142]], "hover_information": "```lean\nProp\n```\n***\nThe membership relation `a ∈ s : Prop` where `a : α`, `s : γ`. "}
+{"upperBounds ": [[6, 129], [6, 142]], "hover_information": "```lean\nupperBounds.{u} {α : Type u} [Preorder α] (s : Set α) : Set α\n```\n***\nThe set of upper bounds of a set. \n***\n*import Mathlib.Order.Bounds.Basic*```lean\nSet α\n```"}
+{"s": [[6, 141], [6, 142]], "hover_information": "```lean\ns : Set α\n```"}
+{"x": [[6, 146], [6, 147]], "hover_information": "```lean\nx : α\n```"}
+{" ≤ ": [[6, 146], [6, 151]], "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` "}
+{"y": [[6, 150], [6, 151]], "hover_information": "```lean\ny : α\n```"}

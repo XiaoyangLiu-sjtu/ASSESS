@@ -1,0 +1,16 @@
+{":": [[8, 21], [8, 70]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"Set.Infinite ": [[8, 23], [8, 70]], "hover_information": "```lean\nSet.Infinite.{u} {α : Type u} (s : Set α) : Prop\n```\n***\nA set is infinite if it is not finite.\n\nThis is protected so that it does not conflict with global `Infinite`. \n***\n*import Mathlib.Data.Set.Finite*```lean\nProp\n```"}
+{"{   | }": [[8, 36], [8, 70]], "hover_information": "```lean\nSet ℕ+\n```"}
+{"m": [[8, 37], [8, 38]], "hover_information": "```lean\nm : ℕ+\n```"}
+{":": [[8, 37], [8, 43]], "hover_information": "An extended binder has the form `x`, `x : ty`, or `x pred`\nwhere `pred` is a `binderPred` like `< 2`.\n"}
+{"ℕ+": [[8, 41], [8, 43]], "hover_information": "```lean\nPNat : Type\n```\n***\n`ℕ+` is the type of positive natural numbers. It is defined as a subtype,\nand the VM representation of `ℕ+` is the same as `ℕ` because the proof\nis not stored. \n***\n*import Mathlib.Data.PNat.Defs*"}
+{"∃  : , ": [[8, 46], [8, 69]], "hover_information": "```lean\nProp\n```"}
+{"n": [[8, 48], [8, 49]], "hover_information": "```lean\nn : ℕ+\n```"}
+{"ℕ+": [[8, 52], [8, 54]], "hover_information": "```lean\nPNat : Type\n```\n***\n`ℕ+` is the type of positive natural numbers. It is defined as a subtype,\nand the VM representation of `ℕ+` is the same as `ℕ` because the proof\nis not stored. \n***\n*import Mathlib.Data.PNat.Defs*"}
+{"m": [[8, 56], [8, 57]], "hover_information": "```lean\nm : ℕ+\n```"}
+{" * ": [[8, 56], [8, 61]], "hover_information": "```lean\nℕ+\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" ≤ ": [[8, 56], [8, 69]], "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` "}
+{"n": [[8, 60], [8, 61]], "hover_information": "```lean\nn : ℕ+\n```"}
+{"m": [[8, 64], [8, 65]], "hover_information": "```lean\nm : ℕ+\n```"}
+{" + ": [[8, 64], [8, 69]], "hover_information": "```lean\nℕ+\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"n": [[8, 68], [8, 69]], "hover_information": "```lean\nn : ℕ+\n```"}

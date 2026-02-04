@@ -1,0 +1,32 @@
+{":": [[8, 21], [8, 32]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{":": [[8, 21], [8, 115]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"G": [[8, 22], [8, 23]], "hover_information": "```lean\nG : Type u_1\n```"}
+{"Type*": [[8, 26], [8, 31]], "hover_information": "The syntax `variable (X Y ... Z : Type*)` creates a new distinct implicit universe variable\n`> 0` for each variable in the sequence. "}
+{"[]": [[8, 33], [8, 42]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"Group ": [[8, 34], [8, 41]], "hover_information": "```lean\nGroup.{u} (G : Type u) : Type u\n```\n***\nA `Group` is a `Monoid` with an operation `⁻¹` satisfying `a⁻¹ * a = 1`.\n\nThere is also a division operation `/` such that `a / b = a * b⁻¹`,\nwith a default so that `a / b = a * b⁻¹` holds by definition.\n\nUse `Group.ofLeftAxioms` or `Group.ofRightAxioms` to define a group structure\non a type with the minumum proof obligations.\n\n***\n*import Mathlib.Algebra.Group.Defs*```lean\nType u_1\n```"}
+{"G": [[8, 40], [8, 41]], "hover_information": "```lean\nG : Type u_1\n```"}
+{":": [[8, 43], [8, 75]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"h": [[8, 44], [8, 45]], "hover_information": "```lean\nh : ∀ (H : Subgroup G), H.Normal\n```"}
+{"∀  : , ": [[8, 48], [8, 74]], "hover_information": "```lean\nProp\n```"}
+{"H": [[8, 50], [8, 51]], "hover_information": "```lean\nH : Subgroup G\n```"}
+{"Subgroup ": [[8, 54], [8, 64]], "hover_information": "```lean\nSubgroup.{u_5} (G : Type u_5) [Group G] : Type u_5\n```\n***\nA subgroup of a group `G` is a subset containing 1, closed under multiplication\nand closed under multiplicative inverse. \n***\n*import Mathlib.Algebra.Group.Subgroup.Basic*```lean\nType u_1\n```"}
+{"G": [[8, 63], [8, 64]], "hover_information": "```lean\nG : Type u_1\n```"}
+{"H": [[8, 66], [8, 67]], "hover_information": "```lean\nH : Subgroup G\n```"}
+{".": [[8, 66], [8, 74]], "hover_information": "```lean\nProp\n```"}
+{"Normal": [[8, 68], [8, 74]], "hover_information": "```lean\nSubgroup.Normal.{u_1} {G : Type u_1} [Group G] (H : Subgroup G) : Prop\n```\n***\nA subgroup is normal if whenever `n ∈ H`, then `g * n * g⁻¹ ∈ H` for every `g : G` \n***\n*import Mathlib.Algebra.Group.Subgroup.Basic*"}
+{"∀   : , ": [[8, 78], [8, 115]], "hover_information": "```lean\nProp\n```"}
+{"a": [[8, 80], [8, 81]], "hover_information": "```lean\na : G\n```"}
+{"b": [[8, 82], [8, 83]], "hover_information": "```lean\nb : G\n```"}
+{"G": [[8, 86], [8, 87]], "hover_information": "```lean\nG : Type u_1\n```"}
+{"∃  : , ": [[8, 89], [8, 115]], "hover_information": "```lean\nProp\n```"}
+{"j": [[8, 91], [8, 92]], "hover_information": "```lean\nj : ℤ\n```"}
+{"ℤ": [[8, 95], [8, 96]], "hover_information": "```lean\nInt : Type\n```\n***\nThe type of integers. It is defined as an inductive type based on the\nnatural number type `Nat` featuring two constructors: \"a natural\nnumber is an integer\", and \"the negation of a successor of a natural\nnumber is an integer\". The former represents integers between `0`\n(inclusive) and `∞`, and the latter integers between `-∞` and `-1`\n(inclusive).\n\nThis type is special-cased by the compiler. The runtime has a special\nrepresentation for `Int` which stores \"small\" signed numbers directly,\nand larger numbers use an arbitrary precision \"bignum\" library\n(usually [GMP](https://gmplib.org/)). A \"small number\" is an integer\nthat can be encoded with 63 bits (31 bits on 32-bits architectures).\n\n***\n*import Init.Data.Int.Basic*"}
+{"b": [[8, 98], [8, 99]], "hover_information": "```lean\nb : G\n```"}
+{" * ": [[8, 98], [8, 103]], "hover_information": "```lean\nG\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" = ": [[8, 98], [8, 115]], "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n"}
+{"a": [[8, 102], [8, 103]], "hover_information": "```lean\na : G\n```"}
+{"a": [[8, 106], [8, 107]], "hover_information": "```lean\na : G\n```"}
+{" ^ ": [[8, 106], [8, 111]], "hover_information": "```lean\nG\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{" * ": [[8, 106], [8, 115]], "hover_information": "```lean\nG\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"j": [[8, 110], [8, 111]], "hover_information": "```lean\nj : ℤ\n```"}
+{"b": [[8, 114], [8, 115]], "hover_information": "```lean\nb : G\n```"}

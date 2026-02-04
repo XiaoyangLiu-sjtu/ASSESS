@@ -1,0 +1,27 @@
+{"{:}": [[2, 28], [2, 42]], "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n"}
+{":": [[2, 28], [2, 138]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"R": [[2, 29], [2, 30]], "hover_information": "```lean\nR : Type u_1\n```"}
+{"S": [[2, 31], [2, 32]], "hover_information": "```lean\nS : Type u_2\n```"}
+{"Type _": [[2, 35], [2, 41]], "hover_information": "A type universe. `Type ≡ Type 0`, `Type u ≡ Sort (u + 1)`. "}
+{"[]": [[2, 43], [2, 51]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"Ring ": [[2, 44], [2, 50]], "hover_information": "```lean\nRing.{u} (R : Type u) : Type u\n```\n***\nA `Ring` is a `Semiring` with negation making it an additive group. \n***\n*import Mathlib.Algebra.Ring.Defs*```lean\nType u_1\n```"}
+{"R": [[2, 49], [2, 50]], "hover_information": "```lean\nR : Type u_1\n```"}
+{"[]": [[2, 52], [2, 60]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"Ring ": [[2, 53], [2, 59]], "hover_information": "```lean\nRing.{u} (R : Type u) : Type u\n```\n***\nA `Ring` is a `Semiring` with negation making it an additive group. \n***\n*import Mathlib.Algebra.Ring.Defs*```lean\nType u_2\n```"}
+{"S": [[2, 58], [2, 59]], "hover_information": "```lean\nS : Type u_2\n```"}
+{":": [[2, 61], [2, 74]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"φ": [[2, 62], [2, 63]], "hover_information": "```lean\nφ : R →+* S\n```"}
+{"R": [[2, 66], [2, 67]], "hover_information": "```lean\nR : Type u_1\n```"}
+{" →+* ": [[2, 66], [2, 73]], "hover_information": "```lean\nType (max u_1 u_2)\n```\n***\n`α →+* β` denotes the type of ring homomorphisms from `α` to `β`. "}
+{"S": [[2, 72], [2, 73]], "hover_information": "```lean\nS : Type u_2\n```"}
+{":": [[2, 75], [2, 103]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hφ": [[2, 76], [2, 78]], "hover_information": "```lean\nhφ : Function.Surjective ⇑φ\n```"}
+{"Function.Surjective ": [[2, 81], [2, 102]], "hover_information": "```lean\nFunction.Surjective.{u₁, u₂} {α : Sort u₁} {β : Sort u₂} (f : α → β) : Prop\n```\n***\nA function `f : α → β` is called surjective if every `b : β` is equal to `f a`\nfor some `a : α`. \n***\n*import Mathlib.Init.Function*```lean\nProp\n```"}
+{"φ": [[2, 101], [2, 102]], "hover_information": "```lean\nφ : R →+* S\n```"}
+{"φ": [[2, 106], [2, 107]], "hover_information": "```lean\nφ : R →+* S\n```"}
+{" '' ": [[2, 106], [2, 123]], "hover_information": "```lean\nSet S\n```\n***\n`f '' s` denotes the image of `s : Set α` under the function `f : α → β`. "}
+{" ⊆ ": [[2, 106], [2, 138]], "hover_information": "```lean\nProp\n```\n***\nSubset relation: `a ⊆ b`  "}
+{"Set.center ": [[2, 111], [2, 123]], "hover_information": "```lean\nSet.center.{u_1} (M : Type u_1) [Mul M] : Set M\n```\n***\nThe center of a magma. \n***\n*import Mathlib.Algebra.Group.Center*```lean\nSet R\n```"}
+{"R": [[2, 122], [2, 123]], "hover_information": "```lean\nR : Type u_1\n```"}
+{"Set.center ": [[2, 126], [2, 138]], "hover_information": "```lean\nSet.center.{u_1} (M : Type u_1) [Mul M] : Set M\n```\n***\nThe center of a magma. \n***\n*import Mathlib.Algebra.Group.Center*```lean\nSet S\n```"}
+{"S": [[2, 137], [2, 138]], "hover_information": "```lean\nS : Type u_2\n```"}

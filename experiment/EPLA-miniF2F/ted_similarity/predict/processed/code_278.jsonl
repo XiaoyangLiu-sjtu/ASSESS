@@ -1,0 +1,25 @@
+{":": [[5, 30], [5, 39]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{":": [[5, 30], [5, 81]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"a": [[5, 31], [5, 32]], "hover_information": "```lean\na : ℝ\n```"}
+{"b": [[5, 33], [5, 34]], "hover_information": "```lean\nb : ℝ\n```"}
+{"ℝ": [[5, 37], [5, 38]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{":": [[5, 40], [5, 59]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"h": [[5, 41], [5, 42]], "hover_information": "```lean\nh : a ^ 2 + b ^ 2 = 1\n```"}
+{"a": [[5, 45], [5, 46]], "hover_information": "```lean\na : ℝ\n```"}
+{"^": [[5, 45], [5, 48]], "hover_information": "```lean\nℝ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[5, 45], [5, 54]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" = ": [[5, 45], [5, 58]], "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n"}
+{"2": [[5, 47], [5, 48]], "hover_information": "```lean\n2 : ℕ\n```"}
+{"b": [[5, 51], [5, 52]], "hover_information": "```lean\nb : ℝ\n```"}
+{"^": [[5, 51], [5, 54]], "hover_information": "```lean\nℝ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{"2": [[5, 53], [5, 54]], "hover_information": "```lean\n2 : ℕ\n```"}
+{"1": [[5, 57], [5, 58]], "hover_information": "```lean\n1 : ℝ\n```"}
+{"a": [[5, 62], [5, 63]], "hover_information": "```lean\na : ℝ\n```"}
+{" * ": [[5, 62], [5, 67]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[5, 62], [5, 77]], "hover_information": "```lean\nℝ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" ≤ ": [[5, 62], [5, 81]], "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` "}
+{"b": [[5, 66], [5, 67]], "hover_information": "```lean\nb : ℝ\n```"}
+{"a": [[5, 71], [5, 72]], "hover_information": "```lean\na : ℝ\n```"}
+{" - ": [[5, 71], [5, 76]], "hover_information": "```lean\nℝ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. "}
+{"b": [[5, 75], [5, 76]], "hover_information": "```lean\nb : ℝ\n```"}
+{"1": [[5, 80], [5, 81]], "hover_information": "```lean\n1 : ℝ\n```"}

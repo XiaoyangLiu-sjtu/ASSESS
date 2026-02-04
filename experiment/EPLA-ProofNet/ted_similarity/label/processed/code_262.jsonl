@@ -1,0 +1,39 @@
+{"{:}": [[6, 23], [6, 36]], "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n"}
+{":": [[6, 23], [6, 211]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"X": [[6, 24], [6, 25]], "hover_information": "```lean\nX : Type u_1\n```"}
+{"Y": [[6, 26], [6, 27]], "hover_information": "```lean\nY : Type u_2\n```"}
+{"Type*": [[6, 30], [6, 35]], "hover_information": "The syntax `variable (X Y ... Z : Type*)` creates a new distinct implicit universe variable\n`> 0` for each variable in the sequence. "}
+{"[]": [[6, 37], [6, 57]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"TopologicalSpace ": [[6, 38], [6, 56]], "hover_information": "```lean\nTopologicalSpace.{u} (X : Type u) : Type u\n```\n***\nA topology on `X`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nType u_1\n```"}
+{"X": [[6, 55], [6, 56]], "hover_information": "```lean\nX : Type u_1\n```"}
+{"[]": [[6, 58], [6, 78]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"TopologicalSpace ": [[6, 59], [6, 77]], "hover_information": "```lean\nTopologicalSpace.{u} (X : Type u) : Type u\n```\n***\nA topology on `X`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nType u_2\n```"}
+{"Y": [[6, 76], [6, 77]], "hover_information": "```lean\nY : Type u_2\n```"}
+{":": [[6, 79], [6, 90]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"p": [[6, 80], [6, 81]], "hover_information": "```lean\np : X → Y\n```"}
+{"X": [[6, 84], [6, 85]], "hover_information": "```lean\nX : Type u_1\n```"}
+{" → ": [[6, 84], [6, 89]], "hover_information": "```lean\nType (max u_1 u_2)\n```"}
+{"Y": [[6, 88], [6, 89]], "hover_information": "```lean\nY : Type u_2\n```"}
+{":": [[6, 91], [6, 118]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"h": [[6, 92], [6, 93]], "hover_information": "```lean\nh : Function.Surjective p\n```"}
+{"Function.Surjective ": [[6, 96], [6, 117]], "hover_information": "```lean\nFunction.Surjective.{u₁, u₂} {α : Sort u₁} {β : Sort u₂} (f : α → β) : Prop\n```\n***\nA function `f : α → β` is called surjective if every `b : β` is equal to `f a`\nfor some `a : α`. \n***\n*import Mathlib.Init.Function*```lean\nProp\n```"}
+{"p": [[6, 116], [6, 117]], "hover_information": "```lean\np : X → Y\n```"}
+{":": [[6, 119], [6, 138]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hc": [[6, 120], [6, 122]], "hover_information": "```lean\nhc : Continuous p\n```"}
+{"Continuous ": [[6, 125], [6, 137]], "hover_information": "```lean\nContinuous.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] (f : X → Y) : Prop\n```\n***\nA function between topological spaces is continuous if the preimage\nof every open set is open. Registered as a structure to make sure it is not unfolded by Lean. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```"}
+{"p": [[6, 136], [6, 137]], "hover_information": "```lean\np : X → Y\n```"}
+{":": [[6, 139], [6, 172]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hp": [[6, 140], [6, 142]], "hover_information": "```lean\nhp : ∀ (y : Y), IsCompact (p ⁻¹' {y})\n```"}
+{"∀ , ": [[6, 145], [6, 171]], "hover_information": "```lean\nProp\n```"}
+{"y": [[6, 147], [6, 148]], "hover_information": "```lean\ny : Y\n```"}
+{"IsCompact ": [[6, 150], [6, 171]], "hover_information": "```lean\nIsCompact.{u_1} {X : Type u_1} [TopologicalSpace X] (s : Set X) : Prop\n```\n***\nA set `s` is compact if for every nontrivial filter `f` that contains `s`,\nthere exists `a ∈ s` such that every set of `f` meets every neighborhood of `a`. \n***\n*import Mathlib.Topology.Defs.Filter*```lean\nProp\n```"}
+{"p": [[6, 161], [6, 162]], "hover_information": "```lean\np : X → Y\n```"}
+{" ⁻¹' ": [[6, 161], [6, 170]], "hover_information": "```lean\nSet X\n```\n***\n`f ⁻¹' t` denotes the preimage of `t : Set β` under the function `f : α → β`. "}
+{"{}": [[6, 167], [6, 170]], "hover_information": "```lean\nSet Y\n```"}
+{"y": [[6, 168], [6, 169]], "hover_information": "```lean\ny : Y\n```"}
+{":": [[6, 173], [6, 194]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hY": [[6, 174], [6, 176]], "hover_information": "```lean\nhY : CompactSpace Y\n```"}
+{"CompactSpace ": [[6, 179], [6, 193]], "hover_information": "```lean\nCompactSpace.{u_1} (X : Type u_1) [TopologicalSpace X] : Prop\n```\n***\nType class for compact spaces. Separation is sometimes included in the definition, especially\nin the French literature, but we do not include it here. \n***\n*import Mathlib.Topology.Defs.Filter*```lean\nProp\n```"}
+{"Y": [[6, 192], [6, 193]], "hover_information": "```lean\nY : Type u_2\n```"}
+{"CompactSpace ": [[6, 197], [6, 211]], "hover_information": "```lean\nCompactSpace.{u_1} (X : Type u_1) [TopologicalSpace X] : Prop\n```\n***\nType class for compact spaces. Separation is sometimes included in the definition, especially\nin the French literature, but we do not include it here. \n***\n*import Mathlib.Topology.Defs.Filter*```lean\nProp\n```"}
+{"X": [[6, 210], [6, 211]], "hover_information": "```lean\nX : Type u_1\n```"}

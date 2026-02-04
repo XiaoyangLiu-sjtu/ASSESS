@@ -1,0 +1,109 @@
+{":": [[8, 21], [8, 30]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{":": [[8, 21], [8, 309]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"a": [[8, 22], [8, 23]], "hover_information": "```lean\na : ℝ\n```"}
+{"b": [[8, 24], [8, 25]], "hover_information": "```lean\nb : ℝ\n```"}
+{"ℝ": [[8, 28], [8, 29]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{":": [[8, 31], [8, 44]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hab": [[8, 32], [8, 35]], "hover_information": "```lean\nhab : a < b\n```"}
+{"a": [[8, 38], [8, 39]], "hover_information": "```lean\na : ℝ\n```"}
+{" < ": [[8, 38], [8, 43]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{"b": [[8, 42], [8, 43]], "hover_information": "```lean\nb : ℝ\n```"}
+{":": [[8, 45], [8, 56]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"f": [[8, 46], [8, 47]], "hover_information": "```lean\nf : ℝ → ℝ\n```"}
+{"ℝ": [[8, 50], [8, 51]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{" → ": [[8, 50], [8, 55]], "hover_information": "```lean\nType\n```"}
+{"ℝ": [[8, 54], [8, 55]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{"UniformContinuousOn  ": [[8, 59], [8, 94]], "hover_information": "```lean\nUniformContinuousOn.{ua, ub} {α : Type ua} {β : Type ub} [UniformSpace α] [UniformSpace β] (f : α → β) (s : Set α) :\n  Prop\n```\n***\nA function `f : α → β` is *uniformly continuous* on `s : Set α` if `(f x, f y)` tends to\nthe diagonal as `(x, y)` tends to the diagonal while remaining in `s ×ˢ s`.\nIn other words, if `x` is sufficiently close to `y`, then `f x` is close to\n`f y` no matter where `x` and `y` are located in `s`. \n***\n*import Mathlib.Topology.UniformSpace.Basic*```lean\nProp\n```"}
+{" ↔ ": [[8, 59], [8, 309]], "hover_information": "```lean\nProp\n```\n***\nIf and only if, or logical bi-implication. `a ↔ b` means that `a` implies `b` and vice versa.\nBy `propext`, this implies that `a` and `b` are equal and hence any expression involving `a`\nis equivalent to the corresponding expression with `b` instead.\n"}
+{"f": [[8, 79], [8, 80]], "hover_information": "```lean\nf : ℝ → ℝ\n```"}
+{"Set.Icc  ": [[8, 82], [8, 93]], "hover_information": "```lean\nSet.Icc.{u_1} {α : Type u_1} [Preorder α] (a b : α) : Set α\n```\n***\nLeft-closed right-closed interval \n***\n*import Mathlib.Order.Interval.Set.Basic*```lean\nSet ℝ\n```"}
+{"a": [[8, 90], [8, 91]], "hover_information": "```lean\na : ℝ\n```"}
+{"b": [[8, 92], [8, 93]], "hover_information": "```lean\nb : ℝ\n```"}
+{"∃  : , ": [[8, 97], [8, 309]], "hover_information": "```lean\nProp\n```"}
+{"μ": [[8, 99], [8, 100]], "hover_information": "```lean\nμ : ℝ → ℝ\n```"}
+{"ℝ": [[8, 103], [8, 104]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{" → ": [[8, 103], [8, 108]], "hover_information": "```lean\nType\n```"}
+{"ℝ": [[8, 107], [8, 108]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{" ∧ ": [[8, 110], [8, 309]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"Continuous ": [[8, 111], [8, 123]], "hover_information": "```lean\nContinuous.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] (f : X → Y) : Prop\n```\n***\nA function between topological spaces is continuous if the preimage\nof every open set is open. Registered as a structure to make sure it is not unfolded by Lean. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```"}
+{"μ": [[8, 122], [8, 123]], "hover_information": "```lean\nμ : ℝ → ℝ\n```"}
+{" ∧ ": [[8, 127], [8, 309]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"∀  , ": [[8, 128], [8, 168]], "hover_information": "```lean\nProp\n```"}
+{"x": [[8, 130], [8, 131]], "hover_information": "```lean\nx : ℝ\n```"}
+{"y": [[8, 132], [8, 133]], "hover_information": "```lean\ny : ℝ\n```"}
+{"0": [[8, 135], [8, 136]], "hover_information": "```lean\n0 : ℝ\n```"}
+{" < ": [[8, 135], [8, 140]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{" → ": [[8, 135], [8, 168]], "hover_information": "```lean\nProp\n```"}
+{"x": [[8, 139], [8, 140]], "hover_information": "```lean\nx : ℝ\n```"}
+{"0": [[8, 143], [8, 144]], "hover_information": "```lean\n0 : ℝ\n```"}
+{" < ": [[8, 143], [8, 148]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{" → ": [[8, 143], [8, 168]], "hover_information": "```lean\nProp\n```"}
+{"y": [[8, 147], [8, 148]], "hover_information": "```lean\ny : ℝ\n```"}
+{"x": [[8, 151], [8, 152]], "hover_information": "```lean\nx : ℝ\n```"}
+{" < ": [[8, 151], [8, 156]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{" → ": [[8, 151], [8, 168]], "hover_information": "```lean\nProp\n```"}
+{"y": [[8, 155], [8, 156]], "hover_information": "```lean\ny : ℝ\n```"}
+{"μ ": [[8, 159], [8, 162]], "hover_information": "```lean\nμ : ℝ → ℝ\n``````lean\nℝ\n```"}
+{" < ": [[8, 159], [8, 168]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{"x": [[8, 161], [8, 162]], "hover_information": "```lean\nx : ℝ\n```"}
+{"μ ": [[8, 165], [8, 168]], "hover_information": "```lean\nμ : ℝ → ℝ\n``````lean\nℝ\n```"}
+{"y": [[8, 167], [8, 168]], "hover_information": "```lean\ny : ℝ\n```"}
+{" ∧ ": [[8, 172], [8, 309]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"∀   , ": [[8, 173], [8, 237]], "hover_information": "```lean\nProp\n```\n***\nThe notation `∀ x < 2, p x` is shorthand for `∀ x, x < 2 → p x`,\nand similarly for other binary operators.\n"}
+{"ε": [[8, 175], [8, 176]], "hover_information": "```lean\nε : ℝ\n```"}
+{">": [[8, 177], [8, 180]], "hover_information": "Declare `∃ x > y, ...` as syntax for `∃ x, x > y ∧ ...` "}
+{"0": [[8, 179], [8, 180]], "hover_information": "```lean\n0 : ℝ\n```"}
+{"∃   , ": [[8, 182], [8, 237]], "hover_information": "```lean\nProp\n```\n***\nThe notation `∃ x < 2, p x` is shorthand for `∃ x, x < 2 ∧ p x`,\nand similarly for other binary operators.\n"}
+{"δ": [[8, 184], [8, 185]], "hover_information": "```lean\nδ : ℝ\n```"}
+{">": [[8, 186], [8, 189]], "hover_information": "Declare `∃ x > y, ...` as syntax for `∃ x, x > y ∧ ...` "}
+{"0": [[8, 188], [8, 189]], "hover_information": "```lean\n0 : ℝ\n```"}
+{"∀  , ": [[8, 191], [8, 237]], "hover_information": "```lean\nProp\n```"}
+{"s": [[8, 193], [8, 194]], "hover_information": "```lean\ns : ℝ\n```"}
+{"t": [[8, 195], [8, 196]], "hover_information": "```lean\nt : ℝ\n```"}
+{"0": [[8, 198], [8, 199]], "hover_information": "```lean\n0 : ℝ\n```"}
+{" < ": [[8, 198], [8, 203]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{" → ": [[8, 198], [8, 237]], "hover_information": "```lean\nProp\n```"}
+{"s": [[8, 202], [8, 203]], "hover_information": "```lean\ns : ℝ\n```"}
+{"0": [[8, 206], [8, 207]], "hover_information": "```lean\n0 : ℝ\n```"}
+{" < ": [[8, 206], [8, 211]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{" → ": [[8, 206], [8, 237]], "hover_information": "```lean\nProp\n```"}
+{"t": [[8, 210], [8, 211]], "hover_information": "```lean\nt : ℝ\n```"}
+{"s": [[8, 214], [8, 215]], "hover_information": "```lean\ns : ℝ\n```"}
+{" < ": [[8, 214], [8, 219]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{" → ": [[8, 214], [8, 237]], "hover_information": "```lean\nProp\n```"}
+{"t": [[8, 218], [8, 219]], "hover_information": "```lean\nt : ℝ\n```"}
+{"s": [[8, 222], [8, 223]], "hover_information": "```lean\ns : ℝ\n```"}
+{" < ": [[8, 222], [8, 227]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{" → ": [[8, 222], [8, 237]], "hover_information": "```lean\nProp\n```"}
+{"δ": [[8, 226], [8, 227]], "hover_information": "```lean\nδ : ℝ\n```"}
+{"μ ": [[8, 230], [8, 233]], "hover_information": "```lean\nμ : ℝ → ℝ\n``````lean\nℝ\n```"}
+{" < ": [[8, 230], [8, 237]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{"s": [[8, 232], [8, 233]], "hover_information": "```lean\ns : ℝ\n```"}
+{"ε": [[8, 236], [8, 237]], "hover_information": "```lean\nε : ℝ\n```"}
+{"∀  , ": [[8, 242], [8, 308]], "hover_information": "```lean\nProp\n```"}
+{"s": [[8, 244], [8, 245]], "hover_information": "```lean\ns : ℝ\n```"}
+{"t": [[8, 246], [8, 247]], "hover_information": "```lean\nt : ℝ\n```"}
+{"s": [[8, 249], [8, 250]], "hover_information": "```lean\ns : ℝ\n```"}
+{" ∈ ": [[8, 249], [8, 264]], "hover_information": "```lean\nProp\n```\n***\nThe membership relation `a ∈ s : Prop` where `a : α`, `s : γ`. "}
+{" → ": [[8, 249], [8, 308]], "hover_information": "```lean\nProp\n```"}
+{"Set.Icc  ": [[8, 253], [8, 264]], "hover_information": "```lean\nSet.Icc.{u_1} {α : Type u_1} [Preorder α] (a b : α) : Set α\n```\n***\nLeft-closed right-closed interval \n***\n*import Mathlib.Order.Interval.Set.Basic*```lean\nSet ℝ\n```"}
+{"a": [[8, 261], [8, 262]], "hover_information": "```lean\na : ℝ\n```"}
+{"b": [[8, 263], [8, 264]], "hover_information": "```lean\nb : ℝ\n```"}
+{"t": [[8, 267], [8, 268]], "hover_information": "```lean\nt : ℝ\n```"}
+{" ∈ ": [[8, 267], [8, 282]], "hover_information": "```lean\nProp\n```\n***\nThe membership relation `a ∈ s : Prop` where `a : α`, `s : γ`. "}
+{" → ": [[8, 267], [8, 308]], "hover_information": "```lean\nProp\n```"}
+{"Set.Icc  ": [[8, 271], [8, 282]], "hover_information": "```lean\nSet.Icc.{u_1} {α : Type u_1} [Preorder α] (a b : α) : Set α\n```\n***\nLeft-closed right-closed interval \n***\n*import Mathlib.Order.Interval.Set.Basic*```lean\nSet ℝ\n```"}
+{"a": [[8, 279], [8, 280]], "hover_information": "```lean\na : ℝ\n```"}
+{"b": [[8, 281], [8, 282]], "hover_information": "```lean\nb : ℝ\n```"}
+{"||": [[8, 285], [8, 296]], "hover_information": "```lean\nℝ\n```\n***\n`abs a` is the absolute value of `a`"}
+{" ≤ ": [[8, 285], [8, 308]], "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` "}
+{"f ": [[8, 286], [8, 289]], "hover_information": "```lean\nf : ℝ → ℝ\n``````lean\nℝ\n```"}
+{" - ": [[8, 286], [8, 295]], "hover_information": "```lean\nℝ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. "}
+{"s": [[8, 288], [8, 289]], "hover_information": "```lean\ns : ℝ\n```"}
+{"f ": [[8, 292], [8, 295]], "hover_information": "```lean\nf : ℝ → ℝ\n``````lean\nℝ\n```"}
+{"t": [[8, 294], [8, 295]], "hover_information": "```lean\nt : ℝ\n```"}
+{"μ ": [[8, 299], [8, 308]], "hover_information": "```lean\nμ : ℝ → ℝ\n``````lean\nℝ\n```"}
+{"||": [[8, 301], [8, 308]], "hover_information": "```lean\nℝ\n```\n***\n`abs a` is the absolute value of `a`"}
+{"s": [[8, 302], [8, 303]], "hover_information": "```lean\ns : ℝ\n```"}
+{" - ": [[8, 302], [8, 307]], "hover_information": "```lean\nℝ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. "}
+{"t": [[8, 306], [8, 307]], "hover_information": "```lean\nt : ℝ\n```"}

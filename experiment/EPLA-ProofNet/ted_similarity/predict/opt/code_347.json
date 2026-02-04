@@ -1,0 +1,277 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib\nimport Aesop\n\nset_option maxHeartbeats 0\n\nopen BigOperators Real Nat Topology Rat\n\n",
+        "formal_statement": "theorem test_problem (F : Type*) [Field F] [Infinite F] (V : Type*) [AddCommGroup V] [Module F V] : ¬ ∃ (S : Finset (Submodule F V)), S.Nonempty ∧ (∀ s ∈ S, s ≠ ⊤) ∧ ∀ v : V, ∃ s ∈ S, v ∈ s := by sorry"
+    },
+    {
+        "formal_content": "<SLOT> <SLOT> <SLOT> <SLOT> <SLOT> <SLOT> : <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "F",
+                        "hover_information": "```lean\nF : Type u_1\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Type*",
+                        "hover_information": "The syntax `variable (X Y ... Z : Type*)` creates a new distinct implicit universe variable\n`> 0` for each variable in the sequence. ",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "Field <SLOT>",
+                        "hover_information": "```lean\nField.{u} (K : Type u) : Type u\n```\n***\nA `Field` is a `CommRing` with multiplicative inverses for nonzero elements.\n\nAn instance of `Field K` includes maps `ratCast : ℚ → K` and `qsmul : ℚ → K → K`.\nThose two fields are needed to implement the `DivisionRing K → Algebra ℚ K` instance since we need\nto control the specific definitions for some special cases of `K` (in particular `K = ℚ` itself).\nSee also note [forgetful inheritance].\n\nIf the field has positive characteristic `p`, our division by zero convention forces\n`ratCast (1 / p) = 1 / 0 = 0`. \n***\n*import Mathlib.Algebra.Field.Defs*```lean\nType u_1\n```",
+                        "children": [
+                            {
+                                "formal_content": "F",
+                                "hover_information": "```lean\nF : Type u_1\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "Infinite <SLOT>",
+                        "hover_information": "```lean\nInfinite.{u_3} (α : Sort u_3) : Prop\n```\n***\nA type is said to be infinite if it is not finite. Note that `Infinite α` is equivalent to\n`IsEmpty (Fintype α)` or `IsEmpty (Finite α)`. \n***\n*import Mathlib.Data.Finite.Defs*```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "F",
+                                "hover_information": "```lean\nF : Type u_1\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "<SLOT> : <SLOT>",
+                "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n",
+                "children": [
+                    {
+                        "formal_content": "V",
+                        "hover_information": "```lean\nV : Type u_2\n```",
+                        "children": []
+                    },
+                    {
+                        "formal_content": "Type*",
+                        "hover_information": "The syntax `variable (X Y ... Z : Type*)` creates a new distinct implicit universe variable\n`> 0` for each variable in the sequence. ",
+                        "children": []
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "AddCommGroup <SLOT>",
+                        "hover_information": "```lean\nAddCommGroup.{u} (G : Type u) : Type u\n```\n***\nAn additive commutative group is an additive group with commutative `(+)`. \n***\n*import Mathlib.Algebra.Group.Defs*```lean\nType u_2\n```",
+                        "children": [
+                            {
+                                "formal_content": "V",
+                                "hover_information": "```lean\nV : Type u_2\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "[<SLOT>]",
+                "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n",
+                "children": [
+                    {
+                        "formal_content": "Module <SLOT> <SLOT>",
+                        "hover_information": "```lean\nModule.{u, v} (R : Type u) (M : Type v) [Semiring R] [AddCommMonoid M] : Type (max u v)\n```\n***\nA module is a generalization of vector spaces to a scalar semiring.\nIt consists of a scalar semiring `R` and an additive monoid of \"vectors\" `M`,\nconnected by a \"scalar multiplication\" operation `r • x : M`\n(where `r : R` and `x : M`) with some natural associativity and\ndistributivity axioms similar to those on a ring. \n***\n*import Mathlib.Algebra.Module.Defs*```lean\nType (max u_1 u_2)\n```",
+                        "children": [
+                            {
+                                "formal_content": "F",
+                                "hover_information": "```lean\nF : Type u_1\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "V",
+                                "hover_information": "```lean\nV : Type u_2\n```",
+                                "children": []
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "formal_content": "¬ <SLOT>",
+                "hover_information": "```lean\nProp\n```\n***\n`Not p`, or `¬p`, is the negation of `p`. It is defined to be `p → False`,\nso if your goal is `¬p` you can use `intro h` to turn the goal into\n`h : p ⊢ False`, and if you have `hn : ¬p` and `h : p` then `hn h : False`\nand `(hn h).elim` will prove anything.\nFor more information: [Propositional Logic](https://lean-lang.org/theorem_proving_in_lean4/propositions_and_proofs.html#propositional-logic)\n",
+                "children": [
+                    {
+                        "formal_content": "∃ <SLOT> : <SLOT>, <SLOT>",
+                        "hover_information": "```lean\nProp\n```",
+                        "children": [
+                            {
+                                "formal_content": "S",
+                                "hover_information": "```lean\nS : Finset (Submodule F V)\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "Finset <SLOT>",
+                                "hover_information": "```lean\nFinset.{u_4} (α : Type u_4) : Type u_4\n```\n***\n`Finset α` is the type of finite sets of elements of `α`. It is implemented\nas a multiset (a list up to permutation) which has no duplicate elements. \n***\n*import Mathlib.Data.Finset.Basic*```lean\nType u_2\n```",
+                                "children": [
+                                    {
+                                        "formal_content": "Submodule <SLOT> <SLOT>",
+                                        "hover_information": "```lean\nSubmodule.{u, v} (R : Type u) (M : Type v) [Semiring R] [AddCommMonoid M] [Module R M] : Type v\n```\n***\nA submodule of a module is one which is closed under vector operations.\nThis is a sufficient condition for the subset of vectors in the submodule\nto themselves form a module. \n***\n*import Mathlib.Algebra.Module.Submodule.Basic*```lean\nType u_2\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "F",
+                                                "hover_information": "```lean\nF : Type u_1\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "V",
+                                                "hover_information": "```lean\nV : Type u_2\n```",
+                                                "children": []
+                                            }
+                                        ]
+                                    }
+                                ]
+                            },
+                            {
+                                "formal_content": "<SLOT> ∧ <SLOT>",
+                                "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n",
+                                "children": [
+                                    {
+                                        "formal_content": "<SLOT>.<SLOT>",
+                                        "hover_information": "```lean\nProp\n```",
+                                        "children": [
+                                            {
+                                                "formal_content": "S",
+                                                "hover_information": "```lean\nS : Finset (Submodule F V)\n```",
+                                                "children": []
+                                            },
+                                            {
+                                                "formal_content": "Nonempty",
+                                                "hover_information": "```lean\nFinset.Nonempty.{u_1} {α : Type u_1} (s : Finset α) : Prop\n```\n***\nThe property `s.Nonempty` expresses the fact that the finset `s` is not empty. It should be used\nin theorem assumptions instead of `∃ x, x ∈ s` or `s ≠ ∅` as it gives access to a nice API thanks\nto the dot notation. \n***\n*import Mathlib.Data.Finset.Basic*",
+                                                "children": []
+                                            }
+                                        ]
+                                    },
+                                    {
+                                        "formal_content": "<SLOT> ∧ <SLOT>",
+                                        "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n",
+                                        "children": [
+                                            {
+                                                "formal_content": "∀ <SLOT> <SLOT>, <SLOT>",
+                                                "hover_information": "```lean\nProp\n```\n***\nThe notation `∀ x < 2, p x` is shorthand for `∀ x, x < 2 → p x`,\nand similarly for other binary operators.\n",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "s",
+                                                        "hover_information": "```lean\ns : Submodule F V\n```",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "∈ <SLOT>",
+                                                        "hover_information": "Declare `∀ x ∈ y, ...` as syntax for `∀ x, x ∈ y → ...` and `∃ x ∈ y, ...` as syntax for\n`∃ x, x ∈ y ∧ ...` ",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "S",
+                                                                "hover_information": "```lean\nS : Finset (Submodule F V)\n```",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    },
+                                                    {
+                                                        "formal_content": "<SLOT> ≠ <SLOT>",
+                                                        "hover_information": "```lean\nProp\n```\n***\n`a ≠ b`, or `Ne a b` is defined as `¬ (a = b)` or `a = b → False`,\nand asserts that `a` and `b` are not equal.\n",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "s",
+                                                                "hover_information": "```lean\ns : Submodule F V\n```",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "formal_content": "⊤",
+                                                                "hover_information": "```lean\n⊤ : Submodule F V\n```\n***\nThe top (`⊤`, `\\top`) element ",
+                                                                "children": []
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            },
+                                            {
+                                                "formal_content": "∀ <SLOT> : <SLOT>, <SLOT>",
+                                                "hover_information": "```lean\nProp\n```",
+                                                "children": [
+                                                    {
+                                                        "formal_content": "v",
+                                                        "hover_information": "```lean\nv : V\n```",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "V",
+                                                        "hover_information": "```lean\nV : Type u_2\n```",
+                                                        "children": []
+                                                    },
+                                                    {
+                                                        "formal_content": "∃ <SLOT> <SLOT>, <SLOT>",
+                                                        "hover_information": "```lean\nProp\n```\n***\nThe notation `∃ x < 2, p x` is shorthand for `∃ x, x < 2 ∧ p x`,\nand similarly for other binary operators.\n",
+                                                        "children": [
+                                                            {
+                                                                "formal_content": "s",
+                                                                "hover_information": "```lean\ns : Submodule F V\n```",
+                                                                "children": []
+                                                            },
+                                                            {
+                                                                "formal_content": "∈ <SLOT>",
+                                                                "hover_information": "Declare `∀ x ∈ y, ...` as syntax for `∀ x, x ∈ y → ...` and `∃ x ∈ y, ...` as syntax for\n`∃ x, x ∈ y ∧ ...` ",
+                                                                "children": [
+                                                                    {
+                                                                        "formal_content": "S",
+                                                                        "hover_information": "```lean\nS : Finset (Submodule F V)\n```",
+                                                                        "children": []
+                                                                    }
+                                                                ]
+                                                            },
+                                                            {
+                                                                "formal_content": "<SLOT> ∈ <SLOT>",
+                                                                "hover_information": "```lean\nProp\n```\n***\nThe membership relation `a ∈ s : Prop` where `a : α`, `s : γ`. ",
+                                                                "children": [
+                                                                    {
+                                                                        "formal_content": "v",
+                                                                        "hover_information": "```lean\nv : V\n```",
+                                                                        "children": []
+                                                                    },
+                                                                    {
+                                                                        "formal_content": "s",
+                                                                        "hover_information": "```lean\ns : Submodule F V\n```",
+                                                                        "children": []
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ]
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

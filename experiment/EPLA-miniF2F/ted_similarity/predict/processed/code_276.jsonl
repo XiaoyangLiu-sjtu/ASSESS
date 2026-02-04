@@ -1,0 +1,7 @@
+{":": [[5, 16], [5, 40]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"35": [[5, 18], [5, 20]], "hover_information": "```lean\n35 : ℕ\n```"}
+{" * ": [[5, 18], [5, 25]], "hover_information": "```lean\nℕ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" ≡  [MOD ]": [[5, 18], [5, 40]], "hover_information": "```lean\nProp\n```\n***\nModular equality. `n.ModEq a b`, or `a ≡ b [MOD n]`, means that `a - b` is a multiple of `n`. "}
+{"40": [[5, 23], [5, 25]], "hover_information": "```lean\n40 : ℕ\n```"}
+{"1": [[5, 28], [5, 29]], "hover_information": "```lean\n1 : ℕ\n```"}
+{"1399": [[5, 35], [5, 39]], "hover_information": "```lean\n1399 : ℕ\n```"}

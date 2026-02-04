@@ -1,0 +1,61 @@
+[
+    {
+        "informal_statement": "",
+        "header": "import Mathlib",
+        "formal_statement": "theorem my_favorite_theorem : let volumes := [1, 8, 27, 64, 125, 216, 343] let sides := volumes.map (fun v => Nat.pow v (1/3)) -- side lengths are cube roots of volumes let tower_surface_area := -- bottom face of the largest cube (sides.get! 6)^2 + -- top face of the smallest cube (sides.get! 0)^2 + -- lateral surface areas of all cubes (List.sum (sides.map (fun s => 4 * s^2))) - -- subtract twice the overlapping areas between adjacent cubes (List.sum (List.zipWith (fun a b => 2 * (min a b)^2) sides (sides.drop 1))) tower_surface_area = 658 := by sorry"
+    },
+    {
+        "formal_content": ": <SLOT>",
+        "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` ",
+        "children": [
+            {
+                "formal_content": "let <SLOT>",
+                "hover_information": "```lean\nSort u_1\n```\n***\n`let` is used to declare a local definition. Example:\n```\nlet x := 1\nlet y := x + 1\nx + y\n```\nSince functions are first class citizens in Lean, you can use `let` to declare\nlocal functions too.\n```\nlet double := fun x => 2*x\ndouble (double 3)\n```\nFor recursive definitions, you should use `let rec`.\nYou can also perform pattern matching using `let`. For example,\nassume `p` has type `Nat × Nat`, then you can write\n```\nlet (x, y) := p\nx + y\n```\n",
+                "children": [
+                    {
+                        "formal_content": "<SLOT> := <SLOT>",
+                        "hover_information": "`letDecl` matches the body of a let declaration `let f x1 x2 := e`,\n`let pat := e` (where `pat` is an arbitrary term) or `let f | pat1 => e1 | pat2 => e2 ...`\n(a pattern matching declaration), except for the `let` keyword itself.\n`let rec` declarations are not handled here. ",
+                        "children": [
+                            {
+                                "formal_content": "volumes",
+                                "hover_information": "```lean\nvolumes : List ℕ\n```",
+                                "children": []
+                            },
+                            {
+                                "formal_content": "[<SLOT>, <SLOT>, <SLOT>, <SLOT>, <SLOT>, 216, 343]",
+                                "hover_information": "```lean\nList ℕ\n```\n***\nThe syntax `[a, b, c]` is shorthand for `a :: b :: c :: []`, or\n`List.cons a (List.cons b (List.cons c List.nil))`. It allows conveniently constructing\nlist literals.\n\nFor lists of length at least 64, an alternative desugaring strategy is used\nwhich uses let bindings as intermediates as in\n`let left := [d, e, f]; a :: b :: c :: left` to avoid creating very deep expressions.\nNote that this changes the order of evaluation, although it should not be observable\nunless you use side effecting operations like `dbg_trace`.\n",
+                                "children": [
+                                    {
+                                        "formal_content": "1",
+                                        "hover_information": "```lean\n1 : ℕ\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "8",
+                                        "hover_information": "```lean\n8 : ℕ\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "27",
+                                        "hover_information": "```lean\n27 : ℕ\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "64",
+                                        "hover_information": "```lean\n64 : ℕ\n```",
+                                        "children": []
+                                    },
+                                    {
+                                        "formal_content": "125",
+                                        "hover_information": "```lean\n125 : ℕ\n```",
+                                        "children": []
+                                    }
+                                ]
+                            }
+                        ]
+                    }
+                ]
+            }
+        ]
+    }
+]

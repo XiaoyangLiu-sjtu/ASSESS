@@ -1,0 +1,21 @@
+{":": [[8, 24], [8, 31]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{":": [[8, 24], [8, 70]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"t": [[8, 25], [8, 26]], "hover_information": "```lean\nt : ℝ\n```"}
+{"ℝ": [[8, 29], [8, 30]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{" * ": [[8, 34], [8, 53]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" / ": [[8, 34], [8, 61]], "hover_information": "```lean\nℝ\n```\n***\n`a / b` computes the result of dividing `a` by `b`.\nThe meaning of this notation is type-dependent.\n* For most types like `Nat`, `Int`, `Rat`, `Real`, `a / 0` is defined to be `0`.\n* For `Nat`, `a / b` rounds downwards.\n* For `Int`, `a / b` rounds downwards if `b` is positive or upwards if `b` is negative.\n  It is implemented as `Int.ediv`, the unique function satisfiying\n  `a % b + b * (a / b) = a` and `0 ≤ a % b < natAbs b` for `b ≠ 0`.\n  Other rounding conventions are available using the functions\n  `Int.fdiv` (floor rounding) and `Int.div` (truncation rounding).\n* For `Float`, `a / 0` follows the IEEE 754 semantics for division,\n  usually resulting in `inf` or `nan`. "}
+{" ≤ ": [[8, 34], [8, 70]], "hover_information": "```lean\nProp\n```\n***\nThe less-equal relation: `x ≤ y` "}
+{"2": [[8, 35], [8, 36]], "hover_information": "```lean\n2 : ℝ\n```"}
+{" ^ ": [[8, 35], [8, 40]], "hover_information": "```lean\nℝ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{" - ": [[8, 35], [8, 48]], "hover_information": "```lean\nℝ\n```\n***\n`a - b` computes the difference of `a` and `b`.\nThe meaning of this notation is type-dependent.\n* For natural numbers, this operator saturates at 0: `a - b = 0` when `a ≤ b`. "}
+{"t": [[8, 39], [8, 40]], "hover_information": "```lean\nt : ℝ\n```"}
+{"3": [[8, 43], [8, 44]], "hover_information": "```lean\n3 : ℝ\n```"}
+{" * ": [[8, 43], [8, 48]], "hover_information": "```lean\nℝ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"t": [[8, 47], [8, 48]], "hover_information": "```lean\nt : ℝ\n```"}
+{"t": [[8, 52], [8, 53]], "hover_information": "```lean\nt : ℝ\n```"}
+{"4": [[8, 56], [8, 57]], "hover_information": "```lean\n4 : ℝ\n```"}
+{" ^ ": [[8, 56], [8, 61]], "hover_information": "```lean\nℝ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{"t": [[8, 60], [8, 61]], "hover_information": "```lean\nt : ℝ\n```"}
+{"1": [[8, 64], [8, 65]], "hover_information": "```lean\n1 : ℝ\n```"}
+{" / ": [[8, 64], [8, 70]], "hover_information": "```lean\nℝ\n```\n***\n`a / b` computes the result of dividing `a` by `b`.\nThe meaning of this notation is type-dependent.\n* For most types like `Nat`, `Int`, `Rat`, `Real`, `a / 0` is defined to be `0`.\n* For `Nat`, `a / b` rounds downwards.\n* For `Int`, `a / b` rounds downwards if `b` is positive or upwards if `b` is negative.\n  It is implemented as `Int.ediv`, the unique function satisfiying\n  `a % b + b * (a / b) = a` and `0 ≤ a % b < natAbs b` for `b ≠ 0`.\n  Other rounding conventions are available using the functions\n  `Int.fdiv` (floor rounding) and `Int.div` (truncation rounding).\n* For `Float`, `a / 0` follows the IEEE 754 semantics for division,\n  usually resulting in `inf` or `nan`. "}
+{"12": [[8, 68], [8, 70]], "hover_information": "```lean\n12 : ℝ\n```"}

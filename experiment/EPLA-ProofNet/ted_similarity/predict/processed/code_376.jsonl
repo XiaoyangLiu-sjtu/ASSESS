@@ -1,0 +1,23 @@
+{":": [[8, 21], [8, 32]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{":": [[8, 21], [8, 110]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"G": [[8, 22], [8, 23]], "hover_information": "```lean\nG : Type u_1\n```"}
+{"Type*": [[8, 26], [8, 31]], "hover_information": "The syntax `variable (X Y ... Z : Type*)` creates a new distinct implicit universe variable\n`> 0` for each variable in the sequence. "}
+{"[]": [[8, 33], [8, 42]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"Group ": [[8, 34], [8, 41]], "hover_information": "```lean\nGroup.{u} (G : Type u) : Type u\n```\n***\nA `Group` is a `Monoid` with an operation `⁻¹` satisfying `a⁻¹ * a = 1`.\n\nThere is also a division operation `/` such that `a / b = a * b⁻¹`,\nwith a default so that `a / b = a * b⁻¹` holds by definition.\n\nUse `Group.ofLeftAxioms` or `Group.ofRightAxioms` to define a group structure\non a type with the minumum proof obligations.\n\n***\n*import Mathlib.Algebra.Group.Defs*```lean\nType u_1\n```"}
+{"G": [[8, 40], [8, 41]], "hover_information": "```lean\nG : Type u_1\n```"}
+{":": [[8, 43], [8, 59]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"H": [[8, 44], [8, 45]], "hover_information": "```lean\nH : Subgroup G\n```"}
+{"Subgroup ": [[8, 48], [8, 58]], "hover_information": "```lean\nSubgroup.{u_5} (G : Type u_5) [Group G] : Type u_5\n```\n***\nA subgroup of a group `G` is a subset containing 1, closed under multiplication\nand closed under multiplicative inverse. \n***\n*import Mathlib.Algebra.Group.Subgroup.Basic*```lean\nType u_1\n```"}
+{"G": [[8, 57], [8, 58]], "hover_information": "```lean\nG : Type u_1\n```"}
+{"[]": [[8, 60], [8, 70]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"H": [[8, 61], [8, 62]], "hover_information": "```lean\nH : Subgroup G\n```"}
+{".": [[8, 61], [8, 69]], "hover_information": "```lean\nProp\n```"}
+{"Normal": [[8, 63], [8, 69]], "hover_information": "```lean\nSubgroup.Normal.{u_1} {G : Type u_1} [Group G] (H : Subgroup G) : Prop\n```\n***\nA subgroup is normal if whenever `n ∈ H`, then `g * n * g⁻¹ ∈ H` for every `g : G` \n***\n*import Mathlib.Algebra.Group.Subgroup.Basic*"}
+{":": [[8, 71], [8, 89]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"h": [[8, 72], [8, 73]], "hover_information": "```lean\nh : IsSolvable G\n```"}
+{"IsSolvable ": [[8, 76], [8, 88]], "hover_information": "```lean\nIsSolvable.{u_1} (G : Type u_1) [Group G] : Prop\n```\n***\nA group `G` is solvable if its derived series is eventually trivial. We use this definition\nbecause it's the most convenient one to work with. \n***\n*import Mathlib.GroupTheory.Solvable*```lean\nProp\n```"}
+{"G": [[8, 87], [8, 88]], "hover_information": "```lean\nG : Type u_1\n```"}
+{"IsSolvable ": [[8, 92], [8, 110]], "hover_information": "```lean\nIsSolvable.{u_1} (G : Type u_1) [Group G] : Prop\n```\n***\nA group `G` is solvable if its derived series is eventually trivial. We use this definition\nbecause it's the most convenient one to work with. \n***\n*import Mathlib.GroupTheory.Solvable*```lean\nProp\n```"}
+{"G": [[8, 104], [8, 105]], "hover_information": "```lean\nG : Type u_1\n```"}
+{" ⧸ ": [[8, 104], [8, 109]], "hover_information": "```lean\nType u_1\n```\n***\nQuotient notation based on the `HasQuotient` typeclass "}
+{"H": [[8, 108], [8, 109]], "hover_information": "```lean\nH : Subgroup G\n```"}

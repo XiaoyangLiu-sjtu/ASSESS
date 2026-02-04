@@ -1,0 +1,40 @@
+{":": [[2, 28], [2, 143]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"∀   , ": [[2, 30], [2, 143]], "hover_information": "```lean\nProp\n```"}
+{":": [[2, 32], [2, 43]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"U": [[2, 33], [2, 34]], "hover_information": "```lean\nU : Set ℝ\n```"}
+{"Set ": [[2, 37], [2, 42]], "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType\n```"}
+{"ℝ": [[2, 41], [2, 42]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{"IsOpen ": [[2, 45], [2, 53]], "hover_information": "```lean\nIsOpen.{u} {X : Type u} [TopologicalSpace X] : Set X → Prop\n```\n***\n`IsOpen s` means that `s` is open in the ambient topological space on `X` \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```"}
+{" ↔ ": [[2, 45], [2, 143]], "hover_information": "```lean\nProp\n```\n***\nIf and only if, or logical bi-implication. `a ↔ b` means that `a` implies `b` and vice versa.\nBy `propext`, this implies that `a` and `b` are equal and hence any expression involving `a`\nis equivalent to the corresponding expression with `b` instead.\n"}
+{"U": [[2, 52], [2, 53]], "hover_information": "```lean\nU : Set ℝ\n```"}
+{"∀   , ": [[2, 56], [2, 143]], "hover_information": "```lean\nProp\n```\n***\nThe notation `∀ x < 2, p x` is shorthand for `∀ x, x < 2 → p x`,\nand similarly for other binary operators.\n"}
+{"x": [[2, 58], [2, 59]], "hover_information": "```lean\nx : ℝ\n```"}
+{"∈": [[2, 60], [2, 63]], "hover_information": "Declare `∀ x ∈ y, ...` as syntax for `∀ x, x ∈ y → ...` and `∃ x ∈ y, ...` as syntax for\n`∃ x, x ∈ y ∧ ...` "}
+{"U": [[2, 62], [2, 63]], "hover_information": "```lean\nU : Set ℝ\n```"}
+{"∃   : , ": [[2, 65], [2, 143]], "hover_information": "```lean\nProp\n```"}
+{"a": [[2, 68], [2, 69]], "hover_information": "```lean\na : ℚ\n```"}
+{"b": [[2, 70], [2, 71]], "hover_information": "```lean\nb : ℚ\n```"}
+{"ℚ": [[2, 74], [2, 75]], "hover_information": "```lean\nRat : Type\n```\n***\nRational numbers, implemented as a pair of integers `num / den` such that the\ndenominator is positive and the numerator and denominator are coprime.\n\n***\n*import Batteries.Data.Rat.Basic*"}
+{"a": [[2, 78], [2, 79]], "hover_information": "```lean\na : ℚ\n```"}
+{" < ": [[2, 78], [2, 83]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{" ∧ ": [[2, 78], [2, 143]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"b": [[2, 82], [2, 83]], "hover_information": "```lean\nb : ℚ\n```"}
+{"x": [[2, 86], [2, 87]], "hover_information": "```lean\nx : ℝ\n```"}
+{" ∈ ": [[2, 86], [2, 113]], "hover_information": "```lean\nProp\n```\n***\nThe membership relation `a ∈ s : Prop` where `a : α`, `s : γ`. "}
+{" ∧ ": [[2, 86], [2, 143]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"Set.Ioo  ": [[2, 90], [2, 113]], "hover_information": "```lean\nSet.Ioo.{u_1} {α : Type u_1} [Preorder α] (a b : α) : Set α\n```\n***\nLeft-open right-open interval \n***\n*import Mathlib.Order.Interval.Set.Basic*```lean\nSet ℝ\n```"}
+{" : ": [[2, 98], [2, 105]], "hover_information": "```lean\nℝ\n```\n***\nType ascription notation: `(0 : Int)` instructs Lean to process `0` as a value of type `Int`.\nAn empty type ascription `(e :)` elaborates `e` without the expected type.\nThis is occasionally useful when Lean's heuristics for filling arguments from the expected type\ndo not yield the right result.\n"}
+{"a": [[2, 99], [2, 100]], "hover_information": "```lean\na : ℚ\n```"}
+{"ℝ": [[2, 103], [2, 104]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{" : ": [[2, 106], [2, 113]], "hover_information": "```lean\nℝ\n```\n***\nType ascription notation: `(0 : Int)` instructs Lean to process `0` as a value of type `Int`.\nAn empty type ascription `(e :)` elaborates `e` without the expected type.\nThis is occasionally useful when Lean's heuristics for filling arguments from the expected type\ndo not yield the right result.\n"}
+{"b": [[2, 107], [2, 108]], "hover_information": "```lean\nb : ℚ\n```"}
+{"ℝ": [[2, 111], [2, 112]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{"Set.Ioo  ": [[2, 116], [2, 139]], "hover_information": "```lean\nSet.Ioo.{u_1} {α : Type u_1} [Preorder α] (a b : α) : Set α\n```\n***\nLeft-open right-open interval \n***\n*import Mathlib.Order.Interval.Set.Basic*```lean\nSet ℝ\n```"}
+{" ⊆ ": [[2, 116], [2, 143]], "hover_information": "```lean\nProp\n```\n***\nSubset relation: `a ⊆ b`  "}
+{" : ": [[2, 124], [2, 131]], "hover_information": "```lean\nℝ\n```\n***\nType ascription notation: `(0 : Int)` instructs Lean to process `0` as a value of type `Int`.\nAn empty type ascription `(e :)` elaborates `e` without the expected type.\nThis is occasionally useful when Lean's heuristics for filling arguments from the expected type\ndo not yield the right result.\n"}
+{"a": [[2, 125], [2, 126]], "hover_information": "```lean\na : ℚ\n```"}
+{"ℝ": [[2, 129], [2, 130]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{" : ": [[2, 132], [2, 139]], "hover_information": "```lean\nℝ\n```\n***\nType ascription notation: `(0 : Int)` instructs Lean to process `0` as a value of type `Int`.\nAn empty type ascription `(e :)` elaborates `e` without the expected type.\nThis is occasionally useful when Lean's heuristics for filling arguments from the expected type\ndo not yield the right result.\n"}
+{"b": [[2, 133], [2, 134]], "hover_information": "```lean\nb : ℚ\n```"}
+{"ℝ": [[2, 137], [2, 138]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{"U": [[2, 142], [2, 143]], "hover_information": "```lean\nU : Set ℝ\n```"}

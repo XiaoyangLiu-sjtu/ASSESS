@@ -1,0 +1,36 @@
+{"{:}": [[6, 22], [6, 35]], "hover_information": "Implicit binder, like `{x y : A}` or `{x y}`.\nIn regular applications, whenever all parameters before it have been specified,\nthen a `_` placeholder is automatically inserted for this parameter.\nImplicit parameters should be able to be determined from the other arguments and the return type\nby unification.\n\nIn `@` explicit mode, implicit binders behave like explicit binders.\n"}
+{":": [[6, 22], [6, 174]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"X": [[6, 23], [6, 24]], "hover_information": "```lean\nX : Type u_1\n```"}
+{"Y": [[6, 25], [6, 26]], "hover_information": "```lean\nY : Type u_2\n```"}
+{"Type*": [[6, 29], [6, 34]], "hover_information": "The syntax `variable (X Y ... Z : Type*)` creates a new distinct implicit universe variable\n`> 0` for each variable in the sequence. "}
+{"[]": [[6, 36], [6, 56]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"TopologicalSpace ": [[6, 37], [6, 55]], "hover_information": "```lean\nTopologicalSpace.{u} (X : Type u) : Type u\n```\n***\nA topology on `X`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nType u_1\n```"}
+{"X": [[6, 54], [6, 55]], "hover_information": "```lean\nX : Type u_1\n```"}
+{"[]": [[6, 57], [6, 77]], "hover_information": "Instance-implicit binder, like `[C]` or `[inst : C]`.\nIn regular applications without `@` explicit mode, it is automatically inserted\nand solved for by typeclass inference for the specified class `C`.\nIn `@` explicit mode, if `_` is used for an an instance-implicit parameter, then it is still solved for by typeclass inference;\nuse `(_)` to inhibit this and have it be solved for by unification instead, like an implicit argument.\n"}
+{"TopologicalSpace ": [[6, 58], [6, 76]], "hover_information": "```lean\nTopologicalSpace.{u} (X : Type u) : Type u\n```\n***\nA topology on `X`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nType u_2\n```"}
+{"Y": [[6, 75], [6, 76]], "hover_information": "```lean\nY : Type u_2\n```"}
+{":": [[6, 78], [6, 89]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"p": [[6, 79], [6, 80]], "hover_information": "```lean\np : X → Y\n```"}
+{"X": [[6, 83], [6, 84]], "hover_information": "```lean\nX : Type u_1\n```"}
+{" → ": [[6, 83], [6, 88]], "hover_information": "```lean\nType (max u_1 u_2)\n```"}
+{"Y": [[6, 87], [6, 88]], "hover_information": "```lean\nY : Type u_2\n```"}
+{":": [[6, 90], [6, 108]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hp": [[6, 91], [6, 93]], "hover_information": "```lean\nhp : IsOpenMap p\n```"}
+{"IsOpenMap ": [[6, 96], [6, 107]], "hover_information": "```lean\nIsOpenMap.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] (f : X → Y) : Prop\n```\n***\nA map `f : X → Y` is said to be an *open map*,\nif the image of any open `U : Set X` is open in `Y`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```"}
+{"p": [[6, 106], [6, 107]], "hover_information": "```lean\np : X → Y\n```"}
+{":": [[6, 109], [6, 120]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"A": [[6, 110], [6, 111]], "hover_information": "```lean\nA : Set X\n```"}
+{"Set ": [[6, 114], [6, 119]], "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType u_1\n```"}
+{"X": [[6, 118], [6, 119]], "hover_information": "```lean\nX : Type u_1\n```"}
+{":": [[6, 121], [6, 136]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hA": [[6, 122], [6, 124]], "hover_information": "```lean\nhA : IsOpen A\n```"}
+{"IsOpen ": [[6, 127], [6, 135]], "hover_information": "```lean\nIsOpen.{u} {X : Type u} [TopologicalSpace X] : Set X → Prop\n```\n***\n`IsOpen s` means that `s` is open in the ambient topological space on `X` \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```"}
+{"A": [[6, 134], [6, 135]], "hover_information": "```lean\nA : Set X\n```"}
+{"IsOpenMap ": [[6, 139], [6, 174]], "hover_information": "```lean\nIsOpenMap.{u, v} {X : Type u} {Y : Type v} [TopologicalSpace X] [TopologicalSpace Y] (f : X → Y) : Prop\n```\n***\nA map `f : X → Y` is said to be an *open map*,\nif the image of any open `U : Set X` is open in `Y`. \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```"}
+{" : ": [[6, 149], [6, 174]], "hover_information": "```lean\n↑A → Y\n```\n***\nType ascription notation: `(0 : Int)` instructs Lean to process `0` as a value of type `Int`.\nAn empty type ascription `(e :)` elaborates `e` without the expected type.\nThis is occasionally useful when Lean's heuristics for filling arguments from the expected type\ndo not yield the right result.\n"}
+{"p": [[6, 150], [6, 151]], "hover_information": "```lean\np : X → Y\n```"}
+{" ∘ ": [[6, 150], [6, 165]], "hover_information": "```lean\n↑A → Y\n```\n***\nFunction composition is the act of pipelining the result of one function, to the input of another, creating an entirely new function.\nExample:\n```\n#eval Function.comp List.reverse (List.drop 2) [3, 2, 4, 1]\n-- [1, 4]\n```\nYou can use the notation `f ∘ g` as shorthand for `Function.comp f g`.\n```\n#eval (List.reverse ∘ List.drop 2) [3, 2, 4, 1]\n-- [1, 4]\n```\nA simpler way of thinking about it, is that `List.reverse ∘ List.drop 2`\nis equivalent to `fun xs => List.reverse (List.drop 2 xs)`,\nthe benefit is that the meaning of composition is obvious,\nand the representation is compact.\n"}
+{"Subtype.val": [[6, 154], [6, 165]], "hover_information": "```lean\nSubtype.val.{u} {α : Sort u} {p : α → Prop} (self : Subtype p) : α\n```\n***\nIf `s : {x // p x}` then `s.val : α` is the underlying element in the base\ntype. You can also write this as `s.1`, or simply as `s` when the type is\nknown from context. \n***\n*import Init.Prelude*"}
+{"A": [[6, 168], [6, 169]], "hover_information": "```lean\nA : Set X\n```"}
+{" → ": [[6, 168], [6, 173]], "hover_information": "```lean\nType (max u_1 u_2)\n```"}
+{"Y": [[6, 172], [6, 173]], "hover_information": "```lean\nY : Type u_2\n```"}

@@ -1,0 +1,21 @@
+{":": [[5, 37], [5, 46]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{":": [[5, 37], [5, 87]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"a": [[5, 38], [5, 39]], "hover_information": "```lean\na : ℤ\n```"}
+{"b": [[5, 40], [5, 41]], "hover_information": "```lean\nb : ℤ\n```"}
+{"ℤ": [[5, 44], [5, 45]], "hover_information": "```lean\nInt : Type\n```\n***\nThe type of integers. It is defined as an inductive type based on the\nnatural number type `Nat` featuring two constructors: \"a natural\nnumber is an integer\", and \"the negation of a successor of a natural\nnumber is an integer\". The former represents integers between `0`\n(inclusive) and `∞`, and the latter integers between `-∞` and `-1`\n(inclusive).\n\nThis type is special-cased by the compiler. The runtime has a special\nrepresentation for `Int` which stores \"small\" signed numbers directly,\nand larger numbers use an arbitrary precision \"bignum\" library\n(usually [GMP](https://gmplib.org/)). A \"small number\" is an integer\nthat can be encoded with 63 bits (31 bits on 32-bits architectures).\n\n***\n*import Init.Data.Int.Basic*"}
+{"¬": [[5, 49], [5, 67]], "hover_information": "```lean\nProp\n```\n***\n`Not p`, or `¬p`, is the negation of `p`. It is defined to be `p → False`,\nso if your goal is `¬p` you can use `intro h` to turn the goal into\n`h : p ⊢ False`, and if you have `hn : ¬p` and `h : p` then `hn h : False`\nand `(hn h).elim` will prove anything.\nFor more information: [Propositional Logic](https://lean-lang.org/theorem_proving_in_lean4/propositions_and_proofs.html#propositional-logic)\n"}
+{" ↔ ": [[5, 49], [5, 87]], "hover_information": "```lean\nProp\n```\n***\nIf and only if, or logical bi-implication. `a ↔ b` means that `a` implies `b` and vice versa.\nBy `propext`, this implies that `a` and `b` are equal and hence any expression involving `a`\nis equivalent to the corresponding expression with `b` instead.\n"}
+{"Even ": [[5, 51], [5, 57]], "hover_information": "```lean\nEven.{u_2} {α : Type u_2} [Add α] (a : α) : Prop\n```\n***\nAn element `a` of a type `α` with addition satisfies `Even a` if `a = r + r`,\nfor some `r : α`.\n***\n*import Mathlib.Algebra.Group.Even*```lean\nProp\n```"}
+{" ∧ ": [[5, 51], [5, 66]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"a": [[5, 56], [5, 57]], "hover_information": "```lean\na : ℤ\n```"}
+{"Even ": [[5, 60], [5, 66]], "hover_information": "```lean\nEven.{u_2} {α : Type u_2} [Add α] (a : α) : Prop\n```\n***\nAn element `a` of a type `α` with addition satisfies `Even a` if `a = r + r`,\nfor some `r : α`.\n***\n*import Mathlib.Algebra.Group.Even*```lean\nProp\n```"}
+{"b": [[5, 65], [5, 66]], "hover_information": "```lean\nb : ℤ\n```"}
+{"8": [[5, 70], [5, 71]], "hover_information": "```lean\n8 : ℤ\n```"}
+{" ∣ ": [[5, 70], [5, 87]], "hover_information": "```lean\nProp\n```\n***\nDivisibility. `a ∣ b` (typed as `\\|`) means that there is some `c` such that `b = a * c`. "}
+{"a": [[5, 74], [5, 75]], "hover_information": "```lean\na : ℤ\n```"}
+{" ^ ": [[5, 74], [5, 79]], "hover_information": "```lean\nℤ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[5, 74], [5, 87]], "hover_information": "```lean\nℤ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"2": [[5, 78], [5, 79]], "hover_information": "```lean\n2 : ℕ\n```"}
+{"b": [[5, 82], [5, 83]], "hover_information": "```lean\nb : ℤ\n```"}
+{" ^ ": [[5, 82], [5, 87]], "hover_information": "```lean\nℤ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{"2": [[5, 86], [5, 87]], "hover_information": "```lean\n2 : ℕ\n```"}

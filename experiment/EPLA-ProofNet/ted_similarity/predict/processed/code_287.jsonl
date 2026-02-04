@@ -1,0 +1,49 @@
+{":": [[8, 21], [8, 32]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{":": [[8, 21], [8, 186]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"Ω": [[8, 22], [8, 23]], "hover_information": "```lean\nΩ : Set ℂ\n```"}
+{"Set ": [[8, 26], [8, 31]], "hover_information": "```lean\nSet.{u} (α : Type u) : Type u\n```\n***\nA set is a collection of elements of some type `α`.\n\nAlthough `Set` is defined as `α → Prop`, this is an implementation detail which should not be\nrelied on. Instead, `setOf` and membership of a set (`∈`) should be used to convert between sets\nand predicates.\n\n***\n*import Mathlib.Init.Set*```lean\nType\n```"}
+{"ℂ": [[8, 30], [8, 31]], "hover_information": "```lean\nComplex : Type\n```\n***\nComplex numbers consist of two `Real`s: a real part `re` and an imaginary part `im`. \n***\n*import Mathlib.Data.Complex.Basic*"}
+{":": [[8, 33], [8, 48]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hΩ": [[8, 34], [8, 36]], "hover_information": "```lean\nhΩ : IsOpen Ω\n```"}
+{"IsOpen ": [[8, 39], [8, 47]], "hover_information": "```lean\nIsOpen.{u} {X : Type u} [TopologicalSpace X] : Set X → Prop\n```\n***\n`IsOpen s` means that `s` is open in the ambient topological space on `X` \n***\n*import Mathlib.Topology.Defs.Basic*```lean\nProp\n```"}
+{"Ω": [[8, 46], [8, 47]], "hover_information": "```lean\nΩ : Set ℂ\n```"}
+{":": [[8, 49], [8, 60]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"f": [[8, 50], [8, 51]], "hover_information": "```lean\nf : ℂ → ℂ\n```"}
+{"ℂ": [[8, 54], [8, 55]], "hover_information": "```lean\nComplex : Type\n```\n***\nComplex numbers consist of two `Real`s: a real part `re` and an imaginary part `im`. \n***\n*import Mathlib.Data.Complex.Basic*"}
+{" → ": [[8, 54], [8, 59]], "hover_information": "```lean\nType\n```"}
+{"ℂ": [[8, 58], [8, 59]], "hover_information": "```lean\nComplex : Type\n```\n***\nComplex numbers consist of two `Real`s: a real part `re` and an imaginary part `im`. \n***\n*import Mathlib.Data.Complex.Basic*"}
+{":": [[8, 61], [8, 104]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"hf_holo": [[8, 62], [8, 69]], "hover_information": "```lean\nhf_holo : ∀ z ∈ Ω, DifferentiableAt ℂ f z\n```"}
+{"∀   , ": [[8, 72], [8, 103]], "hover_information": "```lean\nProp\n```\n***\nThe notation `∀ x < 2, p x` is shorthand for `∀ x, x < 2 → p x`,\nand similarly for other binary operators.\n"}
+{"z": [[8, 74], [8, 75]], "hover_information": "```lean\nz : ℂ\n```"}
+{"∈": [[8, 76], [8, 79]], "hover_information": "Declare `∀ x ∈ y, ...` as syntax for `∀ x, x ∈ y → ...` and `∃ x ∈ y, ...` as syntax for\n`∃ x, x ∈ y ∧ ...` "}
+{"Ω": [[8, 78], [8, 79]], "hover_information": "```lean\nΩ : Set ℂ\n```"}
+{"DifferentiableAt   ": [[8, 81], [8, 103]], "hover_information": "```lean\nDifferentiableAt.{u_3, u_2, u_1} (𝕜 : Type u_1) [NontriviallyNormedField 𝕜] {E : Type u_2} [NormedAddCommGroup E]\n  [NormedSpace 𝕜 E] {F : Type u_3} [NormedAddCommGroup F] [NormedSpace 𝕜 F] (f : E → F) (x : E) : Prop\n```\n***\nA function `f` is differentiable at a point `x` if it admits a derivative there (possibly\nnon-unique). \n***\n*import Mathlib.Analysis.Calculus.FDeriv.Basic*```lean\nProp\n```"}
+{"ℂ": [[8, 98], [8, 99]], "hover_information": "```lean\nComplex : Type\n```\n***\nComplex numbers consist of two `Real`s: a real part `re` and an imaginary part `im`. \n***\n*import Mathlib.Data.Complex.Basic*"}
+{"f": [[8, 100], [8, 101]], "hover_information": "```lean\nf : ℂ → ℂ\n```"}
+{"z": [[8, 102], [8, 103]], "hover_information": "```lean\nz : ℂ\n```"}
+{":": [[8, 105], [8, 158]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"h_im_const": [[8, 106], [8, 116]], "hover_information": "```lean\nh_im_const : ∃ c, ∀ z ∈ Ω, (f z).im = c\n```"}
+{"∃  : , ": [[8, 119], [8, 157]], "hover_information": "```lean\nProp\n```"}
+{"c": [[8, 121], [8, 122]], "hover_information": "```lean\nc : ℝ\n```"}
+{"ℝ": [[8, 125], [8, 126]], "hover_information": "```lean\nReal : Type\n```\n***\nThe type `ℝ` of real numbers constructed as equivalence classes of Cauchy sequences of rational\nnumbers. \n***\n*import Mathlib.Data.Real.Basic*"}
+{"∀   , ": [[8, 128], [8, 157]], "hover_information": "```lean\nProp\n```\n***\nThe notation `∀ x < 2, p x` is shorthand for `∀ x, x < 2 → p x`,\nand similarly for other binary operators.\n"}
+{"z": [[8, 130], [8, 131]], "hover_information": "```lean\nz : ℂ\n```"}
+{"∈": [[8, 132], [8, 135]], "hover_information": "Declare `∀ x ∈ y, ...` as syntax for `∀ x, x ∈ y → ...` and `∃ x ∈ y, ...` as syntax for\n`∃ x, x ∈ y ∧ ...` "}
+{"Ω": [[8, 134], [8, 135]], "hover_information": "```lean\nΩ : Set ℂ\n```"}
+{"Complex.im ": [[8, 137], [8, 153]], "hover_information": "```lean\nComplex.im (self : ℂ) : ℝ\n```\n***\nThe imaginary part of a complex number. \n***\n*import Mathlib.Data.Complex.Basic*```lean\nℝ\n```"}
+{" = ": [[8, 137], [8, 157]], "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n"}
+{"f ": [[8, 149], [8, 152]], "hover_information": "```lean\nf : ℂ → ℂ\n``````lean\nℂ\n```"}
+{"z": [[8, 151], [8, 152]], "hover_information": "```lean\nz : ℂ\n```"}
+{"c": [[8, 156], [8, 157]], "hover_information": "```lean\nc : ℝ\n```"}
+{"∃  : , ": [[8, 161], [8, 186]], "hover_information": "```lean\nProp\n```"}
+{"c": [[8, 163], [8, 164]], "hover_information": "```lean\nc : ℂ\n```"}
+{"ℂ": [[8, 167], [8, 168]], "hover_information": "```lean\nComplex : Type\n```\n***\nComplex numbers consist of two `Real`s: a real part `re` and an imaginary part `im`. \n***\n*import Mathlib.Data.Complex.Basic*"}
+{"∀   , ": [[8, 170], [8, 186]], "hover_information": "```lean\nProp\n```\n***\nThe notation `∀ x < 2, p x` is shorthand for `∀ x, x < 2 → p x`,\nand similarly for other binary operators.\n"}
+{"z": [[8, 172], [8, 173]], "hover_information": "```lean\nz : ℂ\n```"}
+{"∈": [[8, 174], [8, 177]], "hover_information": "Declare `∀ x ∈ y, ...` as syntax for `∀ x, x ∈ y → ...` and `∃ x ∈ y, ...` as syntax for\n`∃ x, x ∈ y ∧ ...` "}
+{"Ω": [[8, 176], [8, 177]], "hover_information": "```lean\nΩ : Set ℂ\n```"}
+{"f ": [[8, 179], [8, 182]], "hover_information": "```lean\nf : ℂ → ℂ\n``````lean\nℂ\n```"}
+{" = ": [[8, 179], [8, 186]], "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n"}
+{"z": [[8, 181], [8, 182]], "hover_information": "```lean\nz : ℂ\n```"}
+{"c": [[8, 185], [8, 186]], "hover_information": "```lean\nc : ℂ\n```"}

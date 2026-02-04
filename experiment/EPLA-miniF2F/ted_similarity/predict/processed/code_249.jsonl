@@ -1,0 +1,47 @@
+{":": [[5, 28], [5, 39]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{":": [[5, 28], [5, 126]], "hover_information": "`declSig` matches the signature of a declaration with required type: a list of binders and then `: type` "}
+{"x": [[5, 29], [5, 30]], "hover_information": "```lean\nx : ℤ\n```"}
+{"y": [[5, 31], [5, 32]], "hover_information": "```lean\ny : ℤ\n```"}
+{"z": [[5, 33], [5, 34]], "hover_information": "```lean\nz : ℤ\n```"}
+{"ℤ": [[5, 37], [5, 38]], "hover_information": "```lean\nInt : Type\n```\n***\nThe type of integers. It is defined as an inductive type based on the\nnatural number type `Nat` featuring two constructors: \"a natural\nnumber is an integer\", and \"the negation of a successor of a natural\nnumber is an integer\". The former represents integers between `0`\n(inclusive) and `∞`, and the latter integers between `-∞` and `-1`\n(inclusive).\n\nThis type is special-cased by the compiler. The runtime has a special\nrepresentation for `Int` which stores \"small\" signed numbers directly,\nand larger numbers use an arbitrary precision \"bignum\" library\n(usually [GMP](https://gmplib.org/)). A \"small number\" is an integer\nthat can be encoded with 63 bits (31 bits on 32-bits architectures).\n\n***\n*import Init.Data.Int.Basic*"}
+{":": [[5, 40], [5, 68]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"h₀": [[5, 41], [5, 43]], "hover_information": "```lean\nh₀ : 0 < x ∧ 0 < y ∧ 0 < z\n```"}
+{"0": [[5, 46], [5, 47]], "hover_information": "```lean\n0 : ℤ\n```"}
+{" < ": [[5, 46], [5, 51]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{" ∧ ": [[5, 46], [5, 67]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"x": [[5, 50], [5, 51]], "hover_information": "```lean\nx : ℤ\n```"}
+{"0": [[5, 54], [5, 55]], "hover_information": "```lean\n0 : ℤ\n```"}
+{" < ": [[5, 54], [5, 59]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{" ∧ ": [[5, 54], [5, 67]], "hover_information": "```lean\nProp\n```\n***\n`And a b`, or `a ∧ b`, is the conjunction of propositions. It can be\nconstructed and destructed like a pair: if `ha : a` and `hb : b` then\n`⟨ha, hb⟩ : a ∧ b`, and if `h : a ∧ b` then `h.left : a` and `h.right : b`.\n"}
+{"y": [[5, 58], [5, 59]], "hover_information": "```lean\ny : ℤ\n```"}
+{"0": [[5, 62], [5, 63]], "hover_information": "```lean\n0 : ℤ\n```"}
+{" < ": [[5, 62], [5, 67]], "hover_information": "```lean\nProp\n```\n***\nThe less-than relation: `x < y` "}
+{"z": [[5, 66], [5, 67]], "hover_information": "```lean\nz : ℤ\n```"}
+{":": [[5, 69], [5, 103]], "hover_information": "Explicit binder, like `(x y : A)` or `(x y)`.\nDefault values can be specified using `(x : A := v)` syntax, and tactics using `(x : A := by tac)`.\n"}
+{"h₁": [[5, 70], [5, 72]], "hover_information": "```lean\nh₁ : x * y * z = 8 * (x + y + z)\n```"}
+{"x": [[5, 75], [5, 76]], "hover_information": "```lean\nx : ℤ\n```"}
+{" * ": [[5, 75], [5, 80]], "hover_information": "```lean\nℤ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" * ": [[5, 75], [5, 84]], "hover_information": "```lean\nℤ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" = ": [[5, 75], [5, 102]], "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n"}
+{"y": [[5, 79], [5, 80]], "hover_information": "```lean\ny : ℤ\n```"}
+{"z": [[5, 83], [5, 84]], "hover_information": "```lean\nz : ℤ\n```"}
+{"8": [[5, 87], [5, 88]], "hover_information": "```lean\n8 : ℤ\n```"}
+{" * ": [[5, 87], [5, 102]], "hover_information": "```lean\nℤ\n```\n***\n`a * b` computes the product of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"x": [[5, 92], [5, 93]], "hover_information": "```lean\nx : ℤ\n```"}
+{" + ": [[5, 92], [5, 97]], "hover_information": "```lean\nℤ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[5, 92], [5, 101]], "hover_information": "```lean\nℤ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{"y": [[5, 96], [5, 97]], "hover_information": "```lean\ny : ℤ\n```"}
+{"z": [[5, 100], [5, 101]], "hover_information": "```lean\nz : ℤ\n```"}
+{"x": [[5, 106], [5, 107]], "hover_information": "```lean\nx : ℤ\n```"}
+{"^": [[5, 106], [5, 109]], "hover_information": "```lean\nℤ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[5, 106], [5, 115]], "hover_information": "```lean\nℤ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" + ": [[5, 106], [5, 121]], "hover_information": "```lean\nℤ\n```\n***\n`a + b` computes the sum of `a` and `b`.\nThe meaning of this notation is type-dependent. "}
+{" = ": [[5, 106], [5, 126]], "hover_information": "```lean\nProp\n```\n***\nThe equality relation. It has one introduction rule, `Eq.refl`.\nWe use `a = b` as notation for `Eq a b`.\nA fundamental property of equality is that it is an equivalence relation.\n```\nvariable (α : Type) (a b c d : α)\nvariable (hab : a = b) (hcb : c = b) (hcd : c = d)\n\nexample : a = d :=\n  Eq.trans (Eq.trans hab (Eq.symm hcb)) hcd\n```\nEquality is much more than an equivalence relation, however. It has the important property that every assertion\nrespects the equivalence, in the sense that we can substitute equal expressions without changing the truth value.\nThat is, given `h1 : a = b` and `h2 : p a`, we can construct a proof for `p b` using substitution: `Eq.subst h1 h2`.\nExample:\n```\nexample (α : Type) (a b : α) (p : α → Prop)\n        (h1 : a = b) (h2 : p a) : p b :=\n  Eq.subst h1 h2\n\nexample (α : Type) (a b : α) (p : α → Prop)\n    (h1 : a = b) (h2 : p a) : p b :=\n  h1 ▸ h2\n```\nThe triangle in the second presentation is a macro built on top of `Eq.subst` and `Eq.symm`, and you can enter it by typing `\\t`.\nFor more information: [Equality](https://lean-lang.org/theorem_proving_in_lean4/quantifiers_and_equality.html#equality)\n"}
+{"2": [[5, 108], [5, 109]], "hover_information": "```lean\n2 : ℕ\n```"}
+{"y": [[5, 112], [5, 113]], "hover_information": "```lean\ny : ℤ\n```"}
+{"^": [[5, 112], [5, 115]], "hover_information": "```lean\nℤ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{"2": [[5, 114], [5, 115]], "hover_information": "```lean\n2 : ℕ\n```"}
+{"z": [[5, 118], [5, 119]], "hover_information": "```lean\nz : ℤ\n```"}
+{"^": [[5, 118], [5, 121]], "hover_information": "```lean\nℤ\n```\n***\n`a ^ b` computes `a` to the power of `b`.\nThe meaning of this notation is type-dependent. "}
+{"2": [[5, 120], [5, 121]], "hover_information": "```lean\n2 : ℕ\n```"}
+{"77": [[5, 124], [5, 126]], "hover_information": "```lean\n77 : ℤ\n```"}

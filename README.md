@@ -1,140 +1,129 @@
 # [ICLR 2026] ASSESS
 
-📝Official implementation for the paper:
+📝 Official implementation for the paper:
 
 [ASSESS: A Semantic and Structural Evaluation Framework for Statement Similarity](https://arxiv.org/abs/2509.22246)
 
-<!-- 
-## 📁 Project Structure
-The repository is organized as follows:
+
+## Project Structure
+The repository is organized as follows.
 
 ```text
-GTED/
-├── benchmark/              # Benchmarks used for evaluation (miniF2F & ProofNet)
-│   ├── minif2f/            
-│   └── proofnet/           
-├── experiment/             # Detailed evaluation results for baselines and GTED
-├── images/                 # Images used in the README
-├── src/                    # Core source code for GTED
-│   ├── evaluator.py        
-│   ├── hover.py            
-│   ├── opter.py            
-│   ├── parser.py           
-│   └── verifier.py         
-├── main.py                 # Main entry point for evaluation functions
-├── utils.py                # Utility functions
+ASSESS/
+├── benchmark/                         # Input benchmark files used by the evaluation scripts
+│   ├── EPLA-miniF2F.json              # miniF2F split with label/prediction theorem pairs
+│   └── EPLA-ProofNet.json             # ProofNet split with label/prediction theorem pairs
+├── experiment/                        # Stored experiment artifacts and metric outputs
+│   ├── EPLA-miniF2F/
+│   │   ├── identity_match/
+│   │   ├── typecheck/                 
+│   │   ├── bleu/
+│   │   ├── definitional_equality/
+│   │   ├── beq/
+│   │   ├── majority_voting/
+│   │   ├── ted_similarity/            # Includes label/predict extract|processed|opt|figures
+│   │   └── transted_similarity/
+│   └── EPLA-ProofNet/                 
+├── src/                               # Core implementation of the ASSESS pipeline
+│   ├── hover.py                       # Lean hover extraction (LSP) and processing pool
+│   ├── opter.py                       # Operator-tree construction, visualization, TED similarity
+│   ├── verifier.py                    # Lean REPL verification scheduler / worker pool
+│   ├── evaluator.py                   # Baseline evaluators and metric summarization
+│   └── utilser.py                     # Shared JSON and LLM helper utilities
+├── main.py                            # CLI entry for baseline metrics and TED similarity
+├── transted.py                        # CLI entry for search-based TransTED similarity
+├── utils.py                           # Shared utilities: tree build / TED / Lean interaction
 └── README.md
-
 ```
 
-The file descriptions are as follows:
 
-| Path | Description |
-| --- | --- |
-| **`benchmark/`** | Contains the benchmark data. Note that in the data files, `hover_formal_statement` corresponds to the **Theorem Rewriting** results (Section 3.1), and `reorganized_hover_formal_statement` corresponds to the combined **Theorem Rewriting & Variable Expansion** results. |
-| `benchmark/minif2f/` | Includes the original ground truth labels for `minif2f-test` and prediction datasets generated using the **Herald-translator**. |
-| `benchmark/proofnet/` | Includes the original ground truth labels for `proofnet-test` and prediction datasets generated using the **Herald-translator**. |
-| **`experiment/`** | Stores detailed evaluation logs and results comparing GTED against other baselines on the benchmarks. |
-| `src/evaluator.py` | Contains implementations of various baseline evaluation metrics for comparison. |
-| `src/hover.py` | Manages interactions with the **Lean Language Server** to retrieve and process hover information. It also implements the **Theorem Rewriting** logic described in Section 3.1. |
-| `src/opter.py` | Constructs operator trees based on the scope of each character in the hover information. Includes functionality for tree visualization and calculating the Tree Edit Distance (TED) between trees. |
-| `src/parser.py` | Implements the **Variable Expansion** (Section 3.1) and **Alpha-conversion** |
-| `src/verifier.py` | Adapted from **DeepSeek-Prover**; validates whether the generated Lean code passes compilation. |
-| `main.py` | The main entry point containing evaluation functions such as `tree_lean_codes`, `ted_lean_codes`, and `evaluation_benchmark`. |
-| `utils.py` | General utility functions for file handling and configuration. |
+## Quick Start
+1. **Install Lean4.** Follow the official [Lean4 installation guide](https://leanprover-community.github.io/get_started.html).
+2. **Clone the repository.** Clone this repository and enter the project directory.
+3. **Build the project environment.** Follow the [Lean REPL setup](https://github.com/leanprover-community/repl.git), then update Lean/Mathlib paths:
+    - `main.py`: `LEAN_PATH`, `LEAN_WORKSPACE`
+    - `transted.py`: `LEAN_PATH`, `LEAN_WORKSPACE`
+    - `src/verifier.py`: `LAKE_PATH`, `LEAN_WORKSPACE`
+4. **Evaluation.** There are two script entries (`main.py` and `transted.py`) and two direct utility functions (`tree_lean_codes`, `ted_lean_codes`) for evaluation.
+    - `main.py`: Run baseline metrics and TED similarity on `EPLA-miniF2F` or `EPLA-ProofNet`.
+        ```shell
+        # Baseline metrics
+        python main.py --benchmark EPLA-miniF2F --identity_match
+        python main.py --benchmark EPLA-miniF2F --typecheck
+        python main.py --benchmark EPLA-miniF2F --bleu
+        python main.py --benchmark EPLA-miniF2F --definitional_equality
+        python main.py --benchmark EPLA-miniF2F --beq
+        python main.py --benchmark EPLA-miniF2F --majority_voting
 
+        # TED similarity
+        python main.py --benchmark EPLA-miniF2F --ted_similarity
+        python main.py --benchmark EPLA-ProofNet --ted_similarity
+        ```
 
-## 1. Introduction
-Statement autoformalization, the automated translation of statements from natural language into formal languages, has become a subject of extensive research, yet the development of robust automated evaluation metrics remains limited. Existing evaluation methods often lack semantic understanding, face challenges with high computational costs, and are constrained by the current progress of automated theorem proving. To address these issues, we propose GTED (Generalized Tree Edit Distance), a novel evaluation framework that first standardizes formal statements and converts them into operator trees, then determines the semantic similarity using the eponymous GTED metric. Across the miniF2F and ProofNet benchmarks, GTED consistently ranks as a top-performing metric, achieving the highest accuracy and Kappa on miniF2F and the joint-highest accuracy on ProofNet. This strong overall performance provides the community with a computationally lightweight and more faithful metric for automated evaluation.
-
-
-## 2. Evaluation Results
-The table shows how our GTED metric performs compared to other baselines on miniF2F and ProofNet.
-
-![](images/overall_results.png)
-
-
-
-## 3. Quick Start
-1. **Install Lean4**
-    Follow the instructions on the [Lean4 installation page](https://leanprover-community.github.io/get_started.html) to set up Lean4.
-
-2. **Clone the repository**
-    ```sh
-    git clone https://github.com/XiaoyangLiu-sjtu/GTED.git
-    cd GTED
-    ```
-
-3. **Build REPL**
-    Follow the instructions on the [Lean REPL page](https://github.com/leanprover-community/repl.git) to set up Lean REPL and change the `DEFAULT_LEAN_WORKSPACE` & `MATHLIB_PATH` parameters in `src/verifier.py` & `utils.py` to your REPL & Mathlib paths.
-
-4. **Evaluation**
-    There are three functions `tree_lean_codes`, `ted_lean_codes` and `evaluation_benchmark` in `main.py` for evaluation.
+    - `transted.py`: Run search-based TransTED similarity.
+        ```shell
+        # TransTED similarity
+        python transted.py --benchmark EPLA-miniF2F --search_tree_size 32
+        python transted.py --benchmark EPLA-ProofNet --search_tree_size 32
+        ```
 
     - `tree_lean_codes`: Input header and formal statement to build the corresponding operator tree.
         ```shell
         # Function1: tree_lean_codes
-        start_time = time.time()
-        header_list = ["import Mathlib\n"] * 100
-        formal_statement_list = ["theorem th_name (p : Prop) : let q := ¬¬p; p = q := by sorry"] * 100
-        tree_lean_codes(header_list, formal_statement_list)
-        end_time = time.time()
-        print(f"Time taken for one lean code: {end_time - start_time:.2f} seconds")
+        import os
+        import utils
+        from src.hover import ExtractorPool
+
+        HOME_DIR = os.path.expanduser("~")
+        LEAN_PATH = f"{HOME_DIR}/.elan/bin/lean"
+        LEAN_WORKSPACE = f"{HOME_DIR}/dv_mathlib/4_9_0_rc1"
+
+        header_list = ["import Mathlib\n"] * 3
+        formal_statement_list = ["theorem th_name (p : Prop) : let q := ¬¬p; p = q := by sorry"] * 3
+
+        with ExtractorPool(num_workers=10, lean_bin=LEAN_PATH, mathlib_path=LEAN_WORKSPACE) as pool:
+            print(utils.tree_lean_codes(pool, header_list, formal_statement_list, tag="demo_tree"))
         ```
     
-    - `ted_lean_codes`: Input a pair of header and formal statements, build the corresponding operator tree and calculate the TED similarity.
+    - `ted_lean_codes`: Input a pair of header and formal statements, build the corresponding operator tree and calculate TED similarity.
         ```shell
         # Function2: ted_lean_codes
-        label_header_list = ["import Mathlib"] * 3
+        import os
+        import utils
+        from src.hover import ExtractorPool
+
+        HOME_DIR = os.path.expanduser("~")
+        LEAN_PATH = f"{HOME_DIR}/.elan/bin/lean"
+        LEAN_WORKSPACE = f"{HOME_DIR}/dv_mathlib/4_9_0_rc1"
+
+        label_header_list = ["import Mathlib\n"] * 3
         label_formal_statement_list = ["theorem th_name (p : Prop) : let q := ¬¬p; p = q := by sorry"] * 3
-        predict_header_list = ["import Mathlib"] * 3
+        predict_header_list = ["import Mathlib\n"] * 3
         predict_formal_statement_list = ["theorem th_name (p : Prop) : let q := ¬¬p; p = q := by sorry"] * 3
-        print(ted_lean_codes(label_header_list, label_formal_statement_list, predict_header_list, predict_formal_statement_list))
+
+        with ExtractorPool(num_workers=10, lean_bin=LEAN_PATH, mathlib_path=LEAN_WORKSPACE) as pool:
+            print(utils.ted_lean_codes(
+                pool,
+                label_header_list,
+                label_formal_statement_list,
+                predict_header_list,
+                predict_formal_statement_list
+            ))
         ```
 
-    - `evaluation_benchmark`: Just pass in miniF2F or ProofNet. Please note that you may need to change the format of your own json file. This function is currently adapted to the json file format in `experiment/{benchmark}/human_evaluation.json`.
-        ```shell
-        # Function3: evaluation_benchmark
-        evaluation_benchmark("minif2f")
-        evaluation_benchmark("proofnet")
-        ```
 
-
-## 4. Citation
+## Citation
 ```bibtex
-@inproceedings{liu2025generalized,
-  title={Generalized Tree Edit Distance (GTED): A Faithful Evaluation Metric for Statement Autoformalization},
-  author={Liu, Yuntian and Zhu, Tao and Liu, Xiaoyang and Chen, Yu and ZhaoXuan, Liu and Zhang, Jiashuo and Bao, Kangjie and Luo, Tao and others},
-    booktitle={The Fourteenth International Conference on Learning Representations},
-    year={2026},
+@inproceedings{liu2026assess,
+title={{ASSESS}: A Semantic and Structural Evaluation Framework for Statement Similarity},
+author={Xiaoyang Liu and Tao Zhu and Zineng Dong and Yuntian Liu and Guo qingfeng and Liu ZhaoXuan and Yu Chen and Tao Luo},
+booktitle={The Fourteenth International Conference on Learning Representations},
+year={2026},
+url={https://openreview.net/forum?id=avwNGWtiHF}
 }
 ```
 
 
-## 5. Contact
+## Contact
 Feel free to discuss the paper/data/code with us through issues/emails!
 - Xiaoyang Liu: xiaoyang.liu@sjtu.edu.cn
- -->
-
-<!-- 
-
-建树时，要求
-1. 必须以:= by sorry结尾
-3. 只针对单个theorem建树，对于前置的一些def、lemma和theorem需要放在header中，否则会建树失败
-
-只对通过编译的条目进行判断，自己用做评估指标使用的时候，数据格式与benchmark保持一致，但可精简为下方
-```
-[
-    {
-        "header": "import Mathlib\nimport Aesop\n\nset_option maxHeartbeats 0\n\nopen BigOperators Real Nat Topology Rat\n\n",
-        "FL (Label)": "theorem numbertheory_4x3m7y3neq2003 (x y : ℤ) : 4 * x ^ 3 - 7 * y ^ 3 ≠ 2003 := by sorry",
-        "sub_questions": [
-            {
-                "header": "import Mathlib.Tactic\n",
-                "FL (Prediction)": "theorem my_favorite_theorem : ∀ x y : ℤ, 4 * x^3 - 7 * y^3 ≠ 2003  := by sorry",
-            }
-        ]
-    }
-    ...
-]
-``` -->

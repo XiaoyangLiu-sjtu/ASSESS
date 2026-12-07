@@ -115,11 +115,12 @@ ASSESS/
 ## Citation
 ```bibtex
 @inproceedings{liu2026assess,
-title={{ASSESS}: A Semantic and Structural Evaluation Framework for Statement Similarity},
-author={Xiaoyang Liu and Tao Zhu and Zineng Dong and Yuntian Liu and Guo qingfeng and Liu ZhaoXuan and Yu Chen and Tao Luo},
-booktitle={The Fourteenth International Conference on Learning Representations},
-year={2026},
-url={https://openreview.net/forum?id=avwNGWtiHF}
+  title={{ASSESS}: A Semantic and Structural Evaluation Framework for Statement Similarity},
+  author={Xiaoyang Liu and Tao Zhu and Zineng Dong and Yuntian Liu and Qingfeng Guo and Zhaoxuan Liu and Yu Chen and Tao Luo},
+  booktitle={The Fourteenth International Conference on Learning Representations (ICLR)},
+  pages={143709--143734},
+  year={2026},
+  url={https://openreview.net/forum?id=avwNGWtiHF}
 }
 ```
 
